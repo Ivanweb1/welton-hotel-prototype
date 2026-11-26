@@ -186,7 +186,7 @@ document.querySelectorAll('.gr__more').forEach(function (btn) {
   });
 });
 
-/* карта 2ГИС без рекламы: своя метка с логотипом, на широком экране сдвиг центра правее плашки */
+/* интерактивная карта (Leaflet + OpenStreetMap) без рекламы: своя метка ВЭЛТОН, сдвиг центра правее плашки */
 (function () {
   var box = document.querySelector('.contacts__map'); if (!box) return;
   var holder = box.querySelector('#map-2gis'); if (!holder) return;
@@ -196,42 +196,49 @@ document.querySelectorAll('.gr__more').forEach(function (btn) {
   box.addEventListener('mouseleave', function () { box.classList.remove('is-active'); });
   document.addEventListener('pointerdown', function (e) { if (!box.contains(e.target)) box.classList.remove('is-active'); });
 
-  var s = document.createElement('script');
-  s.src = 'https://maps.api.2gis.ru/2.0/loader.js?pkg=full';
-  s.onload = function () {
-    if (!window.DG) return;
-    DG.then(function () {
-      var map = DG.map(holder, {
-        center: [lat, lon],
-        zoom: 16,
-        fullscreenControl: false,
-        geoclicker: false,
-        poi: false,
-        scrollWheelZoom: false
-      });
-      var icon = DG.divIcon({
-        className: 'dg-ymark',
-        html: '<div class="ymark"><span class="ymark__logo"><img src="../assets/icons/emblem-light.svg" alt=""></span><b>' + (isEn ? 'WELTON' : 'ВЭЛТОН') + '</b></div>',
-        iconSize: [0, 0],
-        iconAnchor: [0, 0]
-      });
-      DG.marker([lat, lon], { icon: icon }).addTo(map);
+  var css = document.createElement('link');
+  css.rel = 'stylesheet';
+  css.href = 'https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css';
+  document.head.appendChild(css);
 
-      function shift() {
-        map.invalidateSize();
-        var w = window.innerWidth;
-        var info = document.querySelector('.contacts__info');
-        var dx = 0;
-        if (w > 1080 && info) {
-          dx = (info.getBoundingClientRect().right - box.getBoundingClientRect().left) / 2;
-        }
-        var pt = map.project([lat, lon], map.getZoom());
-        map.setView(map.unproject([pt.x - dx, pt.y], map.getZoom()), map.getZoom(), { animate: false });
-      }
-      shift();
-      var t;
-      window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(shift, 250); });
+  var s = document.createElement('script');
+  s.src = 'https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js';
+  s.onload = function () {
+    if (!window.L) return;
+    var map = L.map(holder, {
+      center: [lat, lon],
+      zoom: 16,
+      zoomControl: false,
+      attributionControl: false,
+      scrollWheelZoom: false
     });
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19
+    }).addTo(map);
+    L.control.zoom({ position: 'topright' }).addTo(map);
+
+    var icon = L.divIcon({
+      className: 'dg-ymark',
+      html: '<div class="ymark"><span class="ymark__logo"><img src="../assets/icons/emblem-light.svg" alt=""></span><b>' + (isEn ? 'WELTON' : 'ВЭЛТОН') + '</b></div>',
+      iconSize: [0, 0],
+      iconAnchor: [0, 0]
+    });
+    L.marker([lat, lon], { icon: icon }).addTo(map);
+
+    function shift() {
+      map.invalidateSize();
+      var w = window.innerWidth;
+      var info = document.querySelector('.contacts__info');
+      var dx = 0;
+      if (w > 1080 && info) {
+        dx = (info.getBoundingClientRect().right - box.getBoundingClientRect().left) / 2;
+      }
+      var pt = map.project([lat, lon], map.getZoom());
+      map.setView(map.unproject([pt.x - dx, pt.y], map.getZoom()), map.getZoom(), { animate: false });
+    }
+    shift();
+    var t;
+    window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(shift, 250); });
   };
   document.head.appendChild(s);
 })();
