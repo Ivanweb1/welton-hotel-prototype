@@ -2292,6 +2292,7 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   .sec { padding-top: 80px; }
   .sec--near { padding-top: 20px; }
   .quick { padding: 24px 0 0; }
+  .panes { overflow-y: hidden; overscroll-behavior-x: contain; padding-top: 2px; padding-bottom: 4px; }
   .sec__head,
   .offers .sec__head,
   .life .sec__head,
@@ -2403,8 +2404,12 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   }
   .hero .book {
     margin-top: 0;
+    background: var(--porcelain-pale);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
     box-shadow: 0 20px 44px -18px rgba(15, 40, 42, .18);
   }
+  :is(.th-teal, .th-ink) .hero .book { background: var(--th-bg-solid); }
 }
 
 /* =================================================================
