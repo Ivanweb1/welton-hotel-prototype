@@ -2326,6 +2326,42 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
 .contacts__open { z-index: 450; }
 .contacts__info { z-index: 460; }
 
+/* мобильный первый экран: форма бронирования спущена вниз за край фото, чтобы был виден контент и фото */
+@media (max-width: 720px) {
+  .hero__stage {
+    min-height: 0;
+    overflow: visible;
+    padding: 0;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+  }
+  .hero__slides,
+  .hero__stage::after {
+    bottom: auto;
+    height: max(74svh, 460px);
+  }
+  .hero__slides .slider__dots { top: 92px; bottom: auto; }
+  .hero__wrap {
+    margin-top: 0;
+    min-height: calc(max(74svh, 460px) - 76px);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-top: 108px;
+    padding-bottom: 24px;
+  }
+  .hero__book {
+    position: relative;
+    z-index: 2;
+    margin-top: 0;
+  }
+  .hero .book {
+    margin-top: 0;
+    box-shadow: 0 20px 44px -18px rgba(15, 40, 42, .18);
+  }
+}
+
 /* =================================================================
    ЦВЕТОВЫЕ ВЕРСИИ ПЕРВОГО ЭКРАНА: ?theme=teal | ?theme=ink
    Сочетания из брендбука (с. 10): Porcelain Light + Deep Teal, Porcelain + Ink.
