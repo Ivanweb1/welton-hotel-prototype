@@ -2281,6 +2281,38 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
 @media (max-width: 720px) { .stay__img .slider__dots { bottom: 52px; } }
 @media (max-width: 1080px) { .stay__img.slider .slide[src*="21x9"] { object-position: 72% center !important; } }
 
+/* мобильные: фильтры спецпредложений и соцсети в одну строку со скроллом вправо + отступы ресторана */
+@media (max-width: 1080px) {
+  .dine__grid { grid-template-columns: minmax(0, 1fr); row-gap: 24px; }
+  .dine__text { min-width: 0; padding: 0; }
+}
+@media (max-width: 720px) {
+  .offers__bar { flex-direction: column; align-items: stretch; gap: 16px; }
+  .offers__bar > .link--head { align-self: flex-start; }
+  .offers__bar .tags,
+  .socials--head {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    width: auto;
+    max-width: none;
+    margin-left: calc(var(--gutter) * -1);
+    margin-right: calc(var(--gutter) * -1);
+    padding-left: var(--gutter);
+    padding-right: var(--gutter);
+  }
+  .offers__bar .tags::-webkit-scrollbar,
+  .socials--head::-webkit-scrollbar { display: none; }
+  .offers__bar .tagbtn,
+  .socials--head > a { flex: 0 0 auto; white-space: nowrap; }
+
+  .dine__quote { margin: 14px 0 20px; }
+  .dine__body p { margin-bottom: 20px; }
+  .dine__facts { margin-top: 28px; }
+  .dine__facts span { white-space: normal; }
+}
+
 /* =================================================================
    ЦВЕТОВЫЕ ВЕРСИИ ПЕРВОГО ЭКРАНА: ?theme=teal | ?theme=ink
    Сочетания из брендбука (с. 10): Porcelain Light + Deep Teal, Porcelain + Ink.
