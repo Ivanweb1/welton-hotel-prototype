@@ -2366,8 +2366,10 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
 .contacts__ymap .leaflet-control-zoom { border: 0 !important; box-shadow: 0 8px 20px -8px rgba(15, 40, 42, .35) !important; border-radius: 12px; overflow: hidden; }
 .contacts__ymap .leaflet-control-zoom a { width: 38px; height: 38px; line-height: 38px; background: var(--porcelain-pale); color: var(--teal-dark); border-color: rgba(39, 96, 101, .14); font-size: 18px; }
 .contacts__ymap .leaflet-control-zoom a:hover { background: var(--teal-dark); color: var(--porcelain-pale); }
+.contacts__grid { isolation: isolate; }
 .contacts__open { z-index: 450; }
 .contacts__info { z-index: 460; }
+.hdr { z-index: 1000; }
 
 /* мобильный первый экран: форма бронирования спущена вниз за край фото, чтобы был виден контент и фото */
 @media (max-width: 720px) {
