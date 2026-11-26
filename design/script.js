@@ -186,67 +186,51 @@ document.querySelectorAll('.gr__more').forEach(function (btn) {
   });
 });
 
-/* карта в контактах: на широком экране сдвигаем центр, чтобы метка была справа от плашки; серая, пока с ней не взаимодействуют */
+/* карта 2ГИС без рекламы: своя метка с логотипом, на широком экране сдвиг центра правее плашки */
 (function () {
   var box = document.querySelector('.contacts__map'); if (!box) return;
-  var fr = box.querySelector('iframe');
+  var holder = box.querySelector('#map-2gis'); if (!holder) return;
   var lon = parseFloat(box.dataset.lon), lat = parseFloat(box.dataset.lat);
-  function src() {
-    var w = window.innerWidth, z = 16, shift = 0;
-    var info = document.querySelector('.contacts__info');
-    if (w > 1080 && info) {                                        // метка — по центру между плашкой и правым краем карты
-      shift = (info.getBoundingClientRect().right - box.getBoundingClientRect().left) / 2;
-    }
-    var deg = 360 / (256 * Math.pow(2, z));                        // градусов долготы на пиксель
-    var cLon = (lon - shift * deg).toFixed(6);
-    var um = box.dataset.um;
-    if (um) return 'https://yandex.ru/map-widget/v1/?um=' + encodeURIComponent(um) + '&source=constructor&ll=' + cLon + '%2C' + lat + '&z=' + z;
-    return 'https://yandex.ru/map-widget/v1/?ll=' + cLon + '%2C' + lat + '&z=' + z +
-      '&pt=' + lon + '%2C' + lat + '%2Cpm2rdm&lang=ru_RU';
-  }
-  var last = '';
-  function set() { var u = src(); if (u !== last) { fr.src = u; last = u; } }
-  set();
-  var t; window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(set, 300); });
+  var isEn = document.documentElement.lang === 'en';
   box.addEventListener('pointerdown', function () { box.classList.add('is-active'); });
   box.addEventListener('mouseleave', function () { box.classList.remove('is-active'); });
   document.addEventListener('pointerdown', function (e) { if (!box.contains(e.target)) box.classList.remove('is-active'); });
-})();
 
-/* карта на API Яндекса (без рекламы, своя метка с логотипом).
-   Включается, когда в data-ymaps-key у .contacts__map прописан ключ; без ключа остаётся обычный виджет. */
-(function () {
-  var box = document.querySelector('.contacts__map'); if (!box) return;
-  var key = (box.dataset.ymapsKey || '').trim(); if (!key) return;
-  var lon = parseFloat(box.dataset.lon), lat = parseFloat(box.dataset.lat);
-  var fr = box.querySelector('iframe');
-  var holder = document.createElement('div'); holder.className = 'contacts__ymap';
   var s = document.createElement('script');
-  s.src = 'https://api-maps.yandex.ru/2.1/?apikey=' + encodeURIComponent(key) + '&lang=ru_RU';
+  s.src = 'https://maps.api.2gis.ru/2.0/loader.js?pkg=full';
   s.onload = function () {
-    ymaps.ready(function () {
-      if (fr) fr.remove();
-      box.insertBefore(holder, box.firstChild);
-      var map = new ymaps.Map(holder, { center: [lat, lon], zoom: 16, controls: ['zoomControl'] }, { suppressMapOpenBlock: true });
-      map.behaviors.disable('scrollZoom');
-      var Layout = ymaps.templateLayoutFactory.createClass(
-        '<div class="ymark"><span class="ymark__logo"><img src="../assets/icons/emblem-light.svg" alt=""></span><b>ВЭЛТОН</b></div>'
-      );
-      map.geoObjects.add(new ymaps.Placemark([lat, lon], { hintContent: 'ВЭЛТОН — отель и апартаменты' }, {
-        iconLayout: Layout,
-        iconShape: { type: 'Rectangle', coordinates: [[-62, -58], [62, 0]] }
-      }));
-      // метка правее центра на широком экране — плашка с текстом слева
+    if (!window.DG) return;
+    DG.then(function () {
+      var map = DG.map(holder, {
+        center: [lat, lon],
+        zoom: 16,
+        fullscreenControl: false,
+        geoclicker: false,
+        poi: false,
+        scrollWheelZoom: false
+      });
+      var icon = DG.divIcon({
+        className: 'dg-ymark',
+        html: '<div class="ymark"><span class="ymark__logo"><img src="../assets/icons/emblem-light.svg" alt=""></span><b>' + (isEn ? 'WELTON' : 'ВЭЛТОН') + '</b></div>',
+        iconSize: [0, 0],
+        iconAnchor: [0, 0]
+      });
+      DG.marker([lat, lon], { icon: icon }).addTo(map);
+
       function shift() {
+        map.invalidateSize();
         var w = window.innerWidth;
-        var px = w > 1080 ? Math.min(w * 0.22, 360) : 0;
-        var pos = map.options.get('projection').toGlobalPixels([lat, lon], map.getZoom());
-        map.setGlobalPixelCenter([pos[0] - px, pos[1] - 24]);
+        var info = document.querySelector('.contacts__info');
+        var dx = 0;
+        if (w > 1080 && info) {
+          dx = (info.getBoundingClientRect().right - box.getBoundingClientRect().left) / 2;
+        }
+        var pt = map.project([lat, lon], map.getZoom());
+        map.setView(map.unproject([pt.x - dx, pt.y], map.getZoom()), map.getZoom(), { animate: false });
       }
-      shift(); window.addEventListener('resize', function () { map.container.fitToViewport(); shift(); });
-      // серая подложка, цветная — при взаимодействии; метка всегда цветная
-      var ground = map.panes.get('ground').getElement();
-      ground.classList.add('ymap-ground');
+      shift();
+      var t;
+      window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(shift, 250); });
     });
   };
   document.head.appendChild(s);

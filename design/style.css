@@ -2313,6 +2313,14 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   .dine__facts span { white-space: normal; }
 }
 
+/* 2ГИС карта: монохром до наведения, фирменная метка всегда в цвете, без лишних контролов поверх плашки */
+.contacts__ymap { width: 100%; height: 100%; }
+.contacts__ymap .leaflet-tile-pane { filter: grayscale(1) contrast(.92) brightness(1.04); transition: filter .5s ease; }
+.contacts__map:hover .leaflet-tile-pane, .contacts__map.is-active .leaflet-tile-pane { filter: none; }
+.dg-ymark { background: none !important; border: 0 !important; }
+.contacts__open { z-index: 450; }
+.contacts__info { z-index: 460; }
+
 /* =================================================================
    ЦВЕТОВЫЕ ВЕРСИИ ПЕРВОГО ЭКРАНА: ?theme=teal | ?theme=ink
    Сочетания из брендбука (с. 10): Porcelain Light + Deep Teal, Porcelain + Ink.
