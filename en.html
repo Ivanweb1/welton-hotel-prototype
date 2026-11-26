@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="yandex" content="noindex, nofollow">
+<title>WELTON — Hotel and apartments · home prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="hdr">
+  <div class="wrap">
+    <div class="hdr__top">
+      <div class="xs">
+        <span>11 Malaya Raznochinnaya St., bldg. 1, St Petersburg</span>
+        <span>Petrogradsky side</span>
+      </div>
+      <div class="xs">
+        <span>Reviews 4.9 — Yandex</span>
+        <span>info@weltonhotel.ru</span>
+        <span class="hdr__phone">+7 (812) 346-55-55</span>
+      </div>
+    </div>
+    <div class="hdr__bar">
+      <a href="en.html" class="logo">
+        <span>
+          <span class="logo__txt">WELTON</span><br>
+          <span class="logo__sub">Hotel and apartments</span>
+        </span>
+      </a>
+      <nav class="nav">
+        <a href="about.html">About</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="apartments.html">Apartments</a>
+        <a href="restaurant.html">Beryozki restaurant</a>
+        <a href="spa.html">Pool and sauna</a>
+        <a href="events.html">Events</a>
+        <a href="offers.html">Special offers</a>
+        <a href="contacts.html">Contacts</a>
+        <a href="index.html" class="nav__extra"><b>+7 (812) 346-55-55</b><span class="small">RUS / <b>ENG</b></span></a>
+      </nav>
+      <div class="hdr__act">
+        <span class="lang"><a href="index.html">RUS</a><span>/</span><b>ENG</b></span>
+        <a href="#booking" class="btn btn--sm">Book now</a>
+        <button class="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ 01 FIRST SCREEN ============ -->
+<section class="sec hero" style="padding-bottom:0">
+  <div class="hero__media">
+    <div class="hero__label">Video background / slider</div>
+    <div class="hero__nav">
+      <span class="arrow">←</span>
+      <span class="arrow">→</span>
+    </div>
+    <div class="hero__inner">
+      <div class="wrap" style="width:100%">
+        <div class="hero__box">
+          <div class="eyebrow">Hotel and apartments · Petrogradsky side</div>
+          <h1>Where luck lives</h1>
+          <p class="lead" style="margin-top:16px">Hotel and apartments on the Petrogradsky side. We will make sure your day comes together.</p>
+          <div class="hero__meta">
+            <span class="chip">107 rooms and apartments</span>
+            <span class="chip">Beryozki restaurant 24/7</span>
+            <span class="chip">Pool and Finnish sauna</span>
+            <span class="chip">3 meeting halls</span>
+            <span class="chip">Cats and dogs welcome</span>
+          </div>
+          <div class="hero__links">
+            <a href="apartments.html"><b>Long-stay apartments</b><span>Kitchen and hotel service, from 7 nights</span></a>
+            <a href="events-business.html"><b>Conferences</b><span>3 halls, equipment and coffee breaks</span></a>
+            <a href="kids.html"><b>For children</b><span>Cot and bathrobe waiting in the room</span></a>
+            <a href="offers.html#sport"><b>Sport</b><span>Rates for teams and fans</span></a>
+          </div>
+          <div class="hero__btns">
+            <a href="#booking" class="btn">Find a room</a>
+            <a href="#rooms" class="btn btn--ghost">View rooms</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 01.1 BOOKING FORM ============ -->
+<section class="booking" id="booking" style="border:0">
+  <div class="wrap">
+    <div class="booking__box">
+      <div class="booking__grid">
+        <div class="fld">
+          <label>Check-in</label>
+          <div class="ctl"><span>Date</span><span>▾</span></div>
+        </div>
+        <div class="fld">
+          <label>Check-out</label>
+          <div class="ctl"><span>Date</span><span>▾</span></div>
+        </div>
+        <div class="fld">
+          <label>Guests</label>
+          <div class="ctl"><span>2 adults, 0 children</span><span>▾</span></div>
+        </div>
+        <div class="fld">
+          <label>Promo code</label>
+          <div class="ctl"><span>Enter code</span></div>
+        </div>
+        <div class="fld fld--btn">
+          <label>&nbsp;</label>
+          <button class="btn">Find a room</button>
+        </div>
+      </div>
+      <div class="booking__note">
+        <span class="small">Better rates on the hotel website. We will prepare everything else for your arrival.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 01.2 FOUR LEAVES ============ -->
+<section class="sec sec--tight" style="border-top:0">
+  <div class="wrap">
+    <div class="eyebrow">Four leaves of a good day</div>
+    <div class="usp">
+      <div><span class="icon sq"></span><div><h4>Good space</h4><span class="small">Rooms and apartments with a kitchen: spacious for one, comfortable for two, room enough for the whole family — and even a pet</span></div></div>
+      <div><span class="icon sq"></span><div><h4>Good taste</h4><span class="small">Beryozki restaurant is open 24/7: a breakfast that makes you want to get going, and a dinner to celebrate a successful day</span></div></div>
+      <div><span class="icon sq"></span><div><h4>Good energy</h4><span class="small">A pool, Finnish sauna and gym to recharge after a journey, a match or a long day</span></div></div>
+      <div><span class="icon sq"></span><div><h4>Good company</h4><span class="small">Meeting halls, banquets and family celebrations — everything people get together for</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 ROOMS AND APARTMENTS ============ -->
+<section class="sec sec--alt" id="rooms">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">Good space</div>
+        <h2>Rooms and apartments</h2>
+        <p class="lead">Ten categories — from Smart to the Panoramic Suite with Terrace. Rooms in mint and beige tones, natural materials and thoughtful details, apartments with a full kitchen for long stays, suites with a private terrace. Spacious for one, comfortable for two, room enough for the whole family.</p>
+      </div>
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+        <span class="arrow">←</span>
+        <span class="arrow">→</span>
+        <a href="rooms.html" class="btn btn--ghost">All rooms</a>
+      </div>
+    </div>
+
+    <div class="grid g4">
+      <article class="card">
+        <div class="ph card__img"><span>Room photo</span></div>
+        <div class="card__body">
+          <h3>Smart</h3>
+          <div class="specs">
+            <span class="spec">from 00 m²</span>
+            <span class="spec">up to 2 guests</span>
+            <span class="spec">1 double bed</span>
+          </div>
+          <p class="small">Ergonomic layout: what you need is at hand, nothing superfluous.</p>
+          <div class="card__foot">
+            <div class="price"><span class="small">from</span><b>00 000 ₽</b><span class="small">/ night</span></div>
+            <a href="room.html" class="link">Details</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph card__img"><span>Room photo</span></div>
+        <div class="card__body">
+          <h3>Apartment</h3>
+          <div class="specs">
+            <span class="spec">25 m²</span>
+            <span class="spec">up to 2 guests</span>
+            <span class="spec">kitchen area</span>
+          </div>
+          <p class="small">Home comfort when travelling: cook and live at your own pace.</p>
+          <div class="card__foot">
+            <div class="price"><span class="small">from</span><b>00 000 ₽</b><span class="small">/ night</span></div>
+            <a href="room.html" class="link">Details</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph card__img"><span>Room photo</span></div>
+        <div class="card__body">
+          <h3>Family Junior Suite</h3>
+          <div class="specs">
+            <span class="spec">from 00 m²</span>
+            <span class="spec">up to 4 guests</span>
+            <span class="spec">living room &amp; bedroom</span>
+          </div>
+          <p class="small">A living room with a kitchen and a separate bedroom — everyone has their own place.</p>
+          <div class="card__foot">
+            <div class="price"><span class="small">from</span><b>00 000 ₽</b><span class="small">/ night</span></div>
+            <a href="room.html" class="link">Details</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph card__img"><span>Room photo</span></div>
+        <div class="card__body">
+          <h3>Suite with Terrace</h3>
+          <div class="specs">
+            <span class="spec">from 00 m²</span>
+            <span class="spec">up to 3 guests</span>
+            <span class="spec">panoramic terrace</span>
+          </div>
+          <p class="small">A private terrace with a panoramic city view and sunset.</p>
+          <div class="card__foot">
+            <div class="price"><span class="small">from</span><b>00 000 ₽</b><span class="small">/ night</span></div>
+            <a href="room.html" class="link">Details</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Apartments for long stays -->
+    <div class="mice" style="margin-top:28px">
+      <div class="mice__left">
+        <span class="icon"></span>
+        <div>
+          <h4>Apartments for long stays</h4>
+          <span class="small">Like home, only better: your own kitchen, your own rhythm and hotel service for 7, 14, 30 nights and longer.</span>
+        </div>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a href="apartments.html" class="btn btn--sm">Apartments for long stays</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02.1 CHILDREN AND PETS ============ -->
+<section class="sec">
+  <div class="wrap">
+    <div class="policy">
+      <div class="policy__box" id="kids">
+        <div class="eyebrow" style="margin-bottom:0">Good space for the whole family</div>
+        <h3>For children</h3>
+        <p class="small">Bring your children, not half a suitcase of children’s things: a cot, a bathrobe and a toy will be waiting in the room. Tell us your children’s ages when booking, and we will prepare the room in advance. Children under 3 stay with their parents free of charge.</p>
+        <div><a href="kids.html" class="btn btn--ghost btn--sm">For children</a></div>
+      </div>
+      <div class="policy__box" id="pets">
+        <div class="eyebrow" style="margin-bottom:0">Company with a tail</div>
+        <h3>With a pet</h3>
+        <p class="small">With a dog? Good. A big one? That’s fine too. With a cat? Of course! Tell us about your pet when booking — species, breed and weight — and we will prepare the room. The rules fit on one page.</p>
+        <div><a href="pets.html" class="btn btn--ghost btn--sm">Rules for guests with pets</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 SPECIAL OFFERS ============ -->
+<section class="sec sec--alt" id="offers">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">A good sign</div>
+        <h2>Special offers</h2>
+        <p class="lead">A good sign: there is an offer for you. Rates for families and couples, long stays and business trips, sports teams and fans. Choose your occasion — the terms are already prepared.</p>
+      </div>
+      <a href="offers.html" class="btn btn--ghost">All offers</a>
+    </div>
+
+    <div class="tags">
+      <span class="tagbtn is-on">All</span>
+      <span class="tagbtn">Families</span>
+      <span class="tagbtn">Long stay</span>
+      <span class="tagbtn">Business</span>
+      <span class="tagbtn">Sport</span>
+    </div>
+
+    <div class="grid g3">
+      <article class="card">
+        <div class="ph card__img"><span>Photo</span></div>
+        <div class="card__body">
+          <span class="spec" style="align-self:flex-start">Families</span>
+          <h3>“The Whole Family”</h3>
+          <p class="small">Bring your children, not half a suitcase of children’s things. A discount on a second room for the children, a cot, a bathrobe and a toy in the room, late check-out on the day of departure.</p>
+          <div class="card__foot">
+            <span class="small">Fri — Sun</span>
+            <a href="offers.html" class="link">Terms</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph card__img"><span>Photo</span></div>
+        <div class="card__body">
+          <span class="spec" style="align-self:flex-start">Long stay</span>
+          <h3>“Like Home, Only Better”</h3>
+          <p class="small">Apartments with a full kitchen for 7, 14 and 30 nights and longer. Your own kitchen, your own rhythm and hotel service: scheduled cleaning, laundry, pets welcome.</p>
+          <div class="card__foot">
+            <span class="small">from 7 nights</span>
+            <a href="apartments.html" class="link">Terms</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph card__img"><span>Photo</span></div>
+        <div class="card__body">
+          <span class="spec" style="align-self:flex-start">Sport</span>
+          <h3>Sports package</h3>
+          <p class="small">Before the start — rest, the pool and a champion’s breakfast. You bring the luck for the game. The whole team in one hotel: group rates, meals on schedule, a hall for debriefs.</p>
+          <div class="card__foot">
+            <span class="small">for teams</span>
+            <a href="offers.html#sport" class="link">Terms</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 POOL AND SAUNA ============ -->
+<section class="sec" id="spa">
+  <div class="wrap">
+    <div class="split">
+      <div class="ph split__media"><span>Pool photo</span></div>
+      <div class="split__body">
+        <div class="eyebrow">Good energy</div>
+        <h2>Pool, sauna and gym</h2>
+        <p class="lead" style="margin-top:14px">Energy after a journey, a match or a long day. A swim and a workout in the morning, the Finnish sauna in the evening. For hotel guests the pool and sauna are free every day from 7:00 to 19:00, the gym from 7:00 to 23:00.</p>
+        <div class="split__list">
+          <div><span class="icon"></span><div><h4>Pool</h4><span class="small">Free swimming according to the schedule; armbands and swim rings for children</span></div></div>
+          <div><span class="icon"></span><div><h4>Finnish sauna</h4><span class="small">Next to the pool — after a swim or a conference</span></div></div>
+          <div><span class="icon"></span><div><h4>Gym</h4><span class="small">Cardio and strength equipment, from 7:00</span></div></div>
+          <div><span class="icon"></span><div><h4>Schedule and rules</h4><span class="small">Opening hours and what to bring</span></div></div>
+        </div>
+        <div class="split__btns">
+          <a href="spa.html#prices" class="btn">Schedule and prices</a>
+          <a href="spa.html#signup" class="btn btn--ghost">Sign up</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 RESTAURANT ============ -->
+<section class="sec sec--alt" id="rest">
+  <div class="wrap">
+    <div class="split split--rev">
+      <div class="ph split__media"><span>Restaurant photo</span></div>
+      <div class="split__body">
+        <div class="eyebrow">Good taste</div>
+        <h2>Beryozki restaurant</h2>
+        <p class="lead" style="margin-top:14px">The WELTON hotel restaurant is open 24/7 and welcomes neighbours from the Petrogradsky side. A breakfast that makes you want to get going, a business lunch and a dinner to celebrate a successful day. In the evening — the bar, signature sets by the brand chef and the live sound of the vintage grand piano in the lobby.</p>
+        <div class="split__list">
+          <div><span class="icon"></span><div><h4>Menu</h4><span class="small">Main and children’s menu, bar list, the Clover Menu</span></div></div>
+          <div><span class="icon"></span><div><h4>Breakfasts</h4><span class="small">Every morning, included in the stay</span></div></div>
+          <div><span class="icon"></span><div><h4>Opening hours</h4><span class="small">Restaurant — 24 hours, bar and room service</span></div></div>
+          <div><span class="icon"></span><div><h4>Banquets</h4><span class="small">Celebrations at Beryozki — from 3,500 ₽ per guest</span></div></div>
+        </div>
+        <div class="split__btns">
+          <a href="restaurant.html#booking" class="btn">Book a table</a>
+          <a href="restaurant.html#menu" class="btn btn--ghost">View the menu</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 EVENTS ============ -->
+<section class="sec" id="events">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">Good company</div>
+        <h2>Events</h2>
+        <p class="lead">Everything people get together for: business meetings and conferences, family celebrations, banquets, friends. Three halls — Point of Growth, Stability and Success — banquets at Beryozki and rooms for everyone who came together. We will think through the details so that your time comes together.</p>
+      </div>
+      <a href="events.html" class="btn btn--ghost">All venues</a>
+    </div>
+
+    <div class="grid g3">
+      <article class="card">
+        <div class="ph card__img evt__img"><span>Hall photo</span></div>
+        <div class="card__body">
+          <h3>Business and corporate</h3>
+          <div class="specs">
+            <span class="spec">3 halls</span>
+            <span class="spec">up to 65 guests</span>
+            <span class="spec">38.5–72.4 m²</span>
+          </div>
+          <p class="small">Conferences, training sessions, negotiations and strategy sessions. Coffee breaks right on time, participants stay in the same building.</p>
+          <div class="card__foot">
+            <span class="small">Seating · equipment · coffee breaks</span>
+            <a href="events-business.html" class="link">Details</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph card__img evt__img"><span>Venue photo</span></div>
+        <div class="card__body">
+          <h3>Weddings</h3>
+          <div class="specs">
+            <span class="spec">packages</span>
+            <span class="spec">from 3,500 ₽ per guest</span>
+            <span class="spec">bridal suite</span>
+          </div>
+          <p class="small">A banquet at Beryozki, a bridal suite and accommodation for guests in one place. The celebration is yours, all the details are ours.</p>
+          <div class="card__foot">
+            <a href="events-wedding.html" class="link">Details</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph card__img evt__img"><span>Hall photo</span></div>
+        <div class="card__body">
+          <h3>Private</h3>
+          <div class="specs">
+            <span class="spec">anniversaries</span>
+            <span class="spec">birthdays</span>
+            <span class="spec">children’s parties</span>
+          </div>
+          <p class="small">Anniversaries, birthdays, children’s parties and reunions with friends. We put the menu together for the occasion and the number of guests.</p>
+          <div class="card__foot">
+            <a href="events-private.html" class="link">Details</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="mice">
+      <div class="mice__left">
+        <span class="icon"></span>
+        <div>
+          <h4>Event manager</h4>
+          <span class="small">Your personal manager will choose the hall and seating, send an estimate, agree the menu and be there on the day of the event.</span>
+        </div>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a href="events.html#request" class="btn btn--sm">Send a request</a>
+        <a href="tel:+78123465555" class="btn btn--ghost btn--sm">+7 (812) 346-55-55, ext. 2</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 SOCIAL MEDIA ============ -->
+<section class="sec sec--alt" id="life">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">Hotel life</div>
+        <h2>Follow us</h2>
+        <p class="lead">A clover on cappuccino foam, a new dish at Beryozki, an evening by the piano and the Lucky Leaf results. How good days come together at WELTON — on our social media.</p>
+      </div>
+      <div style="display:flex;gap:10px;align-items:center">
+        <span class="arrow">←</span>
+        <span class="arrow">→</span>
+      </div>
+    </div>
+    <div class="reel">
+      <div class="ph reel__item"><span>Video</span></div>
+      <div class="ph reel__item"><span>Video</span></div>
+      <div class="ph reel__item"><span>Video</span></div>
+      <div class="ph reel__item"><span>Video</span></div>
+      <div class="ph reel__item"><span>Video</span></div>
+    </div>
+    <div class="socials">
+      <a href="#" class="btn btn--ghost btn--sm">VK</a>
+      <a href="#" class="btn btn--ghost btn--sm">Telegram</a>
+      <a href="#" class="btn btn--ghost btn--sm">MAX</a>
+      <a href="life.html" class="btn btn--ghost btn--sm">Photo gallery</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 08 REVIEWS ============ -->
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">Everything comes together here</div>
+        <h2>Guest reviews</h2>
+        <p class="lead">More than 500 reviews on Yandex Maps. Guests write about spacious rooms, delicious breakfasts, a convenient location and people who remember the little things. We read and reply to every review.</p>
+      </div>
+      <a href="life.html" class="btn btn--ghost">All reviews on Yandex Maps</a>
+    </div>
+    <div class="rev">
+      <div class="rev__score">
+        <div class="stars"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="rev__num">0.0</div>
+        <div class="small">Rating from Yandex Maps widget</div>
+        <div class="small">500+ reviews</div>
+      </div>
+      <div class="ph rev__widget"><span>Yandex Maps reviews widget</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 09 MAP ============ -->
+<section class="sec map" style="padding:0" id="contacts">
+  <div class="ph map__ph" style="border-radius:0;border-left:0;border-right:0"><span>Map</span></div>
+  <div class="wrap" style="position:absolute;inset:0;pointer-events:none">
+    <div class="map__card" style="pointer-events:auto">
+      <div class="eyebrow">How to get here</div>
+      <h3>11 Malaya Raznochinnaya St., bldg. 1, St Petersburg</h3>
+      <p class="small" style="margin-top:10px">The historic part of the Petrogradsky side: the Neva embankment, Chkalovskaya metro station and the city’s main sports arenas are close by.</p>
+      <div class="map__row"><span class="icon sm"></span><div><h4>Metro</h4><span class="small">Chkalovskaya — 5–7 minutes on foot</span></div></div>
+      <div class="map__row"><span class="icon sm"></span><div><h4>Parking</h4><span class="small">Open-air and covered, at the hotel entrance</span></div></div>
+      <div class="map__row"><span class="icon sm"></span><div><h4>Transfer and taxi</h4><span class="small">Pulkovo — 25–45 minutes, Moskovsky railway station — about 25 minutes</span></div></div>
+      <a href="#" class="btn btn--wide" style="margin-top:20px">Get directions</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10 REQUEST FORM ============ -->
+<section class="sec">
+  <div class="wrap">
+    <div class="form">
+      <div>
+        <div class="eyebrow">We are here for you</div>
+        <h2>Any questions?</h2>
+        <p class="lead" style="margin-top:14px">Tell us what you are planning and we will suggest a room, a rate or an event format. We take calls 24/7.</p>
+        <div class="split__list">
+          <div><span class="icon"></span><div><h4>+7 (812) 346-55-55</h4><span class="small">24/7</span></div></div>
+          <div><span class="icon"></span><div><h4>info@weltonhotel.ru</h4><span class="small">Booking and general questions</span></div></div>
+          <div><span class="icon"></span><div><h4>sales@weltonhotel.ru, ext. 2</h4><span class="small">Events and groups</span></div></div>
+        </div>
+      </div>
+      <div class="booking__box">
+        <div class="form__grid">
+          <div class="fld"><label>Name</label><div class="ctl"><span>&nbsp;</span></div></div>
+          <div class="fld"><label>Phone</label><div class="ctl"><span>+7 (___) ___-__-__</span></div></div>
+          <div class="fld"><label>E-mail</label><div class="ctl"><span>&nbsp;</span></div></div>
+          <div class="fld"><label>Topic</label><div class="ctl"><span>Booking</span><span>▾</span></div></div>
+          <div class="fld fld--full"><label>Message</label><div class="ctl ctl--area"><span>&nbsp;</span></div></div>
+        </div>
+        <label class="check"><i></i><span class="small">I agree to the processing of my personal data and to the privacy policy.</span></label>
+        <button class="btn btn--wide" style="margin-top:18px">Send a request</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><p class="final">We look forward to seeing you at WELTON.</p></div>
+
+<!-- ============ FOOTER ============ -->
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr__grid">
+      <div>
+        <a href="en.html" class="logo" style="margin-bottom:18px">
+          <span>
+            <span class="logo__txt">WELTON</span><br>
+            <span class="logo__sub">Hotel and apartments</span>
+          </span>
+        </a>
+        <div class="small" style="color:#8d8d8d">WELTON Hotel and apartments on the Petrogradsky side. A place that sets a good tone for the day.</div>
+        <div class="small" style="color:#8d8d8d;margin-top:12px">11 Malaya Raznochinnaya St., bldg. 1,<br>St Petersburg, 197110</div>
+        <div style="margin-top:16px;font-weight:650">+7 (812) 346-55-55</div>
+        <div class="small" style="color:#8d8d8d">info@weltonhotel.ru</div>
+        <div style="display:flex;gap:10px;margin-top:18px">
+          <span class="icon sm"></span><span class="icon sm"></span><span class="icon sm"></span>
+        </div>
+        <div class="xs" style="color:#8d8d8d;margin-top:12px">#WELTON · #WhereLuckLives · #GoodTone · #LuckyLeaf · #PetrogradskySide</div>
+      </div>
+      <div>
+        <h4>Hotel</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="apartments.html">Long-stay apartments</a></li>
+          <li><a href="offers.html">Special offers</a></li>
+          <li><a href="services.html">Hotel services</a></li>
+          <li><a href="life.html">Hotel life</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Leisure</h4>
+        <ul>
+          <li><a href="spa.html">Pool and sauna</a></li>
+          <li><a href="restaurant.html">Beryozki restaurant</a></li>
+          <li><a href="restaurant.html#breakfast">Breakfasts</a></li>
+          <li><a href="kids.html">For children</a></li>
+          <li><a href="pets.html">With a pet</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Events</h4>
+        <ul>
+          <li><a href="events-business.html">Business</a></li>
+          <li><a href="events-wedding.html">Weddings</a></li>
+          <li><a href="events-private.html">Private</a></li>
+          <li><a href="events.html">Banquet menu</a></li>
+          <li><a href="visa.html">Visa support</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Documents</h4>
+        <ul>
+          <li><a href="loyalty.html">Loyalty programme</a></li>
+          <li><a href="partners.html">Partners</a></li>
+          <li><a href="rules.html">Hotel rules</a></li>
+          <li><a href="kids.html#rules">Children’s policy</a></li>
+          <li><a href="pets.html">Rules for guests with pets</a></li>
+          <li><a href="privacy.html">Privacy policy</a></li>
+          <li><a href="offer.html">Public offer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ftr__bot">
+      <span>© 2026 WELTON Hotel and apartments</span>
+      <span>Unified Register number С782024022285</span>
+    </div>
+  </div>
+</footer>
+
+<script src="menu.js" defer></script>
+</body>
+</html>

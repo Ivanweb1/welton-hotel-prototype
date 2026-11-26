@@ -58,9 +58,10 @@
     var dotsBox = sl.querySelector('.slider__dots');
     if (slides.length < 2) { if (dotsBox) dotsBox.remove(); return; }
     var i = 0, timer = null, delay = Number(sl.dataset.auto) || 0;
+    var isEn = document.documentElement.lang === 'en';
     var dots = slides.map(function (_, k) {
       var b = document.createElement('button');
-      b.type = 'button'; b.setAttribute('aria-label', 'Слайд ' + (k + 1));
+      b.type = 'button'; b.setAttribute('aria-label', (isEn ? 'Slide ' : 'Слайд ') + (k + 1));
       b.addEventListener('click', function () { go(k); restart(); });
       dotsBox.appendChild(b); return b;
     });
@@ -141,6 +142,15 @@
   if (logo) logo.src = logo.getAttribute('src').replace('_primary', '_porcelain');
 })();
 
+// сохраняем ?theme=... и ?hero=... при переключении RU / EN
+(function () {
+  if (!location.search) return;
+  document.querySelectorAll('.hdr__lang a, .menu__lang a').forEach(function (a) {
+    var href = a.getAttribute('href');
+    if (href && href !== '#' && href.indexOf('?') === -1) a.setAttribute('href', href + location.search);
+  });
+})();
+
 /* пометки на фото мероприятий — в одну строку, лишнее сворачиваем в «+N» */
 (function () {
   function fit() {
@@ -168,10 +178,11 @@
 
 /* отзывы: «Читать полностью» раскрывает текст на месте */
 document.querySelectorAll('.gr__more').forEach(function (btn) {
+  var isEn = document.documentElement.lang === 'en';
   btn.addEventListener('click', function () {
     var t = btn.previousElementSibling;
     var open = t.classList.toggle('is-open');
-    btn.textContent = open ? 'Свернуть' : 'Читать полностью';
+    btn.textContent = isEn ? (open ? 'Collapse' : 'Read more') : (open ? 'Свернуть' : 'Читать полностью');
   });
 });
 
