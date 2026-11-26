@@ -2289,7 +2289,7 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
 }
 @media (max-width: 720px) {
   /* единая шкала вертикальных отступов секций и шапок */
-  .sec { padding-top: 64px; }
+  .sec { padding-top: 80px; }
   .sec--near { padding-top: 20px; }
   .quick { padding: 24px 0 0; }
   .sec__head,
