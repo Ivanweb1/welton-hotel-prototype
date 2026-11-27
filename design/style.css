@@ -2558,11 +2558,15 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
 /* панель фильтров и сортировки */
 .cat-sec { padding-top: 40px; }
 .catbar {
-  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 24px;
+  display: flex; flex-wrap: nowrap; justify-content: space-between; align-items: center; gap: 16px;
   margin-bottom: 28px;
 }
 .catbar__filters {
-  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+  min-width: 0;
+}
+.catbar__filters .tagbtn {
+  height: 40px; padding: 0 14px; font-size: 13.5px; white-space: nowrap;
 }
 .tagbtn__n {
   margin-left: 5px;
@@ -2576,20 +2580,20 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   color: var(--teal-dark);
 }
 .catbar__select-ico {
-  position: absolute; left: 14px; pointer-events: none;
+  position: absolute; left: 13px; pointer-events: none;
   color: var(--teal);
 }
 .catbar__select-arr {
-  position: absolute; right: 14px; pointer-events: none;
+  position: absolute; right: 12px; pointer-events: none;
   color: var(--muted);
 }
 .catbar__select select {
   appearance: none; -webkit-appearance: none;
-  height: 42px; padding: 0 36px 0 36px;
+  height: 40px; padding: 0 32px 0 34px;
   border-radius: 999px;
   border: 1px solid rgba(39, 96, 101, .2);
   background: var(--porcelain-pale);
-  font: 500 14px/1 var(--font); color: var(--teal-dark);
+  font: 500 13.5px/1 var(--font); color: var(--teal-dark);
   cursor: pointer; outline: none;
   transition: border-color .2s, background .2s;
 }
@@ -2764,6 +2768,7 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
 .sec--cta .manager { margin-top: 0; }
 
 @media (max-width: 1080px) {
+  .catbar { flex-wrap: wrap; }
   .phero__grid { grid-template-columns: minmax(0, 1fr); gap: 28px; margin-bottom: 28px; }
   .phero__media { min-height: 300px; border-radius: 64px 20px 64px 20px; }
   .rcard { grid-template-columns: minmax(0, 1fr); }
