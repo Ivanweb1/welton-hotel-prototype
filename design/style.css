@@ -2900,7 +2900,7 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   .cta-help__act { width: 100%; flex-direction: column; align-items: stretch; }
   .cta-help__act .btn { width: 100%; }
   .phero { padding: 104px 0 0; }
-  .phero__grid { display: flex; flex-direction: column; gap: 0; margin-bottom: 24px; }
+  .phero__grid { display: flex; flex-direction: column; align-items: stretch; gap: 0; margin-bottom: 24px; }
   .phero__head { display: contents; }
   .crumbs { order: 1; margin-bottom: 14px; }
   .phero__eyebrow { order: 2; }
