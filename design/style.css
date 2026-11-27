@@ -2955,6 +2955,14 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   .rcard__nav--prev { left: 10px; }
   .rcard__nav--next { right: 10px; }
   .rcard__body { padding: 20px; gap: 14px; }
+  .rcard__amens { gap: 4px 0; }
+  .rcard__amens li.is-key { margin-right: 100%; margin-bottom: 6px; }
+  .rcard__amens li:not(.is-key) {
+    padding: 0; background: none; border-radius: 0;
+    font-size: 13px; font-weight: 400; color: var(--muted);
+  }
+  .rcard__amens li:not(.is-key) svg { display: none; }
+  .rcard__amens li:not(.is-key) + li:not(.is-key)::before { content: '·'; margin: 0 7px; opacity: .5; }
   .rcard__head { flex-direction: column; gap: 8px; }
   .rcard__price { text-align: left; }
   .rcard__foot { flex-direction: column; align-items: stretch; }
