@@ -26,10 +26,10 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
 
   // фильтр спецпредложений
-  var tagBtns = document.querySelectorAll('.tagbtn');
-  tagBtns.forEach(function (btn) {
+  var offerBtns = document.querySelectorAll('.offers__bar .tagbtn');
+  offerBtns.forEach(function (btn) {
     btn.addEventListener('click', function () {
-      tagBtns.forEach(function (b) { b.classList.toggle('is-on', b === btn); });
+      offerBtns.forEach(function (b) { b.classList.toggle('is-on', b === btn); });
       var f = btn.dataset.filter;
       var offers = document.querySelectorAll('.offer');
       var any = Array.prototype.some.call(offers, function (o) { return o.dataset.cat === f; });
@@ -39,6 +39,53 @@
       });
     });
   });
+
+  // каталог номеров: фильтры и сортировка
+  var rcardsBox = document.querySelector('.rcards');
+  if (rcardsBox) {
+    var catBtns = document.querySelectorAll('.catbar__filters .tagbtn');
+    var sortBtns = document.querySelectorAll('.catbar__sort .sortbtn');
+    var countEl = document.getElementById('rooms-count');
+    var cards = Array.prototype.slice.call(rcardsBox.querySelectorAll('.rcard'));
+
+    function pluralCat(n) {
+      var m10 = n % 10, m100 = n % 100;
+      if (m10 === 1 && m100 !== 11) return n + ' категория';
+      if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return n + ' категории';
+      return n + ' категорий';
+    }
+
+    function applyFilter(f) {
+      var shown = 0;
+      cards.forEach(function (c) {
+        var tags = (c.dataset.tags || '').split(/\s+/);
+        var match = f === 'all' || tags.indexOf(f) !== -1;
+        c.classList.toggle('is-hidden', !match);
+        if (match) shown++;
+      });
+      if (countEl) countEl.textContent = pluralCat(shown);
+    }
+
+    catBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        catBtns.forEach(function (b) { b.classList.toggle('is-on', b === btn); });
+        applyFilter(btn.dataset.filter || 'all');
+      });
+    });
+
+    sortBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        sortBtns.forEach(function (b) { b.classList.toggle('is-on', b === btn); });
+        var by = btn.dataset.sort;
+        var sorted = cards.slice().sort(function (a, b) {
+          if (by === 'area') return Number(b.dataset.area || 0) - Number(a.dataset.area || 0);
+          if (by === 'guests') return Number(b.dataset.guests || 0) - Number(a.dataset.guests || 0);
+          return Number(a.dataset.order || 0) - Number(b.dataset.order || 0);
+        });
+        sorted.forEach(function (c) { rcardsBox.appendChild(c); });
+      });
+    });
+  }
 
   // стрелки у лент
   document.querySelectorAll('[data-scroll]').forEach(function (btn) {
@@ -91,7 +138,7 @@
 (function () {
   if (!('IntersectionObserver' in window)) return;
   document.documentElement.classList.add('js-reveal');
-  var sel = '.sec__head, .leaf, .room, .stay__text, .family__card, .offers__bar, .offer, .tonus__text, .tonus__media, .taste__media, .taste__text, .dine__main, .dine__text, .event, .manager, .reel, .reviews__score, .rev, .rsum, .gr, .contacts__map, .contacts__info, .ask__box, .qa__box, .pane';
+  var sel = '.sec__head, .leaf, .room, .rcard, .stay__text, .family__card, .offers__bar, .offer, .tonus__text, .tonus__media, .taste__media, .taste__text, .dine__main, .dine__text, .event, .manager, .reel, .reviews__score, .rev, .rsum, .gr, .contacts__map, .contacts__info, .ask__box, .qa__box, .pane';
   var els = document.querySelectorAll(sel);
   els.forEach(function (el) {
     el.setAttribute('data-rv', '');
