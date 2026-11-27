@@ -2846,7 +2846,6 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   padding: 28px 36px;
   border-radius: var(--r);
   background: var(--porcelain);
-  border: 1px solid rgba(39, 96, 101, .12);
 }
 .cta-help__main {
   display: flex; align-items: stretch; gap: 18px;
