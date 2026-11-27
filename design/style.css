@@ -2645,6 +2645,15 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
 .stay__text .btn--ghost { background: transparent; color: var(--teal); }
 .stay__text .btn--ghost:hover { background: var(--teal); color: var(--porcelain-pale); }
 
+.sec__head--stack {
+  display: flex !important;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+.sec__head--stack .eyebrow { margin-bottom: 0; }
+
 .sec--cta { padding-top: 64px; padding-bottom: 24px; }
 .sec--cta .manager { margin-top: 0; }
 
