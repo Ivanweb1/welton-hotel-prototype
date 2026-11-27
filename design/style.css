@@ -2835,8 +2835,8 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   display: flex !important;
   flex-direction: column;
   align-items: flex-start;
-  gap: 10px;
-  margin-bottom: 32px;
+  gap: 8px;
+  margin-bottom: 28px;
 }
 .sec__head--stack .eyebrow { margin-bottom: 0; }
 
@@ -2978,6 +2978,7 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   .rcard__btns .btn { width: 100%; padding: 0 14px; }
   .stay__facts { grid-template-columns: 1fr; }
   .family--rooms { gap: 20px; }
+  .sec__head--stack { gap: 6px; row-gap: 6px; margin-bottom: 20px; }
   .family--rooms .family__body { padding: 20px; }
   .family--rooms .family__body h3 { font-size: 22px; }
   .family__facts { grid-template-columns: 1fr; gap: 8px; }
