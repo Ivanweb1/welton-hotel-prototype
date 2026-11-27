@@ -2518,18 +2518,11 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   max-width: 56ch;
 }
 .phero__note {
-  display: flex; align-items: center; gap: 12px;
-  margin-top: 20px; padding: 12px 16px;
-  border-radius: 16px;
-  background: var(--porcelain);
-  font-size: 13.5px; line-height: 1.46;
-  color: var(--text);
-  width: 100%;
-}
-.phero__note-ico {
-  display: inline-grid; place-items: center; flex-shrink: 0;
-  width: 32px; height: 32px; border-radius: 10px;
-  background: var(--porcelain-pale); color: var(--teal);
+  margin-top: 18px; padding: 2px 0 2px 16px;
+  border-left: 2px solid var(--apricot);
+  font-size: 14.5px; line-height: 1.55;
+  color: var(--teal-dark);
+  max-width: 56ch;
 }
 .phero__media {
   position: relative;
@@ -2908,7 +2901,7 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   .phero__media { order: 4; width: 100%; height: 210px; min-height: 210px; margin-top: 18px; border-radius: 48px 16px 48px 16px; }
   .phero__badge { left: 14px; bottom: 14px; font-size: 12px; padding: 6px 12px; }
   .phero__lead { order: 5; font-size: 14.5px; line-height: 1.52; margin-top: 18px; }
-  .phero__note { order: 6; flex-direction: column; align-items: flex-start; gap: 8px; margin-top: 14px; padding: 14px 16px; font-size: 13.5px; line-height: 1.48; }
+  .phero__note { order: 6; margin-top: 14px; padding: 2px 0 2px 14px; font-size: 13.5px; line-height: 1.5; }
 
   /* компактная 2-колоночная форма бронирования на мобильном */
   .book {
