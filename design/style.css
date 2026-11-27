@@ -2900,12 +2900,15 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   .cta-help__act { width: 100%; flex-direction: column; align-items: stretch; }
   .cta-help__act .btn { width: 100%; }
   .phero { padding: 104px 0 0; }
-  .phero__title { font-size: clamp(30px, 8.2vw, 40px); }
-  .crumbs { margin-bottom: 14px; }
-  .phero__lead { font-size: 15px; margin-top: 14px; }
-  .phero__note { padding: 12px 14px; font-size: 13.5px; align-items: flex-start; }
-  .phero__media { min-height: 220px; border-radius: 48px 16px 48px 16px; }
+  .phero__grid { display: flex; flex-direction: column; gap: 0; margin-bottom: 24px; }
+  .phero__head { display: contents; }
+  .crumbs { order: 1; margin-bottom: 14px; }
+  .phero__eyebrow { order: 2; }
+  .phero__title { order: 3; font-size: clamp(30px, 8.2vw, 40px); }
+  .phero__media { order: 4; margin-top: 18px; min-height: 200px; border-radius: 48px 16px 48px 16px; }
   .phero__badge { left: 14px; bottom: 14px; font-size: 12px; padding: 6px 12px; }
+  .phero__lead { order: 5; font-size: 14.5px; line-height: 1.52; margin-top: 18px; }
+  .phero__note { order: 6; margin-top: 14px; padding: 11px 14px; font-size: 13px; line-height: 1.44; align-items: flex-start; }
   .catbar { flex-direction: column; align-items: flex-start; gap: 12px; margin-bottom: 20px; min-width: 0; max-width: 100%; }
   .sortdrop__menu { left: 0; right: auto; }
   .stay--rooms .stay__text { padding: 22px; }
