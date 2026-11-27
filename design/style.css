@@ -2896,20 +2896,25 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   .sec--cta { padding-top: 56px; padding-bottom: 56px; }
   .cta-help { padding: 22px; gap: 20px; }
   .cta-help__main { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .cta-help__ico { width: 52px; height: 52px; align-self: flex-start; }
   .cta-help__act { width: 100%; flex-direction: column; align-items: stretch; }
-  .cta-help__phone { align-items: stretch; }
-  .cta-help__phone span { text-align: center; }
   .cta-help__act .btn { width: 100%; }
   .phero { padding: 104px 0 0; }
   .crumbs { margin-bottom: 14px; }
   .phero__lead { font-size: 15px; margin-top: 14px; }
-  .phero__note { padding: 12px 14px; font-size: 13.5px; }
+  .phero__note { padding: 12px 14px; font-size: 13.5px; align-items: flex-start; }
   .phero__media { min-height: 220px; border-radius: 48px 16px 48px 16px; }
   .phero__badge { left: 14px; bottom: 14px; font-size: 12px; padding: 6px 12px; }
+  .catbar { gap: 12px; margin-bottom: 20px; }
+  .sortdrop__menu { left: 0; right: auto; }
   .stay--rooms .stay__text { padding: 22px; }
-  .stay__metrics b { font-size: 20px; }
+  .stay__metrics li { padding: 0 10px 0 0; }
+  .stay__metrics li + li { padding: 0 0 0 14px; }
+  .stay__metrics b { font-size: 19px; }
   .stay__perks { grid-template-columns: 1fr; }
   .stay__perks li, .stay__perks li:nth-child(2n) { padding: 0; }
+  .stay__btns { display: grid; grid-template-columns: 1fr; width: 100%; }
+  .stay__btns .btn { width: 100%; }
   .cat-sec { padding-top: 32px; }
   .catbar__filters {
     flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden;
@@ -2921,6 +2926,12 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   .catbar__filters::-webkit-scrollbar { display: none; }
   .catbar__filters .tagbtn { flex: 0 0 auto; white-space: nowrap; }
   .rcard__media { min-height: 230px; }
+  .rcard__badges { top: 12px; left: 12px; }
+  .rcard__media .slider__dots { top: 12px; right: 12px; }
+  .rcard__media .specs--ico { left: 12px; right: 12px; bottom: 12px; }
+  .rcard__nav { opacity: .88; width: 32px; height: 32px; font-size: 14px; }
+  .rcard__nav--prev { left: 10px; }
+  .rcard__nav--next { right: 10px; }
   .rcard__body { padding: 20px; gap: 14px; }
   .rcard__head { flex-direction: column; gap: 8px; }
   .rcard__price { text-align: left; }
