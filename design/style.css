@@ -2556,31 +2556,48 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
 }
 
 /* панель фильтров и сортировки */
-.cat-sec { padding-top: 48px; }
+.cat-sec { padding-top: 40px; }
 .catbar {
-  display: flex; flex-direction: column; gap: 20px;
-  margin-bottom: 36px;
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 24px;
+  margin-bottom: 28px;
 }
 .catbar__filters {
-  display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
 }
-.catbar__meta {
-  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;
-  padding-top: 18px;
-  border-top: 1px solid var(--line);
+.tagbtn__n {
+  margin-left: 5px;
+  font-size: 12px; font-weight: 500;
+  opacity: .58;
 }
-.catbar__count { font-size: 15px; color: var(--muted); }
-.catbar__count b { color: var(--teal-dark); font-weight: 700; }
-.catbar__sort { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-.catbar__label { font-size: 13px; color: var(--muted); margin-right: 4px; }
-.sortbtn {
-  height: 36px; padding: 0 16px; border-radius: 18px;
-  border: 1px solid var(--line); background: transparent;
-  font-size: 13px; font-weight: 500; color: var(--muted);
-  cursor: pointer; transition: background .2s, color .2s, border-color .2s;
+.tagbtn.is-on .tagbtn__n { opacity: .78; }
+.catbar__select {
+  position: relative;
+  display: inline-flex; align-items: center; flex-shrink: 0;
+  color: var(--teal-dark);
 }
-.sortbtn:hover { color: var(--teal-dark); border-color: rgba(39, 96, 101, .35); }
-.sortbtn.is-on { background: var(--teal); color: var(--porcelain-pale); border-color: var(--teal); }
+.catbar__select-ico {
+  position: absolute; left: 14px; pointer-events: none;
+  color: var(--teal);
+}
+.catbar__select-arr {
+  position: absolute; right: 14px; pointer-events: none;
+  color: var(--muted);
+}
+.catbar__select select {
+  appearance: none; -webkit-appearance: none;
+  height: 42px; padding: 0 36px 0 36px;
+  border-radius: 999px;
+  border: 1px solid rgba(39, 96, 101, .2);
+  background: var(--porcelain-pale);
+  font: 500 14px/1 var(--font); color: var(--teal-dark);
+  cursor: pointer; outline: none;
+  transition: border-color .2s, background .2s;
+}
+.catbar__select select:hover,
+.catbar__select select:focus-visible {
+  border-color: var(--teal);
+  background: #fff;
+}
 
 /* карточки категорий в каталоге */
 .rcards { display: grid; gap: 28px; }

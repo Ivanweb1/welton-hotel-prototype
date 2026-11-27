@@ -44,26 +44,15 @@
   var rcardsBox = document.querySelector('.rcards');
   if (rcardsBox) {
     var catBtns = document.querySelectorAll('.catbar__filters .tagbtn');
-    var sortBtns = document.querySelectorAll('.catbar__sort .sortbtn');
-    var countEl = document.getElementById('rooms-count');
+    var sortSelect = document.getElementById('rooms-sort');
     var cards = Array.prototype.slice.call(rcardsBox.querySelectorAll('.rcard'));
 
-    function pluralCat(n) {
-      var m10 = n % 10, m100 = n % 100;
-      if (m10 === 1 && m100 !== 11) return n + ' категория';
-      if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return n + ' категории';
-      return n + ' категорий';
-    }
-
     function applyFilter(f) {
-      var shown = 0;
       cards.forEach(function (c) {
         var tags = (c.dataset.tags || '').split(/\s+/);
         var match = f === 'all' || tags.indexOf(f) !== -1;
         c.classList.toggle('is-hidden', !match);
-        if (match) shown++;
       });
-      if (countEl) countEl.textContent = pluralCat(shown);
     }
 
     catBtns.forEach(function (btn) {
@@ -73,10 +62,9 @@
       });
     });
 
-    sortBtns.forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        sortBtns.forEach(function (b) { b.classList.toggle('is-on', b === btn); });
-        var by = btn.dataset.sort;
+    if (sortSelect) {
+      sortSelect.addEventListener('change', function () {
+        var by = sortSelect.value;
         var sorted = cards.slice().sort(function (a, b) {
           if (by === 'area') return Number(b.dataset.area || 0) - Number(a.dataset.area || 0);
           if (by === 'guests') return Number(b.dataset.guests || 0) - Number(a.dataset.guests || 0);
@@ -84,7 +72,7 @@
         });
         sorted.forEach(function (c) { rcardsBox.appendChild(c); });
       });
-    });
+    }
   }
 
   // стрелки у лент

@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Philosopher:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261127-7">
+<link rel="stylesheet" href="style.css?v=20261127-8">
 </head>
 <body>
 
@@ -154,24 +154,24 @@
   <div class="wrap">
     <div class="catbar">
       <div class="catbar__filters" role="tablist" aria-label="Фильтр категорий">
-        <button type="button" class="tagbtn is-on" data-filter="all">Все категории</button>
-        <button type="button" class="tagbtn" data-filter="rooms">Номера</button>
-        <button type="button" class="tagbtn" data-filter="apartments">Апартаменты с кухней</button>
-        <button type="button" class="tagbtn" data-filter="longstay">Надолго</button>
-        <button type="button" class="tagbtn" data-filter="terrace">С террасой</button>
-        <button type="button" class="tagbtn" data-filter="family">Для семьи</button>
-        <button type="button" class="tagbtn" data-filter="suite">Люксы</button>
-        <button type="button" class="tagbtn" data-filter="pets">С питомцем</button>
+        <button type="button" class="tagbtn is-on" data-filter="all">Все категории <span class="tagbtn__n">10</span></button>
+        <button type="button" class="tagbtn" data-filter="rooms">Номера <span class="tagbtn__n">3</span></button>
+        <button type="button" class="tagbtn" data-filter="apartments">Апартаменты с кухней <span class="tagbtn__n">6</span></button>
+        <button type="button" class="tagbtn" data-filter="longstay">Надолго <span class="tagbtn__n">5</span></button>
+        <button type="button" class="tagbtn" data-filter="terrace">С террасой <span class="tagbtn__n">4</span></button>
+        <button type="button" class="tagbtn" data-filter="family">Для семьи <span class="tagbtn__n">5</span></button>
+        <button type="button" class="tagbtn" data-filter="suite">Люксы <span class="tagbtn__n">4</span></button>
+        <button type="button" class="tagbtn" data-filter="pets">С питомцем <span class="tagbtn__n">10</span></button>
       </div>
-      <div class="catbar__meta">
-        <span class="catbar__count">Показано: <b id="rooms-count">10 категорий</b></span>
-        <div class="catbar__sort" role="group" aria-label="Сортировка">
-          <span class="catbar__label">Сортировка:</span>
-          <button type="button" class="sortbtn is-on" data-sort="price">По цене</button>
-          <button type="button" class="sortbtn" data-sort="area">По площади</button>
-          <button type="button" class="sortbtn" data-sort="guests">По вместимости</button>
-        </div>
-      </div>
+      <label class="catbar__select">
+        <svg class="catbar__select-ico" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h14M3 12h10M3 18h6M18 10v9m0 0-3-3m3 3 3-3"/></svg>
+        <select id="rooms-sort" aria-label="Сортировка категорий">
+          <option value="price">По цене</option>
+          <option value="area">По площади</option>
+          <option value="guests">По вместимости</option>
+        </select>
+        <svg class="catbar__select-arr" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </label>
     </div>
 
     <div class="rcards">
@@ -769,6 +769,6 @@
   <span>Забронировать</span>
 </a>
 
-<script src="script.js?v=20261127-2" defer></script>
+<script src="script.js?v=20261127-3" defer></script>
 </body>
 </html>
