@@ -2749,24 +2749,29 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
 .family__foot { margin-top: auto; }
 
 .stay--rooms {
-  min-height: 540px;
-  padding-top: 56px; padding-bottom: 56px;
+  min-height: 520px;
+  padding-top: 52px; padding-bottom: 52px;
 }
-.stay--rooms .stay__text { width: 540px; padding: 34px 38px; }
-.stay--rooms .eyebrow { margin-bottom: 10px; }
+.stay--rooms .stay__text {
+  width: 530px; padding: 34px 38px;
+  gap: 0;
+}
+.stay--rooms .eyebrow { margin: 0 0 10px; }
 .stay--rooms .stay__text h3 {
+  margin: 0;
   font-size: clamp(24px, 2.2vw, 31px);
   line-height: 1.14;
   letter-spacing: -.02em;
 }
 .stay--rooms .stay__text p {
-  margin-top: 12px;
+  margin: 12px 0 0;
   font-size: 15px;
   line-height: 1.55;
 }
 .stay__metrics {
-  display: flex; flex-wrap: wrap; gap: 16px 32px;
-  margin: 20px 0 16px; padding-top: 18px;
+  display: flex; flex-wrap: wrap; gap: 16px 28px;
+  width: 100%;
+  margin: 20px 0 0; padding: 18px 0 0;
   border-top: 1px solid var(--line);
 }
 .stay__metrics li { display: grid; gap: 2px; }
@@ -2776,17 +2781,24 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   letter-spacing: -.02em; color: var(--teal-dark); white-space: nowrap;
 }
 .stay__metrics span { font-size: 13px; color: var(--muted); }
-.stay__chips {
-  display: flex; flex-wrap: wrap; gap: 7px;
-  margin: 0 0 22px;
+.stay__perks {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 16px;
+  width: 100%;
+  margin: 18px 0 0; padding: 16px 0 0;
+  border-top: 1px solid var(--line);
 }
-.stay__chips li {
-  padding: 6px 12px; border-radius: 999px;
-  background: var(--porcelain);
-  font-size: 13px; font-weight: 500; color: var(--text);
+.stay__perks li {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 13.5px; font-weight: 500; line-height: 1.3; color: var(--text);
+}
+.stay__perk-ico {
+  display: inline-grid; place-items: center; flex-shrink: 0;
+  width: 28px; height: 28px; border-radius: 9px;
+  background: var(--porcelain); color: var(--teal);
 }
 .stay--rooms .stay__img .slider__dots { top: 28px; bottom: auto; }
-.stay__btns { display: flex; flex-wrap: wrap; gap: 10px; }
+.stay__btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.stay--rooms .stay__text .btn { margin-top: 0; }
 .stay__text .btn--ghost { background: transparent; color: var(--teal); }
 .stay__text .btn--ghost:hover { background: var(--teal); color: var(--porcelain-pale); }
 
@@ -2824,6 +2836,7 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   .stay__metrics { gap: 14px 20px; }
   .stay__metrics li + li { padding-left: 18px; }
   .stay__metrics b { font-size: 20px; }
+  .stay__perks { grid-template-columns: 1fr; }
   .cat-sec { padding-top: 32px; }
   .catbar__filters {
     flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden;
