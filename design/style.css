@@ -2920,7 +2920,8 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   .book__fld {
     padding: 10px 14px !important;
     border-radius: 14px !important;
-    background: var(--porcelain);
+    background: var(--porcelain-light);
+    border: 1px solid rgba(39, 96, 101, .08);
     box-shadow: none !important;
   }
   .book__fld + .book__fld::before { display: none !important; }
