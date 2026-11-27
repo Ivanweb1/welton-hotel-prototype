@@ -2719,31 +2719,62 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
 .rcard__btns { display: flex; flex-wrap: wrap; gap: 10px; }
 
 /* визуальные плашки-факты в карточках «Детям» / «С питомцем» на rooms.html */
-.family--rooms .family__card { display: flex; flex-direction: column; }
-.family--rooms .family__body { display: flex; flex-direction: column; flex: 1; }
+.family--rooms { gap: 28px; }
+.family--rooms .family__card {
+  display: flex; flex-direction: column;
+  background: var(--porcelain-pale);
+  border: 1px solid rgba(39, 96, 101, .1);
+  border-radius: var(--r);
+  overflow: hidden;
+  transition: transform .3s, box-shadow .3s;
+}
+.family--rooms .family__card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+.family--rooms .family__img {
+  border-radius: 0;
+  aspect-ratio: 16 / 10;
+}
+.family--rooms .family__img img {
+  width: 100%; height: 100%; object-fit: cover;
+  border-radius: 0;
+}
+.family--rooms .family__body {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 26px 28px 28px;
+}
+.family--rooms .family__body h3 {
+  font-size: 26px; line-height: 1.2;
+  color: var(--teal-dark);
+}
+.family--rooms .family__body p {
+  margin-top: 10px;
+  font-size: 15px; line-height: 1.58;
+}
 .family__facts {
   display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px;
-  margin: 20px 0 22px;
+  margin: 18px 0 22px;
 }
 .family__facts li {
   display: flex; flex-direction: column; gap: 4px;
-  padding: 14px 14px 15px;
+  padding: 13px 13px 14px;
   border-radius: 16px;
   background: var(--porcelain);
 }
 .family__ico {
   display: inline-grid; place-items: center;
-  width: 32px; height: 32px; margin-bottom: 4px;
-  border-radius: 10px;
+  width: 30px; height: 30px; margin-bottom: 4px;
+  border-radius: 9px;
   background: var(--porcelain-pale);
   color: var(--apricot);
 }
 .family__facts b {
-  font-size: 14px; font-weight: 700; line-height: 1.25;
+  font-size: 13.5px; font-weight: 700; line-height: 1.25;
   color: var(--teal-dark);
 }
 .family__facts span:last-child {
-  font-size: 12.5px; line-height: 1.4;
+  font-size: 12.5px; line-height: 1.38;
   color: var(--muted);
 }
 .family__foot { margin-top: auto; }
@@ -2854,6 +2885,9 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   .rcard__btns { display: grid; grid-template-columns: 1fr 1fr; }
   .rcard__btns .btn { width: 100%; padding: 0 14px; }
   .stay__facts { grid-template-columns: 1fr; }
+  .family--rooms { gap: 20px; }
+  .family--rooms .family__body { padding: 20px; }
+  .family--rooms .family__body h3 { font-size: 22px; }
   .family__facts { grid-template-columns: 1fr; gap: 8px; }
   .family__facts li {
     display: grid; grid-template-columns: 32px 1fr; column-gap: 12px; row-gap: 2px;
