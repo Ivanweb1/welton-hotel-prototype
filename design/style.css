@@ -2749,6 +2749,7 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
 .family__foot { margin-top: auto; }
 
 .stay--rooms {
+  margin-top: 0 !important;
   min-height: 520px;
   padding-top: 52px; padding-bottom: 52px;
 }
