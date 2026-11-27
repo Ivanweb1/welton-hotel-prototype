@@ -2797,7 +2797,6 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   width: 28px; height: 28px; border-radius: 9px;
   background: var(--porcelain); color: var(--teal);
 }
-.stay--rooms .stay__img .slider__dots { top: 28px; bottom: auto; }
 .stay__btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
 .stay--rooms .stay__text .btn { margin-top: 0; }
 .stay__text .btn--ghost { background: transparent; color: var(--teal); }
@@ -2824,7 +2823,6 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   .rcard__body { padding: 26px; }
   .stay--rooms { min-height: 0; padding-top: 0; padding-bottom: 0; }
   .stay--rooms .stay__text { width: auto; padding: 28px; }
-  .stay--rooms .stay__img .slider__dots { top: 16px; right: 16px; bottom: auto; }
 }
 @media (max-width: 720px) {
   .phero { padding: 104px 0 0; }
