@@ -2900,12 +2900,13 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   .cta-help__act { width: 100%; flex-direction: column; align-items: stretch; }
   .cta-help__act .btn { width: 100%; }
   .phero { padding: 104px 0 0; }
+  .phero__title { font-size: clamp(30px, 8.2vw, 40px); }
   .crumbs { margin-bottom: 14px; }
   .phero__lead { font-size: 15px; margin-top: 14px; }
   .phero__note { padding: 12px 14px; font-size: 13.5px; align-items: flex-start; }
   .phero__media { min-height: 220px; border-radius: 48px 16px 48px 16px; }
   .phero__badge { left: 14px; bottom: 14px; font-size: 12px; padding: 6px 12px; }
-  .catbar { gap: 12px; margin-bottom: 20px; }
+  .catbar { flex-direction: column; align-items: flex-start; gap: 12px; margin-bottom: 20px; min-width: 0; max-width: 100%; }
   .sortdrop__menu { left: 0; right: auto; }
   .stay--rooms .stay__text { padding: 22px; }
   .stay__metrics li { padding: 0 10px 0 0; }
@@ -2915,13 +2916,16 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   .stay__perks li, .stay__perks li:nth-child(2n) { padding: 0; }
   .stay__btns { display: grid; grid-template-columns: 1fr; width: 100%; }
   .stay__btns .btn { width: 100%; }
-  .cat-sec { padding-top: 32px; }
+  .cat-sec { padding-top: 32px; overflow-x: clip; }
   .catbar__filters {
     flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden;
     -webkit-overflow-scrolling: touch; scrollbar-width: none;
+    min-width: 0;
     width: calc(100% + var(--gutter) * 2);
+    max-width: calc(100% + var(--gutter) * 2);
     margin-left: calc(var(--gutter) * -1); margin-right: calc(var(--gutter) * -1);
     padding: 0 var(--gutter);
+    box-sizing: border-box;
   }
   .catbar__filters::-webkit-scrollbar { display: none; }
   .catbar__filters .tagbtn { flex: 0 0 auto; white-space: nowrap; }
