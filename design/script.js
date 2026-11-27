@@ -44,7 +44,6 @@
   var rcardsBox = document.querySelector('.rcards');
   if (rcardsBox) {
     var catBtns = document.querySelectorAll('.catbar__filters .tagbtn');
-    var sortSelect = document.getElementById('rooms-sort');
     var cards = Array.prototype.slice.call(rcardsBox.querySelectorAll('.rcard'));
 
     function applyFilter(f) {
@@ -62,16 +61,39 @@
       });
     });
 
-    if (sortSelect) {
-      sortSelect.addEventListener('change', function () {
-        var by = sortSelect.value;
-        var sorted = cards.slice().sort(function (a, b) {
-          if (by === 'area') return Number(b.dataset.area || 0) - Number(a.dataset.area || 0);
-          if (by === 'guests') return Number(b.dataset.guests || 0) - Number(a.dataset.guests || 0);
-          return Number(a.dataset.order || 0) - Number(b.dataset.order || 0);
-        });
-        sorted.forEach(function (c) { rcardsBox.appendChild(c); });
+    var sortDrop = document.getElementById('rooms-sort');
+    if (sortDrop) {
+      var sBtn = sortDrop.querySelector('.sortdrop__btn');
+      var sVal = sortDrop.querySelector('.sortdrop__val');
+      var sOpts = sortDrop.querySelectorAll('.sortdrop__opt');
+      function setSortOpen(open) {
+        sortDrop.classList.toggle('is-open', open);
+        sBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      }
+      sBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        setSortOpen(!sortDrop.classList.contains('is-open'));
       });
+      sOpts.forEach(function (opt) {
+        opt.addEventListener('click', function () {
+          sOpts.forEach(function (o) {
+            var on = o === opt;
+            o.classList.toggle('is-on', on);
+            o.setAttribute('aria-selected', on ? 'true' : 'false');
+          });
+          if (sVal) sVal.textContent = opt.querySelector('span').textContent;
+          var by = opt.dataset.sort;
+          var sorted = cards.slice().sort(function (a, b) {
+            if (by === 'area') return Number(b.dataset.area || 0) - Number(a.dataset.area || 0);
+            if (by === 'guests') return Number(b.dataset.guests || 0) - Number(a.dataset.guests || 0);
+            return Number(a.dataset.order || 0) - Number(b.dataset.order || 0);
+          });
+          sorted.forEach(function (c) { rcardsBox.appendChild(c); });
+          setSortOpen(false);
+        });
+      });
+      document.addEventListener('click', function (e) { if (!sortDrop.contains(e.target)) setSortOpen(false); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setSortOpen(false); });
     }
   }
 

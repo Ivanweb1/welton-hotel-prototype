@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Philosopher:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261127-9">
+<link rel="stylesheet" href="style.css?v=20261127-10">
 </head>
 <body>
 
@@ -163,15 +163,18 @@
         <button type="button" class="tagbtn" data-filter="suite">Люксы <span class="tagbtn__n">4</span></button>
         <button type="button" class="tagbtn" data-filter="pets">С питомцем <span class="tagbtn__n">10</span></button>
       </div>
-      <label class="catbar__select">
-        <svg class="catbar__select-ico" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h14M3 12h10M3 18h6M18 10v9m0 0-3-3m3 3 3-3"/></svg>
-        <select id="rooms-sort" aria-label="Сортировка категорий">
-          <option value="price">По цене</option>
-          <option value="area">По площади</option>
-          <option value="guests">По вместимости</option>
-        </select>
-        <svg class="catbar__select-arr" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-      </label>
+      <div class="sortdrop" id="rooms-sort">
+        <button type="button" class="sortdrop__btn" aria-haspopup="listbox" aria-expanded="false">
+          <svg class="sortdrop__ico" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h14M3 12h10M3 18h6M18 10v9m0 0-3-3m3 3 3-3"/></svg>
+          <span class="sortdrop__val">По цене</span>
+          <svg class="sortdrop__arr" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <ul class="sortdrop__menu" role="listbox" aria-label="Сортировка категорий">
+          <li><button type="button" role="option" class="sortdrop__opt is-on" data-sort="price" aria-selected="true"><span>По цене</span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></button></li>
+          <li><button type="button" role="option" class="sortdrop__opt" data-sort="area" aria-selected="false"><span>По площади</span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></button></li>
+          <li><button type="button" role="option" class="sortdrop__opt" data-sort="guests" aria-selected="false"><span>По вместимости</span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></button></li>
+        </ul>
+      </div>
     </div>
 
     <div class="rcards">
@@ -769,6 +772,6 @@
   <span>Забронировать</span>
 </a>
 
-<script src="script.js?v=20261127-3" defer></script>
+<script src="script.js?v=20261127-4" defer></script>
 </body>
 </html>

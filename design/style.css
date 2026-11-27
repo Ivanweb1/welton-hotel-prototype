@@ -2574,34 +2574,52 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   opacity: .58;
 }
 .tagbtn.is-on .tagbtn__n { opacity: .78; }
-.catbar__select {
-  position: relative;
-  display: inline-flex; align-items: center; flex-shrink: 0;
-  color: var(--teal-dark);
+.sortdrop {
+  position: relative; flex-shrink: 0; z-index: 20;
 }
-.catbar__select-ico {
-  position: absolute; left: 13px; pointer-events: none;
-  color: var(--teal);
-}
-.catbar__select-arr {
-  position: absolute; right: 12px; pointer-events: none;
-  color: var(--muted);
-}
-.catbar__select select {
-  appearance: none; -webkit-appearance: none;
-  height: 40px; padding: 0 32px 0 34px;
+.sortdrop__btn {
+  display: inline-flex; align-items: center; gap: 9px;
+  height: 40px; padding: 0 14px 0 15px;
   border-radius: 999px;
   border: 1px solid rgba(39, 96, 101, .2);
   background: var(--porcelain-pale);
   font: 500 13.5px/1 var(--font); color: var(--teal-dark);
-  cursor: pointer; outline: none;
-  transition: border-color .2s, background .2s;
+  cursor: pointer; white-space: nowrap;
+  transition: border-color .2s, background .2s, box-shadow .2s;
 }
-.catbar__select select:hover,
-.catbar__select select:focus-visible {
+.sortdrop__btn:hover,
+.sortdrop.is-open .sortdrop__btn {
   border-color: var(--teal);
   background: #fff;
+  box-shadow: 0 8px 20px -12px rgba(15, 80, 85, .3);
 }
+.sortdrop__ico { color: var(--teal); flex-shrink: 0; }
+.sortdrop__arr { color: var(--muted); flex-shrink: 0; transition: transform .22s ease; }
+.sortdrop.is-open .sortdrop__arr { transform: rotate(180deg); color: var(--teal); }
+.sortdrop__menu {
+  position: absolute; top: calc(100% + 8px); right: 0;
+  min-width: 196px; padding: 6px;
+  border-radius: 18px;
+  background: var(--porcelain-pale);
+  border: 1px solid rgba(39, 96, 101, .14);
+  box-shadow: 0 20px 44px -16px rgba(15, 50, 54, .28);
+  opacity: 0; visibility: hidden; transform: translateY(-6px);
+  transition: opacity .18s ease, transform .18s ease, visibility .18s;
+}
+.sortdrop.is-open .sortdrop__menu {
+  opacity: 1; visibility: visible; transform: translateY(0);
+}
+.sortdrop__opt {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  width: 100%; padding: 10px 12px;
+  border: 0; border-radius: 12px; background: transparent;
+  font: 500 14px/1.2 var(--font); color: var(--text); text-align: left;
+  cursor: pointer; transition: background .15s, color .15s;
+}
+.sortdrop__opt:hover { background: var(--porcelain); color: var(--teal-dark); }
+.sortdrop__opt svg { opacity: 0; color: var(--apricot); flex-shrink: 0; transition: opacity .15s; }
+.sortdrop__opt.is-on { background: rgba(39, 96, 101, .1); color: var(--teal-dark); font-weight: 600; }
+.sortdrop__opt.is-on svg { opacity: 1; }
 
 /* карточки категорий в каталоге */
 .rcards { display: grid; gap: 28px; }
