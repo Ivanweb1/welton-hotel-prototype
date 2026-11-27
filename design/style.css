@@ -2952,7 +2952,9 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   .rcard__media { min-height: 230px; }
   .rcard__badges { top: 12px; left: 12px; }
   .rcard__media .slider__dots { top: 12px; right: 12px; }
-  .rcard__media .specs--ico { left: 12px; right: 12px; bottom: 12px; }
+  .rcard__media .specs--ico { left: 10px; right: 10px; bottom: 10px; flex-wrap: wrap; gap: 6px; }
+  .rcard__media .specs--ico li { padding: 5px 10px; font-size: 12px; gap: 5px; }
+  .rcard__media .specs--ico svg { width: 13px; height: 13px; }
   .rcard__nav { opacity: .88; width: 32px; height: 32px; font-size: 14px; }
   .rcard__nav--prev { left: 10px; }
   .rcard__nav--next { right: 10px; }
