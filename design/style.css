@@ -2922,10 +2922,11 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   .book__cta { grid-column: 1 / -1; margin-top: 4px; }
   .book__btn { min-height: 50px; border-radius: 999px; width: 100%; }
   :is(.th-teal, .th-ink) .book__fld { background: var(--th-soft); }
-  .catbar { flex-direction: row; flex-wrap: nowrap; align-items: center; gap: 10px; margin-bottom: 20px; min-width: 0; max-width: 100%; }
+  .catbar { flex-direction: row; flex-wrap: nowrap; align-items: center; gap: 8px; margin-bottom: 20px; min-width: 0; max-width: 100%; }
+  .sortdrop { order: -1; }
   .sortdrop__btn { width: 40px; height: 40px; padding: 0; justify-content: center; }
   .sortdrop__val, .sortdrop__arr { display: none; }
-  .sortdrop__menu { left: auto; right: 0; }
+  .sortdrop__menu { left: 0; right: auto; }
   .stay--rooms .stay__text { padding: 22px; }
   .stay__metrics li { padding: 0 10px 0 0; }
   .stay__metrics li + li { padding: 0 0 0 14px; }
@@ -2942,8 +2943,8 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
     flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden;
     -webkit-overflow-scrolling: touch; scrollbar-width: none;
     width: auto; max-width: none;
-    margin-left: calc(var(--gutter) * -1); margin-right: 0;
-    padding: 0 4px 0 var(--gutter);
+    margin-left: 0; margin-right: calc(var(--gutter) * -1);
+    padding: 0 var(--gutter) 0 0;
     box-sizing: border-box;
   }
   .catbar__filters::-webkit-scrollbar { display: none; }
