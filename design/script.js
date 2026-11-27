@@ -128,6 +128,10 @@
       var dx = e.changedTouches[0].clientX - x0; x0 = null;
       if (Math.abs(dx) > 40) { go(i + (dx < 0 ? 1 : -1)); restart(); }
     });
+    var prevBtn = sl.querySelector('.rcard__nav--prev');
+    var nextBtn = sl.querySelector('.rcard__nav--next');
+    if (prevBtn) prevBtn.addEventListener('click', function (e) { e.preventDefault(); go(i - 1); restart(); });
+    if (nextBtn) nextBtn.addEventListener('click', function (e) { e.preventDefault(); go(i + 1); restart(); });
     sl.addEventListener('mouseenter', function () { clearInterval(timer); });
     sl.addEventListener('mouseleave', restart);
     go(0); restart();
