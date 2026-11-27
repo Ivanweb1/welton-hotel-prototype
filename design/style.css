@@ -2909,6 +2909,26 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   .phero__badge { left: 14px; bottom: 14px; font-size: 12px; padding: 6px 12px; }
   .phero__lead { order: 5; font-size: 14.5px; line-height: 1.52; margin-top: 18px; }
   .phero__note { order: 6; margin-top: 14px; padding: 11px 14px; font-size: 13px; line-height: 1.44; align-items: flex-start; }
+
+  /* компактная 2-колоночная форма бронирования на мобильном */
+  .book {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+    padding: 12px !important;
+    border-radius: 24px !important;
+  }
+  .book__fld {
+    padding: 10px 14px !important;
+    border-radius: 14px !important;
+    background: var(--porcelain);
+    box-shadow: none !important;
+  }
+  .book__fld + .book__fld::before { display: none !important; }
+  .book__fld span { font-size: 11.5px; }
+  .book__fld input { font-size: 14.5px; }
+  .book__cta { grid-column: 1 / -1; margin-top: 4px; }
+  .book__btn { min-height: 50px; border-radius: 999px; width: 100%; }
+  :is(.th-teal, .th-ink) .book__fld { background: var(--th-soft); }
   .catbar { flex-direction: column; align-items: flex-start; gap: 12px; margin-bottom: 20px; min-width: 0; max-width: 100%; }
   .sortdrop__menu { left: 0; right: auto; }
   .stay--rooms .stay__text { padding: 22px; }
