@@ -377,13 +377,13 @@ document.querySelectorAll('.gr__more').forEach(function (btn) {
     });
   }
 
-  var form = document.getElementById('table-booking-form');
-  if (form) {
+  var forms = document.querySelectorAll('#table-booking-form, [data-booking-form]');
+  forms.forEach(function (form) {
     var ok = form.querySelector('.rbook__ok');
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       if (ok) ok.classList.add('is-on');
       form.reset();
     });
-  }
+  });
 })();
