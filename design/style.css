@@ -3805,13 +3805,21 @@ body.lb-open { overflow: hidden; }
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
   gap: 48px;
-  align-items: start;
+  align-items: stretch;
+}
+.rest-book__info {
+  display: flex; flex-direction: column;
+  padding-top: 6px;
 }
 .rest-book__info .eyebrow { margin-bottom: 12px; }
 .rest-book__info h2 { margin-bottom: 16px; }
 .rest-book__phones {
   display: grid; gap: 12px;
-  margin-top: 28px;
+  margin-top: auto; padding-top: 28px;
+}
+.rest-book__title {
+  font-size: 22px; font-weight: 700; color: var(--teal-dark);
+  letter-spacing: -.015em; line-height: 1.2;
 }
 .rest-phone {
   display: flex; align-items: center; gap: 14px;
@@ -3834,7 +3842,7 @@ body.lb-open { overflow: hidden; }
 
 .rbook__fld textarea {
   width: 100%; min-width: 0; border: 0; outline: 0; padding: 0;
-  background: transparent; resize: vertical; min-height: 68px;
+  background: transparent; resize: none; min-height: 68px;
   font-size: 14.5px; font-weight: 500; color: var(--teal-dark);
 }
 .rbook__fld textarea::placeholder { font-weight: 400; color: rgba(27, 28, 27, .42); }
