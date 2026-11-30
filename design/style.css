@@ -3425,7 +3425,7 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
 
 /* лайтбокс галереи */
 .rlb {
-  position: fixed; inset: 0; z-index: 200;
+  position: fixed; inset: 0; z-index: 2000;
   display: flex; flex-direction: column; justify-content: center; align-items: center;
   padding: 24px;
   background: rgba(15, 28, 30, .92);
