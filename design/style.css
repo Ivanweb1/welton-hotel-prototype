@@ -3901,10 +3901,15 @@ body.lb-open { overflow: hidden; }
   .rmenu__ghead { flex-direction: column; gap: 4px; }
   .rmenu__item { gap: 4px 12px; align-items: baseline; }
   .rmenu__name { grid-column: 1; grid-row: 1; font-size: 15px; line-height: 1.3; }
-  .rmenu__price { grid-column: 2; grid-row: 1; align-self: start; }
+  .rmenu__price { display: contents; }
+  .rmenu__price b,
+  .rmenu__price .rmenu__tag { grid-column: 2; grid-row: 1; justify-self: end; align-self: baseline; }
   .rmenu__price b { font-size: 15.5px; line-height: 1.3; }
-  .rmenu__price small { font-size: 11.5px; margin-top: 2px; }
-  .rmenu__desc { grid-column: 1 / -1; grid-row: 2; font-size: 13px; margin-top: 2px; }
+  .rmenu__desc { grid-column: 1 / -1; grid-row: 2; font-size: 13px; }
+  .rmenu__price small {
+    grid-column: 1 / -1; grid-row: 3; justify-self: start;
+    margin-top: 2px; font-size: 11.5px; color: var(--apricot); font-weight: 500;
+  }
   .rsched__box { padding: 22px 20px; }
   .rsched__row { font-size: 14px; }
   .sec--rest-book { padding: 24px 0 64px; }
