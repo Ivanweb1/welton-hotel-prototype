@@ -152,7 +152,7 @@
 (function () {
   if (!('IntersectionObserver' in window)) return;
   document.documentElement.classList.add('js-reveal');
-  var sel = '.sec__head, .leaf, .room, .rcard, .stay__text, .family__card, .offers__bar, .offer, .tonus__text, .tonus__media, .taste__media, .taste__text, .dine__main, .dine__text, .event, .manager, .reel, .reviews__score, .rev, .rsum, .gr, .contacts__map, .contacts__info, .ask__box, .qa__box, .pane, .ramens__item, .rlayout, .rterm, .rocard';
+  var sel = '.sec__head, .leaf, .room, .rcard, .stay__text, .family__card, .offers__bar, .offer, .tonus__text, .tonus__media, .taste__media, .taste__text, .dine__main, .dine__text, .event, .manager, .reel, .reviews__score, .rev, .rsum, .gr, .contacts__map, .contacts__info, .ask__box, .qa__box, .pane, .ramens__item, .rlayout, .rterm, .rocard, .rest-split__media, .rest-split__body, .rmenu__group, .rsched__box, .rest-book__info';
   var els = document.querySelectorAll(sel);
   els.forEach(function (el) {
     el.setAttribute('data-rv', '');
@@ -359,4 +359,31 @@ document.querySelectorAll('.gr__more').forEach(function (btn) {
     var dx = e.changedTouches[0].clientX - x0; x0 = null;
     if (Math.abs(dx) > 40) render(idx + (dx < 0 ? 1 : -1));
   });
+})();
+
+/* ресторан «Берёзки»: фильтр разделов меню и отправка заявки на стол */
+(function () {
+  var tabs = document.querySelectorAll('.rest-tabs .tagbtn');
+  if (tabs.length) {
+    var groups = document.querySelectorAll('.rmenu__group');
+    tabs.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        tabs.forEach(function (b) { b.classList.toggle('is-on', b === btn); });
+        var cat = btn.dataset.mcat || 'all';
+        groups.forEach(function (g) {
+          g.classList.toggle('is-hidden', cat !== 'all' && g.dataset.mcat !== cat);
+        });
+      });
+    });
+  }
+
+  var form = document.getElementById('table-booking-form');
+  if (form) {
+    var ok = form.querySelector('.rbook__ok');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (ok) ok.classList.add('is-on');
+      form.reset();
+    });
+  }
 })();
