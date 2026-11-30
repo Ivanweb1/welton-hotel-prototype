@@ -3903,11 +3903,13 @@ body.lb-open { overflow: hidden; }
   .rsched__row { font-size: 14px; }
   .sec--rest-book { padding: 24px 0 64px; }
   .rest-hero-cta {
-    display: grid; grid-template-columns: 1fr; gap: 10px;
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;
     padding: 0; background: none; border: 0;
   }
-  .rest-hero-cta .btn { width: 100%; height: 48px; padding: 0 20px; font-size: 15px; }
-  .rest-hero-cta .btn:not(.btn--ghost) { order: -1; }
+  .rest-hero-cta .btn {
+    width: 100%; min-width: 0; height: 44px; padding: 0 8px;
+    font-size: 13px; letter-spacing: -.01em;
+  }
   .rest-book { gap: 28px; }
   .rest-book .rbook__row { grid-template-columns: 1fr; }
 }
