@@ -152,7 +152,7 @@
 (function () {
   if (!('IntersectionObserver' in window)) return;
   document.documentElement.classList.add('js-reveal');
-  var sel = '.sec__head, .leaf, .room, .rcard, .stay__text, .family__card, .offers__bar, .offer, .tonus__text, .tonus__media, .taste__media, .taste__text, .dine__main, .dine__text, .event, .manager, .reel, .reviews__score, .rev, .rsum, .gr, .contacts__map, .contacts__info, .ask__box, .qa__box, .pane';
+  var sel = '.sec__head, .leaf, .room, .rcard, .stay__text, .family__card, .offers__bar, .offer, .tonus__text, .tonus__media, .taste__media, .taste__text, .dine__main, .dine__text, .event, .manager, .reel, .reviews__score, .rev, .rsum, .gr, .contacts__map, .contacts__info, .ask__box, .qa__box, .pane, .ramens__item, .rlayout, .rterm, .rocard';
   var els = document.querySelectorAll(sel);
   els.forEach(function (el) {
     el.setAttribute('data-rv', '');
@@ -302,4 +302,61 @@ document.querySelectorAll('.gr__more').forEach(function (btn) {
     window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(shift, 250); });
   };
   document.head.appendChild(s);
+})();
+
+/* лайтбокс галереи карточки номера */
+(function () {
+  var lb = document.getElementById('room-lightbox');
+  if (!lb) return;
+  var items = Array.prototype.slice.call(document.querySelectorAll('[data-lb-src]'));
+  if (!items.length) return;
+  var photos = items.map(function (el) {
+    return { src: el.dataset.lbSrc, cap: el.dataset.lbCap || '' };
+  });
+  var img = lb.querySelector('.rlb__img');
+  var cap = lb.querySelector('.rlb__cap');
+  var count = lb.querySelector('.rlb__count');
+  var idx = 0;
+
+  function render(k) {
+    idx = (k + photos.length) % photos.length;
+    img.src = photos[idx].src;
+    img.alt = photos[idx].cap;
+    cap.textContent = photos[idx].cap;
+    count.textContent = (idx + 1) + ' / ' + photos.length;
+  }
+  function open(k) {
+    render(k);
+    lb.classList.add('is-open');
+    lb.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('lb-open');
+  }
+  function close() {
+    lb.classList.remove('is-open');
+    lb.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('lb-open');
+  }
+
+  document.querySelectorAll('[data-lb-open]').forEach(function (el) {
+    el.addEventListener('click', function () {
+      open(Number(el.dataset.lbOpen) || 0);
+    });
+  });
+  lb.querySelector('.rlb__close').addEventListener('click', close);
+  lb.querySelector('.rlb__nav--prev').addEventListener('click', function () { render(idx - 1); });
+  lb.querySelector('.rlb__nav--next').addEventListener('click', function () { render(idx + 1); });
+  lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
+  document.addEventListener('keydown', function (e) {
+    if (!lb.classList.contains('is-open')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') render(idx - 1);
+    if (e.key === 'ArrowRight') render(idx + 1);
+  });
+  var x0 = null;
+  lb.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  lb.addEventListener('touchend', function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 40) render(idx + (dx < 0 ? 1 : -1));
+  });
 })();
