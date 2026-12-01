@@ -5947,3 +5947,324 @@ body.lb-open { overflow: hidden; }
   .apt-card__foot { flex-wrap: wrap; gap: 10px; }
   .apt-corp-chips { grid-template-columns: 1fr; }
 }
+
+/* ============ ДЕЛОВЫЕ МЕРОПРИЯТИЯ (events-business) ============ */
+.biz-halls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.biz-hall {
+  background: var(--porcelain-pale);
+  border: 1px solid rgba(39, 96, 101, .12);
+  border-radius: 24px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.biz-hall:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 36px rgba(27, 28, 27, .07);
+}
+.biz-hall__img {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  cursor: pointer;
+  background: var(--porcelain);
+}
+.biz-hall__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .45s ease;
+}
+.biz-hall:hover .biz-hall__img img { transform: scale(1.03); }
+.biz-hall__body {
+  padding: 22px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 1;
+}
+.biz-hall__rates {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  padding: 12px;
+  border-radius: 16px;
+  background: var(--porcelain);
+  border: 1px solid rgba(39, 96, 101, .1);
+}
+.biz-hall__rate {
+  text-align: center;
+}
+.biz-hall__rate span {
+  display: block;
+  font-size: 11.5px;
+  color: var(--muted);
+  margin-bottom: 2px;
+}
+.biz-hall__rate b {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--teal-dark);
+  white-space: nowrap;
+}
+.biz-hall__foot {
+  margin-top: auto;
+  padding-top: 4px;
+}
+.biz-hall__foot .btn {
+  width: 100%;
+  justify-content: center;
+}
+
+/* Таблица рассадок и тарифов */
+.biz-table-wrap {
+  background: var(--porcelain-pale);
+  border: 1px solid rgba(39, 96, 101, .12);
+  border-radius: 24px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.biz-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 720px;
+}
+.biz-table th,
+.biz-table td {
+  padding: 16px 18px;
+  text-align: left;
+  border-bottom: 1px solid rgba(39, 96, 101, .1);
+  font-size: 14.5px;
+  line-height: 1.4;
+}
+.biz-table th {
+  font-size: 12.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--muted);
+  background: rgba(39, 96, 101, .04);
+  white-space: nowrap;
+}
+.biz-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+.biz-table__name b {
+  display: block;
+  font-size: 15.5px;
+  color: var(--teal-dark);
+}
+.biz-table__name span {
+  display: block;
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.biz-table__price {
+  font-weight: 700;
+  color: var(--teal-dark);
+  white-space: nowrap;
+}
+
+/* Готовые решения */
+.biz-solutions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.biz-sol {
+  background: var(--porcelain-pale);
+  border: 1px solid rgba(39, 96, 101, .12);
+  border-radius: 24px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+.biz-sol:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(27, 28, 27, .06);
+}
+.biz-sol--hit {
+  background: var(--teal);
+  color: var(--porcelain-pale);
+  border-color: var(--teal);
+}
+.biz-sol__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.biz-sol__ico {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--porcelain);
+  color: var(--teal);
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 auto;
+}
+.biz-sol__ico svg { display: block; }
+.biz-sol--hit .biz-sol__ico {
+  background: rgba(241, 235, 221, .14);
+  color: var(--champagne);
+}
+.biz-sol__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: rgba(210, 125, 90, .14);
+  color: var(--apricot);
+}
+.biz-sol--hit .biz-sol__badge {
+  background: var(--apricot);
+  color: var(--porcelain-pale);
+}
+.biz-sol h3 {
+  font-size: 20px;
+  line-height: 1.25;
+  color: var(--teal-dark);
+}
+.biz-sol--hit h3 {
+  color: var(--porcelain-pale);
+}
+.biz-sol p {
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.biz-sol--hit p {
+  color: rgba(241, 235, 221, .84);
+}
+.biz-sol__foot {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid rgba(39, 96, 101, .1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14px;
+}
+.biz-sol--hit .biz-sol__foot {
+  border-top-color: rgba(241, 235, 221, .18);
+}
+.biz-sol__price {
+  font-weight: 700;
+  color: var(--teal-dark);
+}
+.biz-sol--hit .biz-sol__price {
+  color: var(--champagne);
+}
+.biz-sol--hit .link {
+  color: var(--porcelain-pale);
+}
+
+/* Кофе-брейки и кейтеринг */
+.biz-catering {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+}
+.biz-cat {
+  background: var(--porcelain-pale);
+  border: 1px solid rgba(39, 96, 101, .12);
+  border-radius: 20px;
+  padding: 20px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.biz-cat__ico {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: var(--porcelain);
+  color: var(--teal);
+  display: inline-grid;
+  place-items: center;
+}
+.biz-cat__ico svg { display: block; }
+.biz-cat h3 {
+  font-size: 17px;
+  line-height: 1.25;
+  color: var(--teal-dark);
+}
+.biz-cat p {
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+.biz-cat__price {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid rgba(39, 96, 101, .09);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--teal-dark);
+}
+
+/* Пункты преимуществ в форме заявки */
+.biz-book-perks {
+  display: grid;
+  gap: 10px;
+  margin-top: 22px;
+}
+.biz-book-perk {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 15px;
+  border-radius: 16px;
+  background: var(--porcelain);
+  border: 1px solid rgba(39, 96, 101, .1);
+}
+.biz-book-perk__ico {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  background: var(--porcelain-pale);
+  color: var(--teal);
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 auto;
+}
+.biz-book-perk__ico svg { display: block; }
+.biz-book-perk b {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--teal-dark);
+}
+.biz-book-perk > div span {
+  display: block;
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-top: 1px;
+}
+
+@media (max-width: 1080px) {
+  .biz-halls { grid-template-columns: minmax(0, 1fr); }
+  .biz-solutions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .biz-catering { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  .biz-hall__body { padding: 18px 18px 20px; }
+  .biz-solutions { grid-template-columns: 1fr; gap: 14px; }
+  .biz-sol { padding: 20px; }
+  .biz-catering { grid-template-columns: 1fr; gap: 12px; }
+  .biz-table th, .biz-table td { padding: 12px 14px; font-size: 13.5px; }
+}
