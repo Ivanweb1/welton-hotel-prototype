@@ -4998,11 +4998,16 @@ body.lb-open { overflow: hidden; }
   color: var(--muted);
 }
 .cnt-req-row b {
-  font-size: 15px;
+  font-size: 15.5px;
   font-weight: 600;
   color: var(--ink);
   word-break: break-word;
 }
+.cnt-req-row a {
+  color: var(--teal);
+  text-decoration: none;
+}
+.cnt-req-row a:hover { text-decoration: underline; }
 .cnt-req-copy.is-copied {
   background: var(--teal);
   color: var(--porcelain-pale);
