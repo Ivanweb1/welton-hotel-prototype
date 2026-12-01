@@ -6069,10 +6069,45 @@ body.lb-open { overflow: hidden; }
 }
 
 /* Таблица рассадок и тарифов */
-.biz-table-wrap {
+.biz-table-hint {
+  display: none;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  margin-bottom: 10px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.biz-table-hint svg {
+  display: block;
+  color: var(--teal);
+  flex-shrink: 0;
+}
+.biz-table-shell {
+  position: relative;
   background: var(--porcelain-pale);
   border: 1px solid rgba(39, 96, 101, .12);
   border-radius: 24px;
+  overflow: hidden;
+}
+.biz-table-shell::after {
+  content: "";
+  display: none;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 44px;
+  background: linear-gradient(to right, rgba(248, 245, 238, 0), var(--porcelain-pale) 85%);
+  pointer-events: none;
+  z-index: 3;
+  transition: opacity .2s ease;
+}
+.biz-table-shell.is-end::after {
+  opacity: 0;
+}
+.biz-table-wrap {
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
 }
@@ -6578,6 +6613,10 @@ body.lb-open { overflow: hidden; }
   .biz-catering-layout { grid-template-columns: minmax(0, 1fr); gap: 18px; }
   .biz-cat-visual { min-height: 300px; border-radius: 56px 20px 56px 20px; }
 }
+@media (max-width: 960px) {
+  .biz-table-hint { display: flex; }
+  .biz-table-shell::after { display: block; }
+}
 @media (max-width: 720px) {
   .biz-hall__body { padding: 18px 18px 20px; }
   .biz-sol-hero { padding: 20px; }
@@ -6585,9 +6624,25 @@ body.lb-open { overflow: hidden; }
   .biz-solutions { grid-template-columns: 1fr; gap: 14px; }
   .biz-sol { padding: 20px; }
   .biz-cat-visual { min-height: 260px; border-radius: 44px 16px 44px 16px; }
-  .biz-cat-visual__body { padding: 20px; }
   .biz-cat-row { grid-template-columns: 38px minmax(0, 1fr); align-items: start; padding: 14px 16px; }
   .biz-cat-row__meta { grid-column: 2; justify-self: start; margin-top: 2px; }
   .biz-cat-foot { flex-direction: column; align-items: flex-start; gap: 8px; padding: 14px 16px; }
+  .biz-table-shell { border-radius: 20px; }
   .biz-table th, .biz-table td { padding: 12px 14px; font-size: 13.5px; }
+  .biz-table th:first-child,
+  .biz-table td:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 2;
+    max-width: 152px;
+    background: var(--porcelain-pale);
+    box-shadow: 1px 0 0 rgba(39, 96, 101, .08);
+  }
+  .biz-table thead th:first-child {
+    background: #EFECE3;
+  }
+  .biz-table-shell.is-scrolled .biz-table th:first-child,
+  .biz-table-shell.is-scrolled .biz-table td:first-child {
+    box-shadow: 6px 0 14px -8px rgba(27, 28, 27, .18), 1px 0 0 rgba(39, 96, 101, .1);
+  }
 }

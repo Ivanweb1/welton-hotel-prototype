@@ -630,3 +630,19 @@ document.querySelectorAll('.gr__more').forEach(function (btn) {
     });
   });
 })();
+
+/* горизонтальный скролл таблицы рассадок на мобильном: градиент + тень у первой колонки */
+(function () {
+  document.querySelectorAll('.biz-table-shell').forEach(function (shell) {
+    var wrap = shell.querySelector('.biz-table-wrap');
+    if (!wrap) return;
+    function sync() {
+      var max = wrap.scrollWidth - wrap.clientWidth;
+      shell.classList.toggle('is-scrolled', wrap.scrollLeft > 4);
+      shell.classList.toggle('is-end', max <= 4 || wrap.scrollLeft >= max - 4);
+    }
+    wrap.addEventListener('scroll', sync, { passive: true });
+    window.addEventListener('resize', sync);
+    sync();
+  });
+})();
