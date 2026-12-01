@@ -5129,7 +5129,8 @@ body.lb-open { overflow: hidden; }
     flex-shrink: 0;
   }
   .cnt-partners__cta { width: 100%; justify-content: center; }
-  .cnt-quote { flex: 0 0 88%; min-width: 0; }
+  .cnt-rev-track { gap: 12px; }
+  .cnt-quote { flex: 0 0 84%; min-width: 0; }
   .cnt-req-list { grid-template-columns: 1fr; }
   .cnt-req-row { border-right: 0; padding: 14px 18px; }
   .cnt-req-row:nth-last-child(2) { border-bottom: 1px solid rgba(39, 96, 101, .09); }
