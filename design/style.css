@@ -5404,12 +5404,15 @@ body.lb-open { overflow: hidden; }
 .abt-omen__ico {
   display: inline-grid;
   place-items: center;
-  width: 34px;
-  height: 34px;
+  width: 36px;
+  height: 36px;
   border-radius: 12px;
   background: var(--porcelain);
   color: var(--teal);
   flex-shrink: 0;
+}
+.abt-omen__ico svg {
+  display: block;
 }
 .abt-omen b {
   display: block;
@@ -5418,7 +5421,7 @@ body.lb-open { overflow: hidden; }
   line-height: 1.25;
   color: var(--teal-dark);
 }
-.abt-omen span {
+.abt-omen > div span {
   display: block;
   font-size: 12.5px;
   line-height: 1.3;
