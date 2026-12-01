@@ -4513,15 +4513,20 @@ body.lb-open { overflow: hidden; }
 /* ==========================================================================
    СТРАНИЦА «КОНТАКТЫ» (contacts.html / contacts-en.html)
    ========================================================================== */
-.cnt-sec { padding: 48px 0 84px; }
+.cnt-sec { padding: 48px 0 0; }
+.cnt-sec + .contacts { padding-top: 72px; }
 .cnt-head {
   display: grid;
   grid-template-columns: minmax(0, 5.5fr) minmax(0, 6.5fr);
   gap: 20px 48px;
   align-items: end;
-  margin-bottom: 36px;
+  margin-bottom: 40px;
 }
-.cnt-head h2 { margin-bottom: 0; }
+.cnt-head .eyebrow,
+.cnt-head--split .eyebrow,
+.contacts__info .eyebrow { margin-bottom: 8px; }
+.cnt-head h2,
+.cnt-head--split h2 { margin: 0; }
 .cnt-head .lead { margin: 0 0 4px; max-width: 44ch; justify-self: end; }
 .cnt-head--split {
   display: flex;
@@ -4529,9 +4534,9 @@ body.lb-open { overflow: hidden; }
   justify-content: space-between;
   align-items: flex-end;
   gap: 20px 32px;
-  margin-bottom: 32px;
+  margin-bottom: 36px;
 }
-.cnt-head--split .lead { margin: 10px 0 0; max-width: 56ch; }
+.cnt-head--split .lead { margin: 12px 0 0; max-width: 56ch; }
 .cnt-head__acts { display: flex; flex-wrap: wrap; gap: 10px; }
 
 /* Сетка отделов */
@@ -4788,12 +4793,12 @@ body.lb-open { overflow: hidden; }
 /* Блок «Карточка отеля и отзывы» */
 .cnt-rev-grid {
   display: grid;
-  grid-template-columns: minmax(0, 4.5fr) minmax(0, 7.5fr);
-  gap: 24px;
+  grid-template-columns: minmax(0, 4.4fr) minmax(0, 7.6fr);
+  gap: 20px;
   align-items: stretch;
 }
 .cnt-score {
-  padding: 30px 28px;
+  padding: 28px;
   border-radius: var(--r-card);
   background: var(--porcelain-pale);
   border: 1px solid rgba(39, 96, 101, .09);
@@ -4804,38 +4809,49 @@ body.lb-open { overflow: hidden; }
 }
 .cnt-score__top {
   display: flex;
-  align-items: baseline;
-  gap: 14px;
+  align-items: center;
+  gap: 16px;
 }
 .cnt-score__num {
   font-family: var(--ff-head);
   font-size: 56px;
   font-weight: 700;
-  line-height: 1;
+  line-height: .95;
   color: var(--teal-dark);
+}
+.cnt-score__side {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
 }
 .cnt-score__stars {
   color: var(--apricot);
-  font-size: 20px;
+  font-size: 19px;
+  line-height: 1;
   letter-spacing: .12em;
 }
+.cnt-score__award {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--teal-dark);
+}
 .cnt-score__meta {
-  font-size: 14px;
+  font-size: 13.5px;
   color: var(--muted);
-  margin: 6px 0 0;
+  margin: 12px 0 0;
 }
 .cnt-score__badges {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 7px;
 }
 .cnt-score__badge {
-  font-size: 13px;
+  font-size: 12.5px;
   font-weight: 500;
   color: var(--teal-dark);
-  padding: 6px 12px;
+  padding: 5px 11px;
   border-radius: 999px;
-  background: var(--teal-pale);
+  background: var(--porcelain);
 }
 .cnt-quotes {
   display: grid;
@@ -4849,26 +4865,57 @@ body.lb-open { overflow: hidden; }
   border: 1px solid rgba(39, 96, 101, .09);
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
   gap: 16px;
 }
-.cnt-quote p {
-  margin: 0;
-  font-size: 14.5px;
-  line-height: 1.55;
-  color: var(--ink);
-}
-.cnt-quote__foot {
+.cnt-quote__head {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
-  font-size: 13px;
-  color: var(--muted);
-  padding-top: 12px;
-  border-top: 1px solid rgba(39, 96, 101, .09);
+  gap: 12px;
 }
-.cnt-quote__foot b { color: var(--teal-dark); font-weight: 600; }
+.cnt-quote__author {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+}
+.cnt-quote__ava {
+  display: inline-grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--teal-pale);
+  color: var(--teal-dark);
+  font-size: 15px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.cnt-quote__author b {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--teal-dark);
+}
+.cnt-quote__author span {
+  display: block;
+  margin-top: 2px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.cnt-quote__stars {
+  color: var(--apricot);
+  font-size: 14px;
+  letter-spacing: .1em;
+  white-space: nowrap;
+}
+.cnt-quote p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--ink);
+}
 
 /* Реквизиты */
 .cnt-req-box {
@@ -4957,7 +5004,8 @@ body.lb-open { overflow: hidden; }
   .cnt-rev-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 720px) {
-  .cnt-sec { padding: 32px 0 56px; }
+  .cnt-sec { padding: 32px 0 0; }
+  .cnt-sec + .contacts { padding-top: 48px; }
   .cnt-grid { grid-template-columns: 1fr; gap: 14px; }
   .cnt-card { padding: 20px; }
   .cnt-partners { padding: 24px 20px; }
