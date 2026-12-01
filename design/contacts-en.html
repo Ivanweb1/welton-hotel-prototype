@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Philosopher:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261201-14">
+<link rel="stylesheet" href="style.css?v=20261201-15">
 </head>
 <body>
 
@@ -383,33 +383,68 @@
         <a href="https://yandex.ru/maps/org/velton_klab_otel_i_apartamenty/156075852702/reviews/?add-review=true" target="_blank" rel="noopener" class="link">Leave a review</a>
       </div>
 
-      <div class="cnt-quotes">
-        <article class="cnt-quote">
-          <div class="cnt-quote__head">
-            <div class="cnt-quote__author">
-              <span class="cnt-quote__ava" aria-hidden="true">A</span>
-              <div>
-                <b>Anastasia</b>
-                <span>Yandex Maps</span>
+      <div class="cnt-rev-slider">
+        <div class="cnt-rev-track" id="cnt-rev-track">
+          <article class="cnt-quote">
+            <div class="cnt-quote__head">
+              <div class="cnt-quote__author">
+                <span class="cnt-quote__ava" aria-hidden="true">A</span>
+                <div>
+                  <b>Anastasia</b>
+                  <span>Yandex Maps</span>
+                </div>
               </div>
+              <span class="cnt-quote__stars" aria-label="5 out of 5">★★★★★</span>
             </div>
-            <span class="cnt-quote__stars" aria-label="5 out of 5">★★★★★</span>
-          </div>
-          <p>“Just 3 km from central Saint Petersburg, yet on a quiet street in Petrogradsky District — no tourist crowds or noise, and every landmark is easy to reach. Polite, thoughtful staff: we checked in near midnight and received the warmest welcome.”</p>
-        </article>
-        <article class="cnt-quote">
-          <div class="cnt-quote__head">
-            <div class="cnt-quote__author">
-              <span class="cnt-quote__ava" aria-hidden="true">A</span>
-              <div>
-                <b>Alexey</b>
-                <span>Yandex Maps</span>
+            <p>“Just 3 km from central Saint Petersburg, yet on a quiet street in Petrogradsky District — no tourist crowds or noise, and every landmark is easy to reach. Polite, thoughtful staff: we checked in near midnight and received the warmest welcome.”</p>
+          </article>
+          <article class="cnt-quote">
+            <div class="cnt-quote__head">
+              <div class="cnt-quote__author">
+                <span class="cnt-quote__ava" aria-hidden="true">A</span>
+                <div>
+                  <b>Alexey</b>
+                  <span>Yandex Maps</span>
+                </div>
               </div>
+              <span class="cnt-quote__stars" aria-label="5 out of 5">★★★★★</span>
             </div>
-            <span class="cnt-quote__stars" aria-label="5 out of 5">★★★★★</span>
+            <p>“Very convenient location: metro just steps away, and we walked to the zoo and Peter and Paul Fortress. Quiet one-way street, spotless rooms, generous breakfasts and a cozy pool with sauna — a place you want to return to.”</p>
+          </article>
+          <article class="cnt-quote">
+            <div class="cnt-quote__head">
+              <div class="cnt-quote__author">
+                <span class="cnt-quote__ava" aria-hidden="true">D</span>
+                <div>
+                  <b>Denis Barkov</b>
+                  <span>Yandex Maps</span>
+                </div>
+              </div>
+              <span class="cnt-quote__stars" aria-label="5 out of 5">★★★★★</span>
+            </div>
+            <p>“Everything you need is right there — water, tea, comfortable beds, blackout curtains, AC and toiletries. Spotless and looks brand new. Breakfast is a highlight: syrniki, porridge, grilled vegetables, pastries and fruit. Smooth check-in and attentive staff.”</p>
+          </article>
+          <article class="cnt-quote">
+            <div class="cnt-quote__head">
+              <div class="cnt-quote__author">
+                <span class="cnt-quote__ava" aria-hidden="true">O</span>
+                <div>
+                  <b>Oksana Popova</b>
+                  <span>Yandex Maps</span>
+                </div>
+              </div>
+              <span class="cnt-quote__stars" aria-label="5 out of 5">★★★★★</span>
+            </div>
+            <p>“A quiet haven in the middle of Saint Petersburg’s bustle. Truly cozy, neat and thoughtfully put together. Fresh, tasteful rooms with bathrobes and slippers. Friendly, unobtrusive staff who are always ready to help.”</p>
+          </article>
+        </div>
+        <div class="cnt-rev-nav">
+          <span class="cnt-rev-hint">Browse guest reviews</span>
+          <div class="cnt-rev-arrows">
+            <button type="button" class="cnt-rev-btn" data-scroll="cnt-rev-track" data-dir="-1" aria-label="Previous review">←</button>
+            <button type="button" class="cnt-rev-btn" data-scroll="cnt-rev-track" data-dir="1" aria-label="Next review">→</button>
           </div>
-          <p>“Very convenient location: metro just steps away, and we walked to the zoo and Peter and Paul Fortress. Quiet one-way street, spotless rooms, generous breakfasts and a cozy pool with sauna — a place you want to return to.”</p>
-        </article>
+        </div>
       </div>
     </div>
   </div>
@@ -453,27 +488,30 @@
         <h2>Write to the&nbsp;hotel</h2>
         <p class="lead">Have a question about your stay, an event or a partnership? Send us a message and we will reply today before 18:00 or on the next business day.</p>
         <div class="cnt-reasons">
-          <div class="cnt-reason">
+          <button type="button" class="cnt-reason" data-topic="review">
             <span class="cnt-reason__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-6.5-4.3-8.5-8.5A5 5 0 0 1 12 6a5 5 0 0 1 8.5 6c-2 4.2-8.5 8.5-8.5 8.5z"/></svg></span>
             <div>
               <b>Stay feedback</b>
               <span>We read and reply personally</span>
             </div>
-          </div>
-          <div class="cnt-reason">
+            <span class="cnt-reason__arr" aria-hidden="true">→</span>
+          </button>
+          <button type="button" class="cnt-reason" data-topic="lost">
             <span class="cnt-reason__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="16" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M4 12h16"/></svg></span>
             <div>
               <b>Lost &amp; found</b>
               <span>We will locate and arrange delivery</span>
             </div>
-          </div>
-          <div class="cnt-reason">
+            <span class="cnt-reason__arr" aria-hidden="true">→</span>
+          </button>
+          <button type="button" class="cnt-reason" data-topic="partners">
             <span class="cnt-reason__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3.5 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5"/><circle cx="17" cy="9" r="2.3"/><path d="M15.5 14.2c2.8-.4 5 1.5 5 4.3"/></svg></span>
             <div>
               <b>Partnerships</b>
               <span>Corporate rates &amp; group stays</span>
             </div>
-          </div>
+            <span class="cnt-reason__arr" aria-hidden="true">→</span>
+          </button>
         </div>
       </div>
 
@@ -591,6 +629,6 @@
   <span>Contact us</span>
 </a>
 
-<script src="script.js?v=20261201-06" defer></script>
+<script src="script.js?v=20261201-07" defer></script>
 </body>
 </html>

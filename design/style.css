@@ -4800,7 +4800,7 @@ body.lb-open { overflow: hidden; }
 /* Блок «Карточка отеля и отзывы» */
 .cnt-rev-grid {
   display: grid;
-  grid-template-columns: minmax(0, 4.4fr) minmax(0, 7.6fr);
+  grid-template-columns: minmax(0, 4.2fr) minmax(0, 7.8fr);
   gap: 20px;
   align-items: stretch;
 }
@@ -4860,12 +4860,26 @@ body.lb-open { overflow: hidden; }
   border-radius: 999px;
   background: var(--porcelain);
 }
-.cnt-quotes {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
+.cnt-rev-slider {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
 }
+.cnt-rev-track {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  flex: 1;
+}
+.cnt-rev-track::-webkit-scrollbar { display: none; }
 .cnt-quote {
+  flex: 0 0 calc(50% - 8px);
+  min-width: 290px;
+  scroll-snap-align: start;
   padding: 24px;
   border-radius: var(--r-card);
   background: var(--porcelain-pale);
@@ -4896,6 +4910,7 @@ body.lb-open { overflow: hidden; }
   color: var(--teal-dark);
   font-size: 15px;
   font-weight: 700;
+  line-height: 1;
   flex-shrink: 0;
 }
 .cnt-quote__author b {
@@ -4905,7 +4920,7 @@ body.lb-open { overflow: hidden; }
   line-height: 1.2;
   color: var(--teal-dark);
 }
-.cnt-quote__author span {
+.cnt-quote__author > div span {
   display: block;
   margin-top: 2px;
   font-size: 12.5px;
@@ -4919,9 +4934,42 @@ body.lb-open { overflow: hidden; }
 }
 .cnt-quote p {
   margin: 0;
-  font-size: 15px;
-  line-height: 1.6;
+  font-size: 14.5px;
+  line-height: 1.58;
   color: var(--ink);
+}
+.cnt-rev-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.cnt-rev-hint {
+  font-size: 13px;
+  color: var(--muted);
+}
+.cnt-rev-arrows {
+  display: flex;
+  gap: 8px;
+}
+.cnt-rev-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(39, 96, 101, .2);
+  background: var(--porcelain-pale);
+  color: var(--teal-dark);
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background .2s ease, border-color .2s ease, color .2s ease;
+}
+.cnt-rev-btn:hover {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: var(--porcelain-pale);
 }
 
 /* Реквизиты */
@@ -4962,25 +5010,41 @@ body.lb-open { overflow: hidden; }
 }
 
 /* Список поводов в форме обратной связи */
+#feedback .rest-book__info .eyebrow { margin-bottom: 8px; }
 .cnt-reasons {
   display: grid;
-  gap: 12px;
-  margin-top: 24px;
+  gap: 10px;
+  margin-top: 26px;
 }
 .cnt-reason {
   display: grid;
-  grid-template-columns: 38px minmax(0, 1fr);
-  gap: 12px;
-  align-items: start;
+  grid-template-columns: 40px minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: var(--r-sm);
+  background: var(--porcelain-pale);
+  border: 1px solid rgba(39, 96, 101, .09);
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+  transition: border-color .2s ease, background .2s ease, transform .2s ease;
+}
+.cnt-reason:hover,
+.cnt-reason.is-active {
+  border-color: rgba(39, 96, 101, .28);
+  background: #fff;
 }
 .cnt-reason__ico {
   display: inline-grid;
   place-items: center;
-  width: 38px;
-  height: 38px;
+  width: 40px;
+  height: 40px;
   border-radius: var(--r-ico);
   background: var(--teal-pale);
   color: var(--teal);
+  flex-shrink: 0;
 }
 .cnt-reason b {
   display: block;
@@ -4988,11 +5052,22 @@ body.lb-open { overflow: hidden; }
   font-weight: 600;
   color: var(--teal-dark);
 }
-.cnt-reason span {
+.cnt-reason > div span {
   display: block;
   margin-top: 2px;
   font-size: 13.5px;
   color: var(--muted);
+}
+.cnt-reason__arr {
+  color: var(--teal);
+  font-size: 16px;
+  opacity: .55;
+  transition: transform .2s ease, opacity .2s ease;
+}
+.cnt-reason:hover .cnt-reason__arr,
+.cnt-reason.is-active .cnt-reason__arr {
+  opacity: 1;
+  transform: translateX(3px);
 }
 
 @media (max-width: 1080px) {
@@ -5018,7 +5093,7 @@ body.lb-open { overflow: hidden; }
   .cnt-partners { padding: 24px 20px; }
   .cnt-partners h3 { font-size: 20px; }
   .cnt-partners__cta { width: 100%; justify-content: center; }
-  .cnt-quotes { grid-template-columns: 1fr; }
+  .cnt-quote { flex: 0 0 88%; min-width: 0; }
   .cnt-req-list { grid-template-columns: 1fr; }
   .cnt-req-row { border-right: 0; padding: 14px 18px; }
   .cnt-req-row:nth-last-child(2) { border-bottom: 1px solid rgba(39, 96, 101, .09); }

@@ -564,4 +564,21 @@ document.querySelectorAll('.gr__more').forEach(function (btn) {
       btn.textContent = defaultText;
     }, 1800);
   });
+
+  // выбор темы обращения по клику на карточку слева от формы
+  var topicSelect = document.querySelector('#contact-feedback-form select[name="topic"]');
+  var msgField = document.querySelector('#contact-feedback-form textarea[name="message"]');
+  var reasonBtns = document.querySelectorAll('.cnt-reason[data-topic]');
+  if (topicSelect && reasonBtns.length) {
+    reasonBtns.forEach(function (r) {
+      r.addEventListener('click', function () {
+        topicSelect.value = r.dataset.topic;
+        reasonBtns.forEach(function (x) { x.classList.toggle('is-active', x === r); });
+        if (msgField) msgField.focus();
+      });
+    });
+    topicSelect.addEventListener('change', function () {
+      reasonBtns.forEach(function (x) { x.classList.toggle('is-active', x.dataset.topic === topicSelect.value); });
+    });
+  }
 })();
