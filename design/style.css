@@ -4329,12 +4329,18 @@ body.lb-open { overflow: hidden; }
   background: var(--porcelain-pale);
 }
 .of-sport__head {
-  display: flex; justify-content: space-between; align-items: flex-end;
-  gap: 24px; flex-wrap: wrap;
-  margin-bottom: 36px;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  column-gap: 48px; row-gap: 20px;
+  align-items: start;
+  margin-bottom: 40px;
 }
-.of-sport__head > div { max-width: 68ch; }
-.of-sport__head .lead { margin-top: 12px; }
+.of-sport__title .eyebrow { margin-bottom: 8px; }
+.of-sport__side {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 20px;
+  padding-top: 6px;
+}
+.of-sport__side .lead { max-width: none; margin: 0; font-size: 16px; }
 
 /* Шаги «Как воспользоваться» */
 .of-steps-sec { padding: 84px 0 48px; }
@@ -4379,6 +4385,8 @@ body.lb-open { overflow: hidden; }
 
 @media (max-width: 1080px) {
   .of-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .of-sport__head { grid-template-columns: 1fr; gap: 16px; }
+  .of-sport__side { padding-top: 0; }
   .of-steps { grid-template-columns: 1fr; }
 }
 @media (max-width: 720px) {
@@ -4391,5 +4399,6 @@ body.lb-open { overflow: hidden; }
   .of-card__body { padding: 18px 20px 20px; }
   .of-card__body h3 { font-size: 18px; }
   .of-sport__head { margin-bottom: 24px; }
+  .of-sport__side .btn { width: 100%; justify-content: center; }
   .of-step { padding: 20px; }
 }
