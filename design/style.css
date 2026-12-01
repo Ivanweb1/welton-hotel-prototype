@@ -4536,7 +4536,7 @@ body.lb-open { overflow: hidden; }
   gap: 20px 32px;
   margin-bottom: 36px;
 }
-.cnt-head--split .lead { margin: 12px 0 0; max-width: 56ch; }
+.cnt-head--split .lead { margin: 12px 0 0; max-width: 62ch; }
 .cnt-head__acts { display: flex; flex-wrap: wrap; gap: 10px; }
 
 /* Сетка отделов */
