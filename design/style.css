@@ -4867,10 +4867,13 @@ body.lb-open { overflow: hidden; }
 }
 .cnt-rev-track {
   display: flex;
+  align-items: stretch;
   gap: 16px;
   overflow-x: auto;
+  overflow-y: hidden;
   scroll-snap-type: x mandatory;
   scroll-behavior: smooth;
+  overscroll-behavior-x: contain;
   scrollbar-width: none;
   flex: 1;
 }
@@ -5113,6 +5116,18 @@ body.lb-open { overflow: hidden; }
   .cnt-card { padding: 20px; }
   .cnt-partners { padding: 24px 20px; }
   .cnt-partners h3 { font-size: 20px; }
+  .cnt-partners__tags { flex-direction: column; gap: 6px; }
+  .cnt-partners__tags li { font-size: 14px; }
+  .cnt-partners__tags li:not(:last-child)::after { content: none; }
+  .cnt-partners__tags li::before {
+    content: "";
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: rgba(255, 239, 202, .55);
+    margin-right: 10px;
+    flex-shrink: 0;
+  }
   .cnt-partners__cta { width: 100%; justify-content: center; }
   .cnt-quote { flex: 0 0 88%; min-width: 0; }
   .cnt-req-list { grid-template-columns: 1fr; }
