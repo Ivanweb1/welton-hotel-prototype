@@ -481,3 +481,42 @@ document.querySelectorAll('.gr__more').forEach(function (btn) {
     });
   });
 })();
+
+/* страница «Услуги отеля»: фильтр карточек и выбор услуги в форме запроса */
+(function () {
+  var bar = document.querySelector('.srv-bar');
+  if (!bar) return;
+  var btns = bar.querySelectorAll('.tagbtn');
+  var cards = document.querySelectorAll('.srv-grid .of-card');
+
+  btns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var cat = btn.dataset.srvFilter || 'all';
+      btns.forEach(function (b) {
+        var on = b === btn;
+        b.classList.toggle('is-on', on);
+        b.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      cards.forEach(function (c) {
+        var cats = (c.dataset.srvCat || '').split(/\s+/);
+        var match = cat === 'all' || cats.indexOf(cat) !== -1;
+        c.classList.toggle('is-hidden', !match);
+      });
+    });
+  });
+
+  var selectEl = document.getElementById('srv-request-select');
+  document.querySelectorAll('[data-srv-select]').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      var val = link.dataset.srvSelect;
+      var target = document.getElementById('request');
+      if (selectEl && val) {
+        selectEl.value = val;
+      }
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+})();

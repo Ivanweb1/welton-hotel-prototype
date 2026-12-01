@@ -4402,3 +4402,104 @@ body.lb-open { overflow: hidden; }
   .of-sport__side .btn { width: 100%; justify-content: center; }
   .of-step { padding: 20px; }
 }
+
+/* ==========================================================================
+   СТРАНИЦА «УСЛУГИ ОТЕЛЯ» (services.html / services-en.html)
+   ========================================================================== */
+.srv-hero__acts {
+  display: flex; flex-wrap: wrap; gap: 12px;
+  margin-top: 24px;
+}
+
+.srv-sec { padding: 48px 0 84px; }
+.srv-bar {
+  display: flex; flex-direction: column; gap: 16px;
+  margin-bottom: 28px;
+}
+
+.of-card__badge--free {
+  background: var(--teal);
+  color: var(--porcelain-pale);
+}
+.of-card__img img.pos-top { object-position: center 22%; }
+.of-card__img img.pos-mid { object-position: center 42%; }
+.of-card__img img.pos-kids { object-position: center 58%; }
+
+.srv-card__status {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-size: 13px; font-weight: 500;
+  color: var(--teal-dark);
+}
+.srv-card__status svg { flex-shrink: 0; color: var(--teal); opacity: .8; }
+
+/* Блок «Визовая поддержка» */
+.srv-visa-sec {
+  background: var(--porcelain);
+  padding: 80px 0 84px;
+}
+.srv-visa {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+  gap: 56px;
+  align-items: center;
+}
+.srv-visa__media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: 96px 24px 96px 24px;
+  overflow: hidden;
+  background: var(--porcelain-pale);
+}
+.srv-visa__media img {
+  width: 100%; height: 100%; object-fit: cover;
+}
+.srv-visa__body .eyebrow { margin-bottom: 8px; }
+.srv-visa__body .lead { margin-top: 14px; max-width: 52ch; }
+
+.srv-visa__facts {
+  display: grid; gap: 12px;
+  margin-top: 26px;
+}
+.srv-visa__fact {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+  padding: 14px 18px;
+  border-radius: 16px;
+  background: var(--porcelain-pale);
+  border: 1px solid rgba(39, 96, 101, .09);
+}
+.srv-visa__ico {
+  display: inline-grid; place-items: center;
+  width: 40px; height: 40px;
+  border-radius: 12px;
+  background: var(--teal-pale);
+  color: var(--teal);
+}
+.srv-visa__fact b {
+  display: block;
+  font-size: 15px; font-weight: 600;
+  color: var(--teal-dark);
+}
+.srv-visa__fact span {
+  display: block;
+  margin-top: 2px;
+  font-size: 13.5px; line-height: 1.45;
+  color: var(--muted);
+}
+.srv-visa__acts {
+  display: flex; flex-wrap: wrap; gap: 12px;
+  margin-top: 28px;
+}
+
+@media (max-width: 1080px) {
+  .srv-visa { grid-template-columns: 1fr; gap: 32px; }
+}
+@media (max-width: 720px) {
+  .srv-sec { padding: 32px 0 56px; }
+  .srv-visa-sec { padding: 52px 0 56px; }
+  .srv-visa__media { border-radius: 56px 20px 56px 20px; }
+  .srv-hero__acts .btn,
+  .srv-visa__acts .btn { width: 100%; justify-content: center; }
+}
