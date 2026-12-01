@@ -4437,8 +4437,7 @@ body.lb-open { overflow: hidden; }
 
 /* Блок «Визовая поддержка» */
 .srv-visa-sec {
-  background: var(--porcelain);
-  padding: 80px 0 84px;
+  padding: 84px 0 48px;
 }
 .srv-visa {
   display: grid;
@@ -4503,8 +4502,10 @@ body.lb-open { overflow: hidden; }
 }
 @media (max-width: 720px) {
   .srv-sec { padding: 32px 0 56px; }
-  .srv-visa-sec { padding: 52px 0 56px; }
+  .srv-visa-sec { padding: 52px 0 32px; }
   .srv-visa__media { border-radius: 56px 20px 56px 20px; }
+  .srv-hero__acts { order: 7; width: 100%; margin-top: 20px; }
+  .phero__badge--tr { top: 14px; right: 14px; left: auto; bottom: auto; }
   .srv-hero__acts .btn,
   .srv-visa__acts .btn { width: 100%; justify-content: center; }
 }
