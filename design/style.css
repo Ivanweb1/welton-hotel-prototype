@@ -4444,16 +4444,17 @@ body.lb-open { overflow: hidden; }
   display: grid;
   grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
   gap: 56px;
-  align-items: center;
+  align-items: stretch;
 }
 .srv-visa__media {
   position: relative;
-  aspect-ratio: 4 / 3;
+  height: 100%; min-height: 420px;
   border-radius: 96px 24px 96px 24px;
   overflow: hidden;
   background: var(--porcelain-pale);
 }
 .srv-visa__media img {
+  position: absolute; inset: 0;
   width: 100%; height: 100%; object-fit: cover;
 }
 .srv-visa__body .eyebrow { margin-bottom: 8px; }
@@ -4498,6 +4499,7 @@ body.lb-open { overflow: hidden; }
 
 @media (max-width: 1080px) {
   .srv-visa { grid-template-columns: 1fr; gap: 32px; }
+  .srv-visa__media { height: auto; min-height: 0; aspect-ratio: 4 / 3; }
 }
 @media (max-width: 720px) {
   .srv-sec { padding: 32px 0 56px; }
