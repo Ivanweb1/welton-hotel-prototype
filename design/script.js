@@ -611,3 +611,22 @@ document.querySelectorAll('.gr__more').forEach(function (btn) {
     updateRevCount();
   }
 })();
+
+/* страница «Апартаменты»: подстановка срока и типа заявки из карточек и тарифов */
+(function () {
+  var form = document.getElementById('apartments-booking-form');
+  if (!form) return;
+  var termSel = form.querySelector('select[name="term"]');
+  var forSel = form.querySelector('select[name="forWhom"]');
+  var notesFld = form.querySelector('textarea[name="notes"]');
+  document.querySelectorAll('[data-apt-term], [data-apt-for], [data-apt-room]').forEach(function (el) {
+    el.addEventListener('click', function () {
+      if (el.dataset.aptTerm && termSel) termSel.value = el.dataset.aptTerm;
+      if (el.dataset.aptFor && forSel) forSel.value = el.dataset.aptFor;
+      if (el.dataset.aptRoom && notesFld) {
+        var prefix = document.documentElement.lang === 'en' ? 'Interested in: ' : 'Интересует категория: ';
+        notesFld.value = prefix + el.dataset.aptRoom;
+      }
+    });
+  });
+})();

@@ -5569,3 +5569,305 @@ body.lb-open { overflow: hidden; }
   .abt-finale__acts { width: 100%; }
   .abt-finale__acts .btn { width: 100%; justify-content: center; }
 }
+
+/* =========================================================
+   СТРАНИЦА «АПАРТАМЕНТЫ ДЛЯ ДЛИТЕЛЬНОГО ПРОЖИВАНИЯ» (apartments.html)
+   ========================================================= */
+.apt-sec {
+  padding: 72px 0;
+}
+.apt-sec--alt {
+  background: var(--porcelain-pale);
+}
+.apt-sec--tight-top {
+  padding-top: 40px;
+}
+
+/* Сетка тарифов 7 / 14 / 30+ ночей */
+.apt-plans {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 32px;
+}
+.apt-plan {
+  background: var(--white);
+  border: 1px solid rgba(39, 96, 101, .11);
+  border-radius: 24px;
+  padding: 26px 26px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.apt-plan:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 42px rgba(27, 28, 27, .07);
+  border-color: rgba(39, 96, 101, .22);
+}
+.apt-plan--accent {
+  background: var(--teal);
+  color: var(--porcelain-pale);
+  border-color: transparent;
+}
+.apt-plan--accent:hover {
+  border-color: transparent;
+  box-shadow: 0 20px 46px rgba(39, 96, 101, .26);
+}
+.apt-plan__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.apt-plan__tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--porcelain);
+  color: var(--teal);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.apt-plan--accent .apt-plan__tag {
+  background: rgba(241, 235, 221, .14);
+  color: var(--champagne);
+}
+.apt-plan__note {
+  font-size: 12.5px;
+  color: var(--ink-60);
+  font-weight: 500;
+}
+.apt-plan--accent .apt-plan__note {
+  color: rgba(241, 235, 221, .76);
+}
+.apt-plan h3 {
+  font-size: 23px;
+  line-height: 1.2;
+  letter-spacing: -.015em;
+  margin-top: 2px;
+}
+.apt-plan__desc {
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--ink-60);
+}
+.apt-plan--accent .apt-plan__desc {
+  color: rgba(241, 235, 221, .84);
+}
+.apt-plan__list {
+  display: grid;
+  gap: 8px;
+  margin-top: 4px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(27, 28, 27, .08);
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.apt-plan--accent .apt-plan__list {
+  border-top-color: rgba(241, 235, 221, .16);
+  color: var(--porcelain-pale);
+}
+.apt-plan__list li {
+  position: relative;
+  padding-left: 18px;
+}
+.apt-plan__list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 7px;
+  width: 7px;
+  height: 7px;
+  border-radius: 2px 50% 2px 50%;
+  background: var(--teal);
+}
+.apt-plan--accent .apt-plan__list li::before {
+  background: var(--champagne);
+}
+.apt-plan__foot {
+  margin-top: auto;
+  padding-top: 14px;
+}
+.apt-plan__foot .btn {
+  width: 100%;
+  justify-content: center;
+}
+
+/* Карточки категорий апартаментов (2×2) */
+.apt-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 34px;
+}
+.apt-head__text {
+  max-width: 58ch;
+}
+.apt-head__text h2 {
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.12;
+  letter-spacing: -.02em;
+  margin-top: 8px;
+}
+.apt-head__text p {
+  font-size: 15.5px;
+  line-height: 1.55;
+  color: var(--ink-60);
+  margin-top: 10px;
+}
+.apt-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+.apt-card {
+  background: var(--white);
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid rgba(39, 96, 101, .09);
+  display: flex;
+  flex-direction: column;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.apt-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 48px rgba(27, 28, 27, .08);
+}
+.apt-card__img {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--porcelain);
+}
+.apt-card__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .5s ease;
+}
+.apt-card:hover .apt-card__img img {
+  transform: scale(1.03);
+}
+.apt-card__term {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  background: rgba(27, 28, 27, .64);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: var(--porcelain-pale);
+  font-size: 12px;
+  font-weight: 500;
+}
+.apt-card__body {
+  padding: 24px 26px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+.apt-card__body h3 {
+  font-size: 23px;
+  line-height: 1.2;
+  letter-spacing: -.015em;
+}
+.apt-card__specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.apt-card__specs span {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: var(--porcelain-pale);
+  border: 1px solid rgba(39, 96, 101, .12);
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--teal);
+  line-height: 1.2;
+}
+.apt-card__desc {
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-60);
+}
+.apt-card__foot {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid rgba(27, 28, 27, .07);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+/* Блок «Для компаний»: пункты преимуществ */
+.apt-corp-chips {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 24px;
+}
+.apt-corp-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--white);
+  border: 1px solid rgba(39, 96, 101, .11);
+  border-radius: 16px;
+}
+.apt-corp-item__ico {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--porcelain);
+  color: var(--teal);
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+}
+.apt-corp-item b {
+  display: block;
+  font-size: 14.5px;
+  line-height: 1.3;
+  color: var(--ink);
+}
+.apt-corp-item span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--ink-60);
+  margin-top: 2px;
+}
+
+@media (max-width: 1020px) {
+  .apt-plans {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .apt-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
+@media (max-width: 720px) {
+  .apt-sec { padding: 48px 0; }
+  .apt-sec--tight-top { padding-top: 28px; }
+  .apt-cards { grid-template-columns: 1fr; gap: 18px; }
+  .apt-card__body { padding: 20px 20px 22px; }
+  .apt-card__body h3 { font-size: 21px; }
+  .apt-corp-chips { grid-template-columns: 1fr; }
+}
