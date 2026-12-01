@@ -5815,40 +5815,45 @@ body.lb-open { overflow: hidden; }
 /* Блок «Для компаний»: пункты преимуществ */
 .apt-corp-chips {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 10px;
   margin-top: 24px;
 }
 .apt-corp-item {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 12px;
-  padding: 14px 16px;
-  background: var(--white);
+  padding: 13px 15px;
+  background: var(--porcelain-pale);
   border: 1px solid rgba(39, 96, 101, .11);
   border-radius: 16px;
 }
 .apt-corp-item__ico {
-  width: 34px;
-  height: 34px;
-  border-radius: 10px;
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
   background: var(--porcelain);
   color: var(--teal);
-  display: grid;
+  display: inline-grid;
   place-items: center;
   flex: 0 0 auto;
 }
+.apt-corp-item__ico svg {
+  display: block;
+}
 .apt-corp-item b {
   display: block;
-  font-size: 14.5px;
-  line-height: 1.3;
-  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--teal-dark);
 }
-.apt-corp-item span {
+.apt-corp-item > div span {
   display: block;
-  font-size: 13px;
-  line-height: 1.4;
-  color: var(--ink-60);
+  font-size: 12.5px;
+  line-height: 1.35;
+  color: var(--muted);
   margin-top: 2px;
 }
 
