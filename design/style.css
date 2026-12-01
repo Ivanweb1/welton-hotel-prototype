@@ -4031,7 +4031,7 @@ body.lb-open { overflow: hidden; }
   font-size: 18px; font-weight: 700; line-height: 1.2;
   color: var(--teal-dark);
 }
-.ev-usp span {
+.ev-usp > div span {
   display: block;
   margin-top: 4px;
   font-size: 13.5px; line-height: 1.45;
