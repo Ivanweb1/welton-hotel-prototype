@@ -4197,16 +4197,8 @@ body.lb-open { overflow: hidden; }
 
 .of-bar {
   display: flex; flex-direction: column; gap: 16px;
-  margin-bottom: 32px;
+  margin-bottom: 28px;
 }
-.of-bar__meta {
-  display: flex; justify-content: space-between; align-items: center;
-  gap: 12px 24px; flex-wrap: wrap;
-  padding-top: 14px;
-  border-top: 1px solid var(--line);
-  font-size: 13.5px; color: var(--muted);
-}
-.of-bar__count { font-weight: 600; color: var(--teal-dark); }
 
 .of-grid {
   display: grid;
