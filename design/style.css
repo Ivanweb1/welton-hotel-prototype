@@ -4189,3 +4189,200 @@ body.lb-open { overflow: hidden; }
   .ev-equip__item { padding: 14px 16px; }
   .ev-legend { flex-direction: column; gap: 6px; padding: 14px 16px; }
 }
+
+/* ==========================================================================
+   СТРАНИЦА «СПЕЦПРЕДЛОЖЕНИЯ» (offers.html / offers-en.html)
+   ========================================================================== */
+.of-sec { padding-top: 40px; }
+
+.of-bar {
+  display: flex; flex-direction: column; gap: 16px;
+  margin-bottom: 32px;
+}
+.of-bar__meta {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 12px 24px; flex-wrap: wrap;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 13.5px; color: var(--muted);
+}
+.of-bar__count { font-weight: 600; color: var(--teal-dark); }
+
+.of-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+.of-grid.is-empty { display: none; }
+
+.of-card {
+  display: flex; flex-direction: column;
+  border-radius: var(--r);
+  background: var(--porcelain-pale);
+  border: 1px solid rgba(39, 96, 101, .09);
+  overflow: hidden;
+  transition: transform .25s, box-shadow .25s, border-color .25s;
+}
+.of-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(39, 96, 101, .22);
+  box-shadow: var(--shadow);
+}
+.of-card.is-hidden { display: none; }
+
+.of-card__img {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--porcelain);
+}
+.of-card__img img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform .5s;
+}
+.of-card:hover .of-card__img img { transform: scale(1.04); }
+.of-card__tags {
+  position: absolute; left: 14px; top: 14px; right: 14px;
+  display: flex; justify-content: space-between; align-items: flex-start; gap: 8px;
+  pointer-events: none;
+}
+.of-card__tag {
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(249, 246, 240, .92);
+  backdrop-filter: blur(6px);
+  font-size: 12px; font-weight: 600;
+  color: var(--teal-dark);
+}
+.of-card__badge {
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--apricot);
+  color: var(--porcelain-pale);
+  font-size: 12px; font-weight: 700;
+  white-space: nowrap;
+}
+
+.of-card__body {
+  display: flex; flex-direction: column; flex: 1;
+  padding: 22px 24px 24px;
+}
+.of-card__body h3 {
+  font-size: 20px; line-height: 1.25;
+  color: var(--teal-dark);
+}
+.of-card__desc {
+  margin-top: 10px;
+  font-size: 14.5px; line-height: 1.55;
+  color: var(--muted);
+}
+.of-card__meta {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+  margin-top: 18px; padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.of-card__meta > div {
+  display: flex; flex-direction: column; gap: 2px;
+}
+.of-card__meta span {
+  font-size: 11.5px; color: var(--muted); line-height: 1.25;
+}
+.of-card__meta b {
+  font-size: 13.5px; font-weight: 600; color: var(--ink); line-height: 1.3;
+}
+
+.of-card__foot {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  margin-top: auto;
+  padding-top: 16px;
+}
+.of-promo {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px dashed rgba(39, 96, 101, .35);
+  background: var(--porcelain);
+  color: var(--teal-dark);
+  font-family: var(--font);
+  font-size: 12.5px; font-weight: 700; letter-spacing: .04em;
+  cursor: pointer;
+  transition: background .2s, border-color .2s, color .2s;
+}
+.of-promo:hover {
+  background: var(--teal); border-color: var(--teal); color: var(--porcelain-pale);
+}
+.of-promo.is-copied {
+  background: var(--teal); border-style: solid; border-color: var(--teal); color: var(--porcelain-pale);
+}
+.of-promo svg { flex-shrink: 0; }
+.of-nopromo {
+  font-size: 13px; color: var(--muted);
+}
+
+/* Блок «Спорт» на странице спецпредложений */
+.of-sport {
+  background: var(--porcelain);
+}
+.of-sport.is-hidden { display: none; }
+.of-sport .of-card {
+  background: var(--porcelain-pale);
+}
+.of-sport__head {
+  display: flex; justify-content: space-between; align-items: flex-end;
+  gap: 24px; flex-wrap: wrap;
+  margin-bottom: 36px;
+}
+.of-sport__head > div { max-width: 68ch; }
+.of-sport__head .lead { margin-top: 12px; }
+
+/* Шаги «Как воспользоваться» */
+.of-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.of-step {
+  display: flex; flex-direction: column; gap: 10px;
+  padding: 26px 26px 28px;
+  border-radius: var(--r);
+  background: var(--porcelain-pale);
+  border: 1px solid rgba(39, 96, 101, .09);
+}
+.of-step__top {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  margin-bottom: 4px;
+}
+.of-step__ico {
+  display: inline-grid; place-items: center;
+  width: 44px; height: 44px;
+  border-radius: 12px;
+  background: var(--teal-pale);
+  color: var(--teal);
+}
+.of-step__num {
+  font-family: var(--font-accent);
+  font-size: 28px; line-height: 1;
+  color: rgba(39, 96, 101, .28);
+}
+.of-step h3 { font-size: 19px; color: var(--teal-dark); }
+.of-step p { font-size: 14.5px; line-height: 1.55; color: var(--muted); }
+
+/* Подсветка поля промокода при клике на код в карточке */
+.book__fld.is-flash {
+  box-shadow: 0 0 0 2px var(--teal);
+  border-radius: 14px;
+  transition: box-shadow .3s;
+}
+
+@media (max-width: 1080px) {
+  .of-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .of-steps { grid-template-columns: 1fr; }
+}
+@media (max-width: 720px) {
+  .of-sec { padding-top: 24px; }
+  .of-grid { grid-template-columns: 1fr; gap: 16px; }
+  .of-card__body { padding: 18px 20px 20px; }
+  .of-card__body h3 { font-size: 18px; }
+  .of-sport__head { margin-bottom: 24px; }
+  .of-step { padding: 20px; }
+}

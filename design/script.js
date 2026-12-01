@@ -152,7 +152,7 @@
 (function () {
   if (!('IntersectionObserver' in window)) return;
   document.documentElement.classList.add('js-reveal');
-  var sel = '.sec__head, .leaf, .room, .rcard, .stay__text, .family__card, .offers__bar, .offer, .tonus__text, .tonus__media, .taste__media, .taste__text, .dine__main, .dine__text, .event, .manager, .reel, .reviews__score, .rev, .rsum, .gr, .contacts__map, .contacts__info, .ask__box, .qa__box, .pane, .ramens__item, .rlayout, .rterm, .rocard, .rest-split__media, .rest-split__body, .rmenu__group, .rsched__box, .rest-book__info';
+  var sel = '.sec__head, .leaf, .room, .rcard, .stay__text, .family__card, .offers__bar, .offer, .tonus__text, .tonus__media, .taste__media, .taste__text, .dine__main, .dine__text, .event, .manager, .reel, .reviews__score, .rev, .rsum, .gr, .contacts__map, .contacts__info, .ask__box, .qa__box, .pane, .ramens__item, .rlayout, .rterm, .rocard, .rest-split__media, .rest-split__body, .rmenu__group, .rsched__box, .rest-book__info, .of-card, .of-step';
   var els = document.querySelectorAll(sel);
   els.forEach(function (el) {
     el.setAttribute('data-rv', '');
@@ -384,6 +384,100 @@ document.querySelectorAll('.gr__more').forEach(function (btn) {
       e.preventDefault();
       if (ok) ok.classList.add('is-on');
       form.reset();
+    });
+  });
+})();
+
+/* страница «Спецпредложения»: фильтр по категориям и подстановка промокода */
+(function () {
+  var bar = document.querySelector('.of-bar');
+  if (!bar) return;
+  var isEn = document.documentElement.lang === 'en';
+  var btns = bar.querySelectorAll('.tagbtn');
+  var mainGrid = document.querySelector('.of-grid--main');
+  var mainCards = mainGrid ? Array.prototype.slice.call(mainGrid.querySelectorAll('.of-card')) : [];
+  var sportSec = document.getElementById('sport');
+  var sportCards = sportSec ? Array.prototype.slice.call(sportSec.querySelectorAll('.of-card')) : [];
+  var countEl = bar.querySelector('.of-bar__count');
+
+  function pluralRu(n) {
+    var m10 = n % 10, m100 = n % 100;
+    if (m10 === 1 && m100 !== 11) return n + ' предложение';
+    if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return n + ' предложения';
+    return n + ' предложений';
+  }
+
+  function applyOfferFilter(cat) {
+    var mainShown = 0;
+    mainCards.forEach(function (c) {
+      var match = cat === 'all' || c.dataset.ofCat === cat;
+      c.classList.toggle('is-hidden', !match);
+      if (match) mainShown++;
+    });
+    if (mainGrid) mainGrid.classList.toggle('is-empty', mainShown === 0);
+
+    var showSport = cat === 'all' || cat === 'sport';
+    if (sportSec) sportSec.classList.toggle('is-hidden', !showSport);
+    var total = mainShown + (showSport ? sportCards.length : 0);
+
+    if (countEl) {
+      countEl.textContent = isEn
+        ? ('Showing ' + total + (total === 1 ? ' offer' : ' offers'))
+        : ('Показано ' + pluralRu(total));
+    }
+  }
+
+  btns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      btns.forEach(function (b) {
+        var on = b === btn;
+        b.classList.toggle('is-on', on);
+        b.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      applyOfferFilter(btn.dataset.ofFilter || 'all');
+    });
+  });
+
+  // клик по промокоду или «Применить» -> копирование + подстановка в форму бронирования
+  var promoInput = document.getElementById('booking-promo');
+  function fillPromo(code, scrollToForm) {
+    if (!code) return;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(code).catch(function () {});
+    }
+    if (promoInput) {
+      promoInput.value = code;
+      var fld = promoInput.closest('.book__fld');
+      if (fld) {
+        fld.classList.add('is-flash');
+        setTimeout(function () { fld.classList.remove('is-flash'); }, 1400);
+      }
+      if (scrollToForm) {
+        var target = document.getElementById('booking');
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        setTimeout(function () { promoInput.focus({ preventScroll: true }); }, 450);
+      }
+    }
+  }
+
+  document.querySelectorAll('.of-promo').forEach(function (btn) {
+    var code = btn.dataset.promo;
+    var label = btn.querySelector('span');
+    btn.addEventListener('click', function () {
+      fillPromo(code, false);
+      btn.classList.add('is-copied');
+      if (label) label.textContent = isEn ? 'Copied' : 'Скопировано';
+      setTimeout(function () {
+        btn.classList.remove('is-copied');
+        if (label) label.textContent = code;
+      }, 1600);
+    });
+  });
+
+  document.querySelectorAll('[data-apply-promo]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      fillPromo(a.dataset.applyPromo, true);
     });
   });
 })();
