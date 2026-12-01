@@ -5137,3 +5137,377 @@ body.lb-open { overflow: hidden; }
   .cnt-map-acts .btn,
   .cnt-head__acts .btn { width: 100%; justify-content: center; }
 }
+
+/* ==========================================================================
+   СТРАНИЦА «О НАС» (about.html / about-en.html)
+   ========================================================================== */
+
+.abt-sec {
+  padding: 64px 0;
+}
+.abt-sec--alt {
+  background: var(--porcelain);
+}
+.abt-sec--tight-top {
+  padding-top: 40px;
+}
+
+/* Двухколоночные редакционные блоки (Манифест / Петербург на удачу) */
+.abt-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: 56px;
+  align-items: center;
+}
+.abt-split--rev {
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+}
+.abt-split__body .eyebrow {
+  margin-bottom: 10px;
+}
+.abt-split__body h2 {
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.12;
+  letter-spacing: -.02em;
+  color: var(--teal-dark);
+}
+.abt-prose {
+  display: grid;
+  gap: 14px;
+  margin-top: 20px;
+}
+.abt-prose p {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ink);
+  max-width: 54ch;
+}
+.abt-prose p.abt-prose__lead {
+  font-size: 17.5px;
+  color: var(--teal-dark);
+  font-weight: 500;
+}
+
+/* Этимология Well + Tone */
+.abt-etym {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 24px;
+}
+.abt-etym__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 15px;
+  border-radius: 999px;
+  background: var(--porcelain-pale);
+  border: 1px solid rgba(39, 96, 101, .14);
+  font-size: 14px;
+  color: var(--muted);
+}
+.abt-etym__pill b {
+  color: var(--teal-dark);
+  font-weight: 700;
+}
+.abt-etym__plus {
+  color: var(--apricot);
+  font-weight: 700;
+  font-size: 16px;
+}
+.abt-etym__mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: var(--teal);
+  color: var(--porcelain-pale);
+  font-size: 14px;
+  font-weight: 600;
+}
+.abt-etym__mark img {
+  width: 18px;
+  height: 18px;
+  filter: brightness(0) invert(1);
+  opacity: .92;
+}
+
+/* Главное фото блока — акцентная форма «лист» (один на блок) */
+.abt-media {
+  position: relative;
+  border-radius: var(--leaf);
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background: var(--porcelain);
+  box-shadow: var(--shadow);
+}
+.abt-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.abt-media__cap {
+  position: absolute;
+  left: 20px;
+  bottom: 20px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(15, 80, 85, .82);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: var(--porcelain-pale);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* Четыре листа хорошего дня */
+.abt-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+  gap: 16px 40px;
+  align-items: end;
+  margin-bottom: 36px;
+}
+.abt-head .eyebrow {
+  margin-bottom: 8px;
+}
+.abt-head h2 {
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.12;
+  letter-spacing: -.02em;
+  color: var(--teal-dark);
+}
+.abt-head__lead {
+  font-size: 16.5px;
+  line-height: 1.6;
+  color: var(--muted);
+  max-width: 48ch;
+  justify-self: end;
+}
+
+.abt-leaves {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+.abt-leaf {
+  display: flex;
+  flex-direction: column;
+  background: var(--porcelain-pale);
+  border: 1px solid rgba(39, 96, 101, .1);
+  border-radius: var(--r);
+  overflow: hidden;
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.abt-leaf:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+  border-color: rgba(39, 96, 101, .22);
+}
+.abt-leaf__img {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--porcelain);
+}
+.abt-leaf__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+.abt-leaf:hover .abt-leaf__img img {
+  transform: scale(1.03);
+}
+.abt-leaf__tag {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  background: rgba(249, 246, 240, .92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: var(--teal-dark);
+  font-size: 12.5px;
+  font-weight: 600;
+}
+.abt-leaf__tag b {
+  color: var(--apricot);
+  font-variant-numeric: tabular-nums;
+}
+.abt-leaf__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 26px 28px 28px;
+}
+.abt-leaf__body h3 {
+  font-size: 24px;
+  line-height: 1.2;
+  color: var(--teal-dark);
+  margin-bottom: 10px;
+}
+.abt-leaf__text {
+  font-size: 15.5px;
+  line-height: 1.6;
+  color: var(--ink);
+  margin-bottom: 16px;
+}
+.abt-leaf__facts {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid rgba(39, 96, 101, .1);
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+.abt-leaf__facts b {
+  color: var(--teal-dark);
+  font-weight: 600;
+}
+.abt-leaf__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Петербург на удачу — городские приметы */
+.abt-omens {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 22px;
+}
+.abt-omen {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: var(--porcelain-pale);
+  border: 1px solid rgba(39, 96, 101, .1);
+}
+.abt-omen__ico {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 12px;
+  background: var(--porcelain);
+  color: var(--teal);
+  flex-shrink: 0;
+}
+.abt-omen b {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--teal-dark);
+}
+.abt-omen span {
+  display: block;
+  font-size: 12.5px;
+  line-height: 1.3;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.abt-split__acts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+/* Финальный акцентный блок со слоганом */
+.abt-finale-sec {
+  padding: 20px 0 88px;
+}
+.abt-finale {
+  position: relative;
+  overflow: hidden;
+  padding: 56px 48px;
+  border-radius: var(--r);
+  background: var(--teal-dark);
+  color: var(--porcelain-pale);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+.abt-finale__emblem {
+  width: 44px;
+  height: 44px;
+  filter: brightness(0) invert(1);
+  opacity: .88;
+}
+.abt-finale__slogan {
+  font-family: var(--font-accent);
+  font-size: clamp(32px, 4.4vw, 52px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -.01em;
+  color: var(--porcelain-pale);
+}
+.abt-finale__sub {
+  font-size: 16.5px;
+  line-height: 1.55;
+  color: rgba(241, 235, 221, .82);
+  max-width: 52ch;
+}
+.abt-finale__acts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+.abt-finale .btn--ghost {
+  border-color: rgba(241, 235, 221, .34);
+  color: var(--porcelain-pale);
+}
+.abt-finale .btn--ghost:hover {
+  background: rgba(241, 235, 221, .12);
+  border-color: var(--porcelain-pale);
+  color: var(--porcelain-pale);
+}
+
+@media (max-width: 1020px) {
+  .abt-split,
+  .abt-split--rev {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .abt-split--rev .abt-media {
+    order: 2;
+  }
+  .abt-head {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .abt-head__lead {
+    justify-self: start;
+  }
+}
+@media (max-width: 720px) {
+  .abt-sec { padding: 48px 0; }
+  .abt-sec--tight-top { padding-top: 28px; }
+  .abt-media { border-radius: var(--leaf-sm); }
+  .abt-leaves { grid-template-columns: 1fr; gap: 18px; }
+  .abt-leaf__body { padding: 20px 20px 22px; }
+  .abt-leaf__body h3 { font-size: 21px; }
+  .abt-omens { grid-template-columns: 1fr; }
+  .abt-split__acts .btn { width: 100%; justify-content: center; }
+  .abt-finale-sec { padding: 8px 0 64px; }
+  .abt-finale { padding: 36px 22px; }
+  .abt-finale__acts { width: 100%; }
+  .abt-finale__acts .btn { width: 100%; justify-content: center; }
+}
