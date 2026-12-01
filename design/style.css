@@ -6118,6 +6118,80 @@ body.lb-open { overflow: hidden; }
   white-space: nowrap;
 }
 
+/* Оборудование: 2 колонки (включено / по запросу) */
+.biz-equip-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.biz-equip-card {
+  background: var(--porcelain-pale);
+  border: 1px solid rgba(39, 96, 101, .12);
+  border-radius: 24px;
+  padding: 24px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.biz-equip-card--inc {
+  border-color: rgba(39, 96, 101, .24);
+}
+.biz-equip-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(39, 96, 101, .1);
+}
+.biz-equip-card__head h3 {
+  font-size: 19px;
+  line-height: 1.25;
+  color: var(--teal-dark);
+}
+.biz-equip-card__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  background: rgba(210, 125, 90, .14);
+  color: var(--apricot);
+}
+.biz-equip-card--inc .biz-equip-card__badge {
+  background: rgba(39, 96, 101, .12);
+  color: var(--teal-dark);
+}
+.biz-equip-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.biz-equip-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14.5px;
+  line-height: 1.38;
+  color: var(--ink);
+}
+.biz-equip-list__ico {
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  background: var(--porcelain);
+  color: var(--teal);
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 auto;
+}
+.biz-equip-list__ico svg { display: block; }
+
 /* Готовые решения */
 .biz-sol-hero {
   background: var(--teal);
@@ -6497,6 +6571,7 @@ body.lb-open { overflow: hidden; }
 
 @media (max-width: 1080px) {
   .biz-halls { grid-template-columns: minmax(0, 1fr); }
+  .biz-equip-grid { grid-template-columns: minmax(0, 1fr); }
   .biz-sol-hero { grid-template-columns: minmax(0, 1fr); padding: 24px; gap: 18px; }
   .biz-sol-hero__cta { padding: 18px 20px; }
   .biz-solutions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
