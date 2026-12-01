@@ -521,11 +521,30 @@ document.querySelectorAll('.gr__more').forEach(function (btn) {
   });
 })();
 
-/* страница «Контакты»: копирование реквизитов */
+/* страница «Контакты»: копирование телефонов/почты и реквизитов */
 (function () {
+  var isEn = document.documentElement.lang === 'en';
+
+  document.querySelectorAll('.cnt-copy').forEach(function (btn) {
+    var val = btn.dataset.copy;
+    if (!val) return;
+    var icoCopy = btn.innerHTML;
+    var icoOk = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>';
+    btn.addEventListener('click', function () {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(val).catch(function () {});
+      }
+      btn.classList.add('is-copied');
+      btn.innerHTML = icoOk;
+      setTimeout(function () {
+        btn.classList.remove('is-copied');
+        btn.innerHTML = icoCopy;
+      }, 1500);
+    });
+  });
+
   var btn = document.querySelector('.cnt-req-copy');
   if (!btn) return;
-  var isEn = document.documentElement.lang === 'en';
   var defaultText = btn.textContent;
   btn.addEventListener('click', function () {
     var rows = document.querySelectorAll('.cnt-req-row');
