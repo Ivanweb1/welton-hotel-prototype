@@ -4193,7 +4193,9 @@ body.lb-open { overflow: hidden; }
 /* ==========================================================================
    СТРАНИЦА «СПЕЦПРЕДЛОЖЕНИЯ» (offers.html / offers-en.html)
    ========================================================================== */
-.of-sec { padding-top: 40px; }
+.of-sec { padding: 40px 0 84px; }
+.of-sec:has(.of-grid--main.is-empty) { padding-bottom: 24px; }
+.of-sec:has(.of-grid--main.is-empty) .of-bar { margin-bottom: 0; }
 
 .of-bar {
   display: flex; flex-direction: column; gap: 16px;
@@ -4314,6 +4316,7 @@ body.lb-open { overflow: hidden; }
 /* Блок «Спорт» на странице спецпредложений */
 .of-sport {
   background: var(--porcelain);
+  padding: 80px 0 84px;
 }
 .of-sport.is-hidden { display: none; }
 .of-sport .of-card {
@@ -4328,6 +4331,8 @@ body.lb-open { overflow: hidden; }
 .of-sport__head .lead { margin-top: 12px; }
 
 /* Шаги «Как воспользоваться» */
+.of-steps-sec { padding: 84px 0 48px; }
+.of-sport.is-hidden + .of-steps-sec { padding-top: 0; }
 .of-steps {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -4371,7 +4376,11 @@ body.lb-open { overflow: hidden; }
   .of-steps { grid-template-columns: 1fr; }
 }
 @media (max-width: 720px) {
-  .of-sec { padding-top: 24px; }
+  .of-sec { padding: 24px 0 56px; }
+  .of-sec:has(.of-grid--main.is-empty) { padding-bottom: 16px; }
+  .of-sport { padding: 52px 0 56px; }
+  .of-steps-sec { padding: 56px 0 32px; }
+  .of-sport.is-hidden + .of-steps-sec { padding-top: 0; }
   .of-grid { grid-template-columns: 1fr; gap: 16px; }
   .of-card__body { padding: 18px 20px 20px; }
   .of-card__body h3 { font-size: 18px; }
