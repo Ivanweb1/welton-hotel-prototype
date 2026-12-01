@@ -5102,6 +5102,13 @@ body.lb-open { overflow: hidden; }
   .cnt-sec { padding: 32px 0 0; }
   .cnt-sec + .contacts { padding-top: 48px; }
   #requisites + #feedback { padding-top: 56px; }
+  .cnt-head,
+  .cnt-head--split { gap: 10px; margin-bottom: 24px; }
+  .cnt-head .eyebrow,
+  .cnt-head--split .eyebrow,
+  .contacts__info .eyebrow { margin-bottom: 6px; }
+  .cnt-head .lead { margin: 0; }
+  .cnt-head--split .lead { margin-top: 10px; }
   .cnt-grid { grid-template-columns: 1fr; gap: 14px; }
   .cnt-card { padding: 20px; }
   .cnt-partners { padding: 24px 20px; }
