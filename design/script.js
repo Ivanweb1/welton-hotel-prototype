@@ -152,7 +152,7 @@
 (function () {
   if (!('IntersectionObserver' in window)) return;
   document.documentElement.classList.add('js-reveal');
-  var sel = '.sec__head, .leaf, .room, .rcard, .stay__text, .family__card, .offers__bar, .offer, .tonus__text, .tonus__media, .taste__media, .taste__text, .dine__main, .dine__text, .event, .manager, .reel, .reviews__score, .rev, .rsum, .gr, .contacts__map, .contacts__info, .ask__box, .qa__box, .pane, .ramens__item, .rlayout, .rterm, .rocard, .rest-split__media, .rest-split__body, .rmenu__group, .rsched__box, .rest-book__info, .of-card, .of-step';
+  var sel = '.sec__head, .leaf, .room, .rcard, .stay__text, .family__card, .offers__bar, .offer, .tonus__text, .tonus__media, .taste__media, .taste__text, .dine__main, .dine__text, .event, .manager, .reel, .reviews__score, .rev, .rsum, .gr, .contacts__map, .contacts__info, .ask__box, .qa__box, .pane, .ramens__item, .rlayout, .rterm, .rocard, .rest-split__media, .rest-split__body, .rmenu__group, .rsched__box, .rest-book__info, .of-card, .of-step, .cnt-card, .cnt-partners, .cnt-score, .cnt-quote, .cnt-req-box';
   var els = document.querySelectorAll(sel);
   els.forEach(function (el) {
     el.setAttribute('data-rv', '');
@@ -518,5 +518,31 @@ document.querySelectorAll('.gr__more').forEach(function (btn) {
         target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
     });
+  });
+})();
+
+/* страница «Контакты»: копирование реквизитов */
+(function () {
+  var btn = document.querySelector('.cnt-req-copy');
+  if (!btn) return;
+  var isEn = document.documentElement.lang === 'en';
+  var defaultText = btn.textContent;
+  btn.addEventListener('click', function () {
+    var rows = document.querySelectorAll('.cnt-req-row');
+    var lines = Array.prototype.map.call(rows, function (row) {
+      var k = row.querySelector('span');
+      var v = row.querySelector('b');
+      return (k ? k.textContent.trim() : '') + ': ' + (v ? v.textContent.trim() : '');
+    });
+    var text = lines.join('\n');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).catch(function () {});
+    }
+    btn.classList.add('is-copied');
+    btn.textContent = isEn ? 'Copied' : 'Скопировано';
+    setTimeout(function () {
+      btn.classList.remove('is-copied');
+      btn.textContent = defaultText;
+    }, 1800);
   });
 })();
