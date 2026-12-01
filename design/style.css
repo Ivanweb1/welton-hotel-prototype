@@ -5467,18 +5467,24 @@ body.lb-open { overflow: hidden; }
 }
 .abt-finale__slogan {
   font-family: var(--font);
-  font-size: clamp(26px, 3.2vw, 40px);
+  font-size: clamp(20px, 3vw, 38px);
   font-weight: 700;
-  line-height: 1.15;
+  line-height: 1.2;
   letter-spacing: .02em;
   text-transform: uppercase;
   color: var(--porcelain-pale);
 }
 .abt-finale__brand {
+  display: block;
   font-family: var(--font-accent);
   font-weight: 700;
-  font-size: 1.08em;
-  letter-spacing: .03em;
+  font-size: 1.12em;
+  letter-spacing: .04em;
+  margin-bottom: 4px;
+}
+.abt-finale__line {
+  display: block;
+  white-space: nowrap;
 }
 .abt-finale__sub {
   font-size: 16px;
@@ -5534,7 +5540,8 @@ body.lb-open { overflow: hidden; }
   .abt-omens { grid-template-columns: 1fr; }
   .abt-split__acts .btn { width: 100%; justify-content: center; }
   .abt-finale-sec { padding: 8px 0 64px; }
-  .abt-finale { padding: 36px 22px; }
+  .abt-finale { padding: 36px 20px; }
+  .abt-finale__slogan { font-size: clamp(18px, 5.2vw, 26px); }
   .abt-finale__acts { width: 100%; }
   .abt-finale__acts .btn { width: 100%; justify-content: center; }
 }
