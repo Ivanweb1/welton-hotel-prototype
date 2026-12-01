@@ -4410,6 +4410,9 @@ body.lb-open { overflow: hidden; }
   display: flex; flex-wrap: wrap; gap: 12px;
   margin-top: 24px;
 }
+.phero__badge--tr {
+  top: 20px; right: 22px; left: auto; bottom: auto;
+}
 
 .srv-sec { padding: 48px 0 84px; }
 .srv-bar {
@@ -4482,7 +4485,7 @@ body.lb-open { overflow: hidden; }
   font-size: 15px; font-weight: 600;
   color: var(--teal-dark);
 }
-.srv-visa__fact span {
+.srv-visa__fact > div span {
   display: block;
   margin-top: 2px;
   font-size: 13.5px; line-height: 1.45;
