@@ -4661,7 +4661,7 @@ body.lb-open { overflow: hidden; }
   border-color: var(--teal);
 }
 .cnt-card__desc {
-  margin: 0;
+  margin: 0 0 18px;
   font-size: 14px;
   line-height: 1.5;
   color: var(--muted);
@@ -4676,7 +4676,6 @@ body.lb-open { overflow: hidden; }
   border-top: 1px solid rgba(39, 96, 101, .1);
   font-size: 13px;
 }
-.cnt-card__desc + .cnt-card__meta { margin-top: 18px; }
 .cnt-card__meta a {
   display: inline-flex;
   align-items: center;
@@ -4944,9 +4943,14 @@ body.lb-open { overflow: hidden; }
   justify-content: space-between;
   gap: 12px;
 }
-.cnt-rev-hint {
-  font-size: 13px;
+.cnt-rev-count {
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
   color: var(--muted);
+}
+.cnt-rev-count b {
+  color: var(--teal-dark);
+  font-weight: 700;
 }
 .cnt-rev-arrows {
   display: flex;

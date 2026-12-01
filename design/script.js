@@ -581,4 +581,33 @@ document.querySelectorAll('.gr__more').forEach(function (btn) {
       reasonBtns.forEach(function (x) { x.classList.toggle('is-active', x.dataset.topic === topicSelect.value); });
     });
   }
+
+  // счётчик слайдера отзывов на странице контактов
+  var revTrack = document.getElementById('cnt-rev-track');
+  var revCount = document.getElementById('cnt-rev-count');
+  if (revTrack && revCount) {
+    var revCards = revTrack.querySelectorAll('.cnt-quote');
+    var total = revCards.length;
+    var raf = null;
+    function updateRevCount() {
+      raf = null;
+      if (!total) return;
+      var maxScroll = revTrack.scrollWidth - revTrack.clientWidth;
+      var idx = 1;
+      if (maxScroll > 4) {
+        if (revTrack.scrollLeft >= maxScroll - 8) {
+          idx = total;
+        } else {
+          var step = revCards[0].getBoundingClientRect().width + 16;
+          idx = Math.min(total, Math.max(1, Math.round(revTrack.scrollLeft / step) + 1));
+        }
+      }
+      revCount.innerHTML = '<b>' + idx + '</b> / ' + total;
+    }
+    revTrack.addEventListener('scroll', function () {
+      if (!raf) raf = requestAnimationFrame(updateRevCount);
+    }, { passive: true });
+    window.addEventListener('resize', updateRevCount);
+    updateRevCount();
+  }
 })();
