@@ -7599,10 +7599,9 @@ body.lb-open { overflow: hidden; }
     flex-wrap: nowrap;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
-    margin: 0 calc(var(--gutter) * -1) 24px;
-    padding: 10px var(--gutter);
-    border-radius: 0;
-    border-left: 0;
+    margin: 0 calc(var(--gutter) * -1) 24px 0;
+    padding: 8px var(--gutter) 8px 10px;
+    border-radius: 20px 0 0 20px;
     border-right: 0;
     scrollbar-width: none;
   }
