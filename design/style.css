@@ -5553,7 +5553,7 @@ body.lb-open { overflow: hidden; }
     min-height: 0;
   }
   .abt-head {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 12px;
   }
   .abt-head__lead {
@@ -5562,7 +5562,10 @@ body.lb-open { overflow: hidden; }
 }
 @media (max-width: 720px) {
   .abt-sec { padding: 48px 0; }
-  .abt-sec--tight-top { padding-top: 28px; }
+  .abt-sec--tight-top { padding-top: 24px; }
+  .abt-head { margin-bottom: 24px; gap: 10px; }
+  .abt-head h2 { font-size: clamp(24px, 6.4vw, 30px); overflow-wrap: break-word; }
+  .abt-head__lead { font-size: 15px; line-height: 1.55; }
   .abt-etym {
     display: grid;
     grid-template-columns: 1fr auto 1fr auto auto;
@@ -7470,7 +7473,7 @@ body.lb-open { overflow: hidden; }
   }
   .loy-tiers,
   .prt-cards,
-  .steps-grid { grid-template-columns: 1fr; }
+  .steps-grid { grid-template-columns: minmax(0, 1fr); }
   .prt-logos,
   .life-reels,
   .ev-checks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -7478,6 +7481,7 @@ body.lb-open { overflow: hidden; }
 }
 @media (max-width: 720px) {
   .doc-sec { padding: 22px 20px; }
+  .loy-tier { padding: 22px 20px; }
   .prt-logos,
   .life-gal,
   .ev-checks { grid-template-columns: 1fr; }
