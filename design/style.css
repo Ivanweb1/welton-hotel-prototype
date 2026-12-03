@@ -2534,6 +2534,13 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   color: var(--muted);
   max-width: 56ch;
 }
+.phero__head--wide {
+  max-width: none;
+  padding-bottom: 24px;
+}
+.phero__head--wide .phero__lead {
+  max-width: none;
+}
 .phero__note {
   margin-top: 18px; padding: 2px 0 2px 16px;
   border-left: 2px solid var(--apricot);
