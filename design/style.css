@@ -7197,6 +7197,26 @@ body.lb-open { overflow: hidden; }
   line-height: 1.65;
   color: var(--muted);
 }
+.faq-item__body .link,
+.doc-sec .link {
+  display: inline;
+  gap: 0;
+  font-size: inherit;
+  font-weight: 500;
+  color: var(--teal);
+  text-decoration: underline;
+  text-decoration-color: rgba(39, 96, 101, .35);
+  text-underline-offset: 3px;
+}
+.faq-item__body .link::after,
+.doc-sec .link::after {
+  content: none;
+}
+.faq-item__body .link:hover,
+.doc-sec .link:hover {
+  color: var(--teal-dark);
+  text-decoration-color: var(--teal-dark);
+}
 
 /* Программа лояльности */
 .loy-tiers {
