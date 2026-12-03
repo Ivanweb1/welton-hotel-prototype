@@ -7344,19 +7344,22 @@ body.lb-open { overflow: hidden; }
 .prt-logo__mark {
   display: flex;
   align-items: center;
-  height: 36px;
+  height: 40px;
   margin-bottom: 16px;
 }
 .prt-logo__img {
-  max-height: 32px;
-  max-width: 140px;
+  max-height: 36px;
+  max-width: 156px;
   width: auto;
   height: auto;
   object-fit: contain;
 }
+.prt-logo__img--tall {
+  max-height: 40px;
+}
 .prt-logo__img--sq {
-  height: 34px;
-  width: 34px;
+  height: 36px;
+  width: 36px;
   border-radius: 9px;
 }
 .prt-logo__mono {
