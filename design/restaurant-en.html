@@ -9,8 +9,9 @@
 <title>Beryozki Restaurant — WELTON</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Philosopher:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Forum&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Onest:wght@400;500;700&family=Philosopher:wght@700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=20261130-26">
+<link rel="stylesheet" href="berezki.css?v=20261203-2">
 </head>
 <body>
 
@@ -101,10 +102,10 @@
   </div>
 </header>
 
-<main>
+<main class="brz">
 
-<!-- ============ BREADCRUMBS + HEADER + GALLERY ============ -->
-<section class="rhero">
+<!-- ============ HERO ============ -->
+<section class="brz-hero">
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumbs">
       <a href="en.html">Home</a>
@@ -112,20 +113,52 @@
       <span>Beryozki Restaurant</span>
     </nav>
 
-    <div class="rhero__head">
-      <div class="rhero__title-box">
-        <span class="eyebrow" style="margin-bottom:8px">Good taste</span>
-        <h1 class="rdetail__title">Beryozki Restaurant</h1>
-        <ul class="rhero__meta">
+    <div class="brz-hero__grid">
+      <div class="brz-hero__content">
+        <div class="brz-hero__brand">
+          <img src="../brand/berezki/logo/Berezki_logo_stroka_white.svg" alt="Beryozki" class="brz-hero__logo">
+          <span class="brz-hero__desc">Restaurant of Russian Hospitality</span>
+        </div>
+
+        <h1 class="brz-hero__title">Russian cuisine — an open&nbsp;table</h1>
+        <p class="brz-hero__lead">A warm welcome, generous portions, and an atmosphere you want to return to. An intimate restaurant at WELTON Hotel on Petrogradskaya Side — for breakfast before an important day, a weekday lunch, or a relaxed evening dinner.</p>
+
+        <ul class="brz-hero__meta">
           <li><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Open 24/7</li>
           <li><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3v7a3 3 0 0 0 6 0V3M7 3v18M16 3v7a3 3 0 0 0 3 3h1V3M20 13v8"/></svg>Russian &amp; European cuisine</li>
           <li><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>Evening bar &amp; live piano</li>
         </ul>
+
+        <div class="brz-hero__act">
+          <a href="#booking" class="brz-btn brz-btn--champagne">Book a table</a>
+          <a href="#menu" class="brz-btn brz-btn--ghost-light">View menu</a>
+        </div>
       </div>
-      <div class="rhero__cta rest-hero-cta">
-        <a href="#menu" class="btn btn--ghost">View menu</a>
-        <a href="#booking" class="btn">Book a table</a>
+
+      <div class="brz-hero__art">
+        <div class="brz-hero__frame">
+          <img src="../brand/berezki/art/uzhin_v_roshche.jpg" alt="Dinner in the birch grove — signature Beryozki illustration">
+          <span class="brz-hero__stamp" aria-hidden="true">
+            <img src="../brand/berezki/logo/Berezki_znak_B_v_kruge_white.svg" alt="">
+          </span>
+          <div class="brz-hero__cap">
+            <span>You are most welcome!</span>
+            <small>Warmth · Generosity · Table</small>
+          </div>
+        </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- Decorative birch-rings band -->
+<div class="brz-rings-bar" aria-hidden="true"></div>
+
+<!-- ============ PHOTO GALLERY ============ -->
+<section class="brz-gal" aria-label="Restaurant gallery">
+  <div class="wrap">
+    <div class="brz-gal__top">
+      <span class="brz-kicker">Interior &amp; Presentation</span>
     </div>
 
     <!-- Desktop mosaic -->
@@ -182,56 +215,121 @@
 </section>
 
 <!-- ============ CUISINE & ATMOSPHERE ============ -->
-<section class="rest-about" id="about">
+<section class="brz-about" id="about">
   <div class="wrap">
-    <div class="rest-split">
-      <div class="rest-split__media rest-split__media--tall">
+    <div class="brz-about__grid">
+      <div class="brz-about__media">
         <img src="../assets/photos/gen/restaurant.jpg" alt="Candlelit dinner at Beryozki Restaurant" style="object-position:center 12%" loading="lazy">
       </div>
-      <div class="rest-split__body">
-        <span class="eyebrow">About the restaurant</span>
+      <div class="brz-about__body">
+        <span class="brz-kicker">Table &amp; Hospitality</span>
         <h2>Cuisine &amp;&nbsp;atmosphere</h2>
-        <blockquote class="rest-split__quote">“A breakfast that sets your day in motion, and a dinner to celebrate it”</blockquote>
+        <blockquote class="brz-quote">“A breakfast that sets your day in motion, and a dinner to celebrate it”</blockquote>
         <p>Beryozki is an intimate restaurant offering a modern take on Russian and European cuisine. Natural textures, living greenery, and dried botanicals fill the dining room, while in the warmer months our vine-draped terrace opens for al fresco dining. Guests come here for breakfast before an important day, a business lunch, or a relaxed family dinner on Petrogradskaya Side.</p>
         <p>In the evening, the bar pours Old and New World wines, signature cocktails, and light bites. An antique grand piano plays live in the lobby — guests can even request their own “Lucky Melody”. 24/7 room service is always available for hotel guests.</p>
-        <div class="rest-facts">
-          <div class="rest-fact">
-            <span class="rest-fact__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v7a3 3 0 0 0 6 0V3M7 3v18M16 3v7a3 3 0 0 0 3 3h1V3M20 13v8"/></svg></span>
-            <div>
-              <b>Every occasion</b>
-              <span>Breakfast, business lunch, dinner, bar &amp; banquets</span>
-            </div>
+        <div class="brz-facts">
+          <div class="brz-fact">
+            <span class="brz-fact__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v7a3 3 0 0 0 6 0V3M7 3v18M16 3v7a3 3 0 0 0 3 3h1V3M20 13v8"/></svg></span>
+            <b>Every occasion</b>
+            <span>Breakfast, business lunch, dinner, bar &amp; banquets</span>
           </div>
-          <div class="rest-fact">
-            <span class="rest-fact__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
-            <div>
-              <b>Antique grand piano</b>
-              <span>Live lobby music &amp; “Lucky Melody” requests</span>
-            </div>
+          <div class="brz-fact">
+            <span class="brz-fact__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
+            <b>Antique grand piano</b>
+            <span>Live lobby music &amp; “Lucky Melody” requests</span>
           </div>
-          <div class="rest-fact">
-            <span class="rest-fact__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h18M5 17a7 7 0 0 1 14 0M12 7v3M10 7h4"/></svg></span>
-            <div>
-              <b>24/7 room service</b>
-              <span>Any dish delivered straight to your room</span>
-            </div>
+          <div class="brz-fact">
+            <span class="brz-fact__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h18M5 17a7 7 0 0 1 14 0M12 7v3M10 7h4"/></svg></span>
+            <b>24/7 room service</b>
+            <span>Any dish delivered straight to your room</span>
           </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="brz-ink-strip">
+      <div class="brz-ink-strip__art">
+        <img src="../brand/berezki/ink/Berezki_ink_semya_za_stolom_green.svg" alt="Family and friends around one table — Beryozki ink illustration" loading="lazy">
+      </div>
+      <div class="brz-ink-strip__text">
+        <span class="brz-kicker">Character of Beryozki</span>
+        <h3>Warm, honest cooking without pretense</h3>
+        <p>Generous portions, honest ingredients, and genuine care for every guest — whether you are on a business trip, a family weekend, or stepping in for lunch from a nearby office. Dining with children? We always bring kids’ dishes first.</p>
+        <div class="brz-pillars">
+          <span>Care</span>
+          <span>Honest food</span>
+          <span>Warmth</span>
+          <span>Generosity</span>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ MENU ============ -->
-<section class="sec sec--soft" id="menu">
+<!-- ============ THREE SIGNATURE FORMATS ============ -->
+<section class="brz-formats" aria-label="Signature daily formats">
   <div class="wrap">
-    <div class="rest-menu-head">
+    <div class="brz-formats__grid">
+      <article class="brz-card brz-card--lunch">
+        <div class="brz-card__top">
+          <span class="brz-card__tag">Weekdays · 12:00–16:00</span>
+          <h3>Business Lunch</h3>
+          <p>Fresh daily selection: salad, soup, hot main, and drink — served promptly and homemade.</p>
+          <div class="brz-card__prices">
+            <div class="brz-card__prow"><span>Two courses &amp; drink</span><b>520 ₽</b></div>
+            <div class="brz-card__prow"><span>Three courses &amp; drink</span><b>650 ₽</b></div>
+          </div>
+        </div>
+        <div class="brz-card__foot">
+          <img src="../brand/berezki/ink/Berezki_ink_ofitsiant_s_kastryulei_brown.svg" alt="" class="brz-card__ink" loading="lazy">
+          <img src="../brand/berezki/logo/Berezki_logo_lesenka_black.svg" alt="Beryozki" class="brz-card__lesenka" loading="lazy">
+        </div>
+      </article>
+
+      <article class="brz-card brz-card--bar">
+        <div class="brz-card__top">
+          <span class="brz-card__tag">Evenings at Beryozki · 17:00–22:00</span>
+          <h3>Dinner &amp;&nbsp;Bar List</h3>
+          <p>Old and New World wines by the glass, signature cocktails, chef’s tasting set, and live piano.</p>
+          <div class="brz-card__prices">
+            <div class="brz-card__prow"><span>Chef’s signature dinner set</span><b>1 700 ₽</b></div>
+            <div class="brz-card__prow"><span>Bar &amp; coffee list</span><b>24/7</b></div>
+          </div>
+        </div>
+        <div class="brz-card__foot">
+          <img src="../brand/berezki/ink/Berezki_ink_gost_s_bokalom_white.svg" alt="" class="brz-card__ink" loading="lazy">
+          <img src="../brand/berezki/logo/Berezki_logo_lesenka_white.svg" alt="Beryozki" class="brz-card__lesenka" loading="lazy">
+        </div>
+      </article>
+
+      <article class="brz-card brz-card--sport">
+        <div class="brz-card__top">
+          <span class="brz-card__tag">Balanced nutrition</span>
+          <h3>“Champion’s Breakfast”</h3>
+          <p>Pre-match and race menus, build-your-own balanced plate, and dietary options. You bring the luck — we bring the strength.</p>
+          <div class="brz-card__prices">
+            <div class="brz-card__prow"><span>For teams &amp; guests</span><b>On request</b></div>
+          </div>
+        </div>
+        <div class="brz-card__foot">
+          <img src="../brand/berezki/ink/Berezki_ink_para_sport-menu_cream.svg" alt="" class="brz-card__ink brz-card__ink--wide" loading="lazy">
+          <img src="../brand/berezki/logo/Berezki_logo_lesenka_white.svg" alt="Beryozki" class="brz-card__lesenka" loading="lazy">
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section class="brz-menu" id="menu">
+  <div class="wrap">
+    <div class="brz-menu__head">
       <div>
-        <span class="eyebrow">Food &amp; Drink</span>
+        <span class="brz-kicker">Food &amp; Drink</span>
         <h2>Main menu</h2>
-        <p class="lead">Updated with the seasons. Full food and wine lists, kids menu, and our signature “Clover Menu” are available in the restaurant and as a PDF.</p>
+        <p class="brz-lead">Updated with the seasons. Full food and wine lists, kids menu, and our signature “Clover Menu” are available in the restaurant and as a PDF.</p>
       </div>
-      <a href="#booking" class="btn btn--ghost"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Download PDF menu</a>
+      <a href="#booking" class="brz-btn brz-btn--ghost"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Download PDF menu</a>
     </div>
 
     <div class="rest-tabs" role="tablist" aria-label="Menu sections">
@@ -340,7 +438,7 @@
           </li>
           <li class="rmenu__item">
             <span class="rmenu__name">Meat dishes &amp; pasta</span>
-            <span class="rmenu__desc">Slow-braised beef, herb-roasted poultry, and house-made pasta</span>
+            <span class="rmenu__desc">Beef Stroganoff from tenderloin, herb-roasted poultry, and house-made pasta</span>
             <span class="rmenu__price"><span class="rmenu__tag">main</span></span>
           </li>
         </ul>
@@ -368,6 +466,9 @@
             <span class="rmenu__price"><span class="rmenu__tag">for kids</span></span>
           </li>
         </ul>
+        <div class="brz-menu__sketch" aria-hidden="true">
+          <img src="../brand/berezki/ink/Berezki_ink_kompaniya_1_lanch_brown.svg" alt="" loading="lazy">
+        </div>
       </div>
 
       <div class="rmenu__group" data-mcat="bar">
@@ -392,43 +493,46 @@
             <span class="rmenu__price"><span class="rmenu__tag">24/7</span></span>
           </li>
         </ul>
+        <div class="brz-menu__sketch" aria-hidden="true">
+          <img src="../brand/berezki/ink/Berezki_ink_ruki_s_butylkoj_green.svg" alt="" loading="lazy">
+        </div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ============ BREAKFAST ============ -->
-<section class="sec" id="breakfast">
+<section class="brz-breakfast" id="breakfast">
   <div class="wrap">
-    <div class="rest-split rest-split--rev">
-      <div class="rest-split__body">
-        <span class="eyebrow">A good tone for your morning</span>
+    <div class="brz-breakfast__grid">
+      <div class="brz-breakfast__body">
+        <span class="brz-kicker">A good tone for your morning</span>
         <h2>Breakfast</h2>
         <p>A breakfast that makes you want to take on the day. Every morning Beryozki serves a rich buffet alongside classic hot dishes and a dedicated kids’ selection. Breakfast is included with hotel stays — and if you have an early flight, let us know the night before and we will pack a breakfast box to go.</p>
-        <div class="rest-bgrid">
-          <div class="rest-bcard">
-            <span class="rest-bcard__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+        <div class="brz-bgrid">
+          <div class="brz-bcard">
+            <span class="brz-bcard__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
             <div>
               <b>Serving hours</b>
               <span>Weekdays 7:30–11:00,<br>weekends 7:30–12:00</span>
             </div>
           </div>
-          <div class="rest-bcard">
-            <span class="rest-bcard__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16M8 3c-.8 1 .8 2 0 3M12 3c-.8 1 .8 2 0 3"/></svg></span>
+          <div class="brz-bcard">
+            <span class="brz-bcard__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16M8 3c-.8 1 .8 2 0 3M12 3c-.8 1 .8 2 0 3"/></svg></span>
             <div>
               <b>Format</b>
               <span>Morning buffet &amp; classic à la carte dishes</span>
             </div>
           </div>
-          <div class="rest-bcard">
-            <span class="rest-bcard__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4 2 7 6 7 11a7 7 0 0 1-14 0c0-5 3-9 7-11z"/><path d="M12 10v11"/></svg></span>
+          <div class="brz-bcard">
+            <span class="brz-bcard__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4 2 7 6 7 11a7 7 0 0 1-14 0c0-5 3-9 7-11z"/><path d="M12 10v11"/></svg></span>
             <div>
               <b>Dietary options</b>
               <span>Kids menu &amp; vegetarian dishes on request</span>
             </div>
           </div>
-          <div class="rest-bcard">
-            <span class="rest-bcard__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 19V5h6a4 4 0 0 1 0 8H6M6 16h8"/></svg></span>
+          <div class="brz-bcard">
+            <span class="brz-bcard__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 19V5h6a4 4 0 0 1 0 8H6M6 16h8"/></svg></span>
             <div>
               <b>Walk-in guests</b>
               <span>1 450 ₽ per person — everyone is welcome</span>
@@ -436,7 +540,7 @@
           </div>
         </div>
       </div>
-      <div class="rest-split__media slider" data-auto="4500" aria-roledescription="slider">
+      <div class="brz-breakfast__media slider" data-auto="4500" aria-roledescription="slider">
         <img src="../assets/photos/gen/Welton_05_breakfast_buffet_owner.webp" alt="Breakfast buffet at Beryozki Restaurant" class="slide is-on" loading="lazy">
         <img src="../assets/photos/gen/Welton_07_syrniki_owner.webp" alt="Warm syrniki with strawberries" class="slide" style="object-position:center 55%" loading="lazy">
         <img src="../assets/photos/gen/breakfast.jpg" alt="Room service breakfast in bed" class="slide" style="object-position:center 75%" loading="lazy">
@@ -447,12 +551,12 @@
 </section>
 
 <!-- ============ OPENING HOURS ============ -->
-<section class="sec sec--soft" id="hours">
+<section class="brz-hours" id="hours">
   <div class="wrap">
-    <div class="sec__head sec__head--stack">
-      <span class="eyebrow">Schedule</span>
+    <div class="brz-hours__head">
+      <span class="brz-kicker">Schedule</span>
       <h2>Opening hours</h2>
-      <p class="lead">Beryozki Restaurant and room service operate around the clock — whether it is an early breakfast, a weekday business lunch, or a late-night arrival dinner.</p>
+      <p class="brz-lead">Beryozki Restaurant and room service operate around the clock — whether it is an early breakfast, a weekday business lunch, or a late-night arrival dinner.</p>
     </div>
     <div class="rsched">
       <div class="rsched__box">
@@ -482,31 +586,30 @@
 </section>
 
 <!-- ============ BANQUETS ============ -->
-<section class="sec sec--cta">
+<section class="brz-banquet">
   <div class="wrap">
-    <div class="cta-help cta-help--wide">
-      <div class="cta-help__main">
-        <span class="cta-help__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h4l-.5 6a1.5 1.5 0 0 1-3 0zM13 3h4l-.5 6a1.5 1.5 0 0 1-3 0zM9 10.5V20M15 10.5V20M6.5 20h5M12.5 20h5"/></svg></span>
-        <div class="cta-help__text">
-          <h3>Banquets &amp; celebrations at&nbsp;Beryozki</h3>
-          <p>Anniversaries, birthdays, family dinners, or gatherings with friends — banquets from&nbsp;3&nbsp;500&nbsp;₽ per guest. Explore banquet menus, halls, and seating plans in our Events section.</p>
-        </div>
+    <div class="brz-banquet__box">
+      <div class="brz-banquet__text">
+        <span class="brz-kicker">Celebrations around one table</span>
+        <h3>Banquets &amp; celebrations at&nbsp;Beryozki</h3>
+        <p>Anniversaries, birthdays, family dinners, or gatherings with friends — banquets from&nbsp;3&nbsp;500&nbsp;₽ per guest. Explore banquet menus, halls, and seating plans in our Events section.</p>
+        <a href="events-en.html" class="brz-btn brz-btn--champagne">Explore Events</a>
       </div>
-      <div class="cta-help__act">
-        <a href="events-en.html" class="btn">Explore Events</a>
+      <div class="brz-banquet__art" aria-hidden="true">
+        <img src="../brand/berezki/ink/Berezki_ink_semya_za_stolom_white.svg" alt="" loading="lazy">
       </div>
     </div>
   </div>
 </section>
 
 <!-- ============ TABLE RESERVATION ============ -->
-<section class="sec sec--rest-book" id="booking">
+<section class="brz-book" id="booking">
   <div class="wrap">
     <div class="rest-book">
-      <div class="rest-book__info">
-        <span class="eyebrow">Reservation</span>
+      <div class="rest-book__info brz-book__info">
+        <span class="brz-kicker">Reservation</span>
         <h2>Book a table</h2>
-        <p class="lead">Leave a request and our host will confirm the time and prepare your table. For larger groups or special occasions we will arrange a dedicated area. Dining with children? We will bring their dishes first.</p>
+        <p class="brz-lead">Leave a request and our host will confirm the time and prepare your table. For larger groups or special occasions we will arrange a dedicated area. Dining with children? We will bring their dishes first.</p>
         <div class="rest-book__phones">
           <a href="tel:+78122913014" class="rest-phone">
             <span class="rest-phone__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h3.5l1.5 4-2 1.5a11 11 0 0 0 6.5 6.5l1.5-2 4 1.5V19a1.5 1.5 0 0 1-1.5 1.5A16 16 0 0 1 3.5 5.5 1.5 1.5 0 0 1 5 4z"/></svg></span>
@@ -522,6 +625,10 @@
               <span>Restaurant &amp; 24/7 room service</span>
             </div>
           </a>
+        </div>
+        <div class="brz-book__motto">
+          <img src="../brand/berezki/logo/Berezki_znak_B_v_kruge_green.svg" alt="Beryozki" loading="lazy">
+          <span>You are most welcome! See you on Petrogradskaya Side.</span>
         </div>
       </div>
 

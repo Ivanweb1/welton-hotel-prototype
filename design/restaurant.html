@@ -9,8 +9,9 @@
 <title>Ресторан «Берёзки» — ВЭЛТОН</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Philosopher:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Forum&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Onest:wght@400;500;700&family=Philosopher:wght@700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=20261130-26">
+<link rel="stylesheet" href="berezki.css?v=20261203-2">
 </head>
 <body>
 
@@ -101,10 +102,10 @@
   </div>
 </header>
 
-<main>
+<main class="brz">
 
-<!-- ============ ХЛЕБНЫЕ КРОШКИ + ШАПКА + ГАЛЕРЕЯ ============ -->
-<section class="rhero">
+<!-- ============ ПЕРВЫЙ ЭКРАН «БЕРЁЗОК» ============ -->
+<section class="brz-hero">
   <div class="wrap">
     <nav class="crumbs" aria-label="Хлебные крошки">
       <a href="index.html">Главная</a>
@@ -112,20 +113,52 @@
       <span>Ресторан «Берёзки»</span>
     </nav>
 
-    <div class="rhero__head">
-      <div class="rhero__title-box">
-        <span class="eyebrow" style="margin-bottom:8px">Хороший вкус</span>
-        <h1 class="rdetail__title">Ресторан «Берёзки»</h1>
-        <ul class="rhero__meta">
+    <div class="brz-hero__grid">
+      <div class="brz-hero__content">
+        <div class="brz-hero__brand">
+          <img src="../brand/berezki/logo/Berezki_logo_stroka_white.svg" alt="Березки" class="brz-hero__logo">
+          <span class="brz-hero__desc">Ресторан русского гостеприимства</span>
+        </div>
+
+        <h1 class="brz-hero__title">Русская кухня — открытый&nbsp;стол</h1>
+        <p class="brz-hero__lead">Встретить радушно, накормить досыта и проводить так, чтобы захотелось вернуться. Камерный ресторан при отеле ВЭЛТОН на Петроградской стороне — для завтрака перед важным днём, делового обеда и тёплого ужина.</p>
+
+        <ul class="brz-hero__meta">
           <li><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Круглосуточно 24/7</li>
           <li><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3v7a3 3 0 0 0 6 0V3M7 3v18M16 3v7a3 3 0 0 0 3 3h1V3M20 13v8"/></svg>Русская и европейская кухня</li>
           <li><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>Вечерний бар и рояль в лобби</li>
         </ul>
+
+        <div class="brz-hero__act">
+          <a href="#booking" class="brz-btn brz-btn--champagne">Забронировать стол</a>
+          <a href="#menu" class="brz-btn brz-btn--ghost-light">Смотреть меню</a>
+        </div>
       </div>
-      <div class="rhero__cta rest-hero-cta">
-        <a href="#menu" class="btn btn--ghost">Смотреть меню</a>
-        <a href="#booking" class="btn">Забронировать стол</a>
+
+      <div class="brz-hero__art">
+        <div class="brz-hero__frame">
+          <img src="../brand/berezki/art/uzhin_v_roshche.jpg" alt="Ужин в берёзовой роще — фирменная иллюстрация ресторана «Березки»">
+          <span class="brz-hero__stamp" aria-hidden="true">
+            <img src="../brand/berezki/logo/Berezki_znak_B_v_kruge_white.svg" alt="">
+          </span>
+          <div class="brz-hero__cap">
+            <span>Милости просим!</span>
+            <small>Радушие · Щедрость · Стол</small>
+          </div>
+        </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- Декоративная полоса «Спил» -->
+<div class="brz-rings-bar" aria-hidden="true"></div>
+
+<!-- ============ ФОТОГАЛЕРЕЯ ЗАЛА И БЛЮД ============ -->
+<section class="brz-gal" aria-label="Фотографии ресторана">
+  <div class="wrap">
+    <div class="brz-gal__top">
+      <span class="brz-kicker">Интерьер и подача</span>
     </div>
 
     <!-- Десктопная мозаика -->
@@ -182,56 +215,125 @@
 </section>
 
 <!-- ============ КУХНЯ И АТМОСФЕРА ============ -->
-<section class="rest-about" id="about">
+<section class="brz-about" id="about">
   <div class="wrap">
-    <div class="rest-split">
-      <div class="rest-split__media rest-split__media--tall">
+    <div class="brz-about__grid">
+      <div class="brz-about__media">
         <img src="../assets/photos/gen/restaurant.jpg" alt="Ужин при свечах в ресторане «Берёзки»" style="object-position:center 12%" loading="lazy">
       </div>
-      <div class="rest-split__body">
-        <span class="eyebrow">О ресторане</span>
+      <div class="brz-about__body">
+        <span class="brz-kicker">Стол и радушие</span>
         <h2>Кухня и&nbsp;атмосфера</h2>
-        <blockquote class="rest-split__quote">«Завтрак, после которого хочется действовать, и&nbsp;ужин в&nbsp;честь удачного дня»</blockquote>
-        <p>«Берёзки» — камерный ресторан с авторским прочтением русской и европейской кухни. В зале натуральные материалы, живые растения и сухоцветы, а в тёплое время года открыта цветущая веранда, увитая виноградной лозой. Сюда приходят на завтрак перед важным днём, на деловой обед и на ужин вдвоём или всей семьёй. «Берёзки» — ваше место хороших встреч на Петроградской.</p>
+        <blockquote class="brz-quote">«Завтрак, после которого хочется действовать, и&nbsp;ужин в&nbsp;честь удачного дня»</blockquote>
+        <p>«Берёзки» — камерный ресторан с авторским прочтением русской и европейской кухни. В зале натуральные материалы, живые растения и сухоцветы, а в тёплое время года открыта цветущая веранда, увитая виноградной лозой. Сюда приходят на завтрак перед важным днём, на деловой обед и на ужин вдвоём или всей семьёй.</p>
         <p>Вечером работает бар: вина Старого и Нового Света, авторские коктейли и лёгкие закуски. В лобби звучит старинный рояль — гость может заказать свою «Счастливую мелодию». Гостям отеля доступен рум-сервис в любой час.</p>
-        <div class="rest-facts">
-          <div class="rest-fact">
-            <span class="rest-fact__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v7a3 3 0 0 0 6 0V3M7 3v18M16 3v7a3 3 0 0 0 3 3h1V3M20 13v8"/></svg></span>
-            <div>
-              <b>Любой формат</b>
-              <span>Завтраки, бизнес-ланчи, ужины, бар и банкеты</span>
-            </div>
+        <div class="brz-facts">
+          <div class="brz-fact">
+            <span class="brz-fact__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v7a3 3 0 0 0 6 0V3M7 3v18M16 3v7a3 3 0 0 0 3 3h1V3M20 13v8"/></svg></span>
+            <b>Любой формат</b>
+            <span>Завтраки, бизнес-ланчи, ужины, бар и банкеты</span>
           </div>
-          <div class="rest-fact">
-            <span class="rest-fact__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
-            <div>
-              <b>Старинный рояль</b>
-              <span>Живой звук в лобби и «Счастливая мелодия»</span>
-            </div>
+          <div class="brz-fact">
+            <span class="brz-fact__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
+            <b>Старинный рояль</b>
+            <span>Живой звук в лобби и «Счастливая мелодия»</span>
           </div>
-          <div class="rest-fact">
-            <span class="rest-fact__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h18M5 17a7 7 0 0 1 14 0M12 7v3M10 7h4"/></svg></span>
-            <div>
-              <b>Рум-сервис 24/7</b>
-              <span>Подача блюд и напитков прямо в номер</span>
-            </div>
+          <div class="brz-fact">
+            <span class="brz-fact__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h18M5 17a7 7 0 0 1 14 0M12 7v3M10 7h4"/></svg></span>
+            <b>Рум-сервис 24/7</b>
+            <span>Подача блюд и напитков прямо в номер</span>
           </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Фирменная графика тушью: семья за столом -->
+    <div class="brz-ink-strip">
+      <div class="brz-ink-strip__art">
+        <img src="../brand/berezki/ink/Berezki_ink_semya_za_stolom_green.svg" alt="Семья и друзья за большим столом — графика ресторана «Березки»" loading="lazy">
+      </div>
+      <div class="brz-ink-strip__text">
+        <span class="brz-kicker">Характер ресторана</span>
+        <h3>Тёплая кухня без лишнего пафоса</h3>
+        <p>Честная еда, щедрая порция и внимание к каждому гостю — будь вы в командировке, на семейных выходных или заглянули из соседнего офиса на обед. Если вы с ребёнком, сначала принесём детское блюдо — без ожидания.</p>
+        <div class="brz-pillars">
+          <span>Бережность</span>
+          <span>Еда честная</span>
+          <span>Радушие</span>
+          <span>Забота</span>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ ОСНОВНОЕ МЕНЮ ============ -->
-<section class="sec sec--soft" id="menu">
+<!-- ============ ТРИ ФИРМЕННЫХ ФОРМАТА ДНЯ (НОСИТЕЛИ БРЕНДБУКА) ============ -->
+<section class="brz-formats" aria-label="Фирменные предложения дня">
   <div class="wrap">
-    <div class="rest-menu-head">
+    <div class="brz-formats__grid">
+      <!-- Бизнес-ланч — Шампань #FFEFCA + коричневая тушь #5E4720 -->
+      <article class="brz-card brz-card--lunch">
+        <div class="brz-card__top">
+          <span class="brz-card__tag">По будням · 12:00–16:00</span>
+          <h3>Бизнес-ланч</h3>
+          <p>Свежее меню каждый день: салат, суп, горячее и напиток — быстро и по-домашнему.</p>
+          <div class="brz-card__prices">
+            <div class="brz-card__prow"><span>Два блюда и напиток</span><b>520 ₽</b></div>
+            <div class="brz-card__prow"><span>Три блюда и напиток</span><b>650 ₽</b></div>
+          </div>
+        </div>
+        <div class="brz-card__foot">
+          <img src="../brand/berezki/ink/Berezki_ink_ofitsiant_s_kastryulei_brown.svg" alt="" class="brz-card__ink" loading="lazy">
+          <img src="../brand/berezki/logo/Berezki_logo_lesenka_black.svg" alt="Березки" class="brz-card__lesenka" loading="lazy">
+        </div>
+      </article>
+
+      <!-- Вечер и бар — Хвоя #22331B + обложка «Тост» -->
+      <article class="brz-card brz-card--bar">
+        <div class="brz-card__top">
+          <span class="brz-card__tag">Вечер в «Берёзках» · 17:00–22:00</span>
+          <h3>Ужин и&nbsp;барная карта</h3>
+          <p>Вина Старого и Нового Света по бокалам, авторские коктейли, сет бренд-шефа и живой рояль.</p>
+          <div class="brz-card__prices">
+            <div class="brz-card__prow"><span>Авторский сет бренд-шефа</span><b>1 700 ₽</b></div>
+            <div class="brz-card__prow"><span>Бар и кофейная карта</span><b>24/7</b></div>
+          </div>
+        </div>
+        <div class="brz-card__foot">
+          <img src="../brand/berezki/ink/Berezki_ink_gost_s_bokalom_white.svg" alt="" class="brz-card__ink" loading="lazy">
+          <img src="../brand/berezki/logo/Berezki_logo_lesenka_white.svg" alt="Березки" class="brz-card__lesenka" loading="lazy">
+        </div>
+      </article>
+
+      <!-- Спорт и здоровое питание — Голубой #738592 + кремовая тушь -->
+      <article class="brz-card brz-card--sport">
+        <div class="brz-card__top">
+          <span class="brz-card__tag">Для тех, кто следит за ритмом</span>
+          <h3>«Завтрак чемпиона»</h3>
+          <p>Сбалансированное меню перед матчами и стартами, особые рационы и конструктор тарелки. Удачу на игру вы принесёте сами — силы наши.</p>
+          <div class="brz-card__prices">
+            <div class="brz-card__prow"><span>Командам и гостям</span><b>По запросу</b></div>
+          </div>
+        </div>
+        <div class="brz-card__foot">
+          <img src="../brand/berezki/ink/Berezki_ink_para_sport-menu_cream.svg" alt="" class="brz-card__ink brz-card__ink--wide" loading="lazy">
+          <img src="../brand/berezki/logo/Berezki_logo_lesenka_white.svg" alt="Березки" class="brz-card__lesenka" loading="lazy">
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ОСНОВНОЕ МЕНЮ ============ -->
+<section class="brz-menu" id="menu">
+  <div class="wrap">
+    <div class="brz-menu__head">
       <div>
-        <span class="eyebrow">Карта блюд</span>
+        <span class="brz-kicker">Карта блюд</span>
         <h2>Основное меню</h2>
-        <p class="lead">Обновляется вместе с сезоном. Полная карта блюд, винная и барная карты, детское меню и фирменное «Клеверное меню» — в ресторане и в PDF.</p>
+        <p class="brz-lead">Обновляется вместе с сезоном. Полная карта блюд, винная и барная карты, детское меню и фирменное «Клеверное меню» — в ресторане и в PDF.</p>
       </div>
-      <a href="#booking" class="btn btn--ghost"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Скачать меню PDF</a>
+      <a href="#booking" class="brz-btn brz-btn--ghost"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Скачать меню PDF</a>
     </div>
 
     <div class="rest-tabs" role="tablist" aria-label="Разделы меню">
@@ -344,7 +446,7 @@
           </li>
           <li class="rmenu__item">
             <span class="rmenu__name">Мясные блюда и паста</span>
-            <span class="rmenu__desc">Томлёная говядина, птица с травами и домашняя паста</span>
+            <span class="rmenu__desc">Бефстроганов из говяжьей вырезки, птица с травами и домашняя паста</span>
             <span class="rmenu__price"><span class="rmenu__tag">горячее</span></span>
           </li>
         </ul>
@@ -373,6 +475,9 @@
             <span class="rmenu__price"><span class="rmenu__tag">детям</span></span>
           </li>
         </ul>
+        <div class="brz-menu__sketch" aria-hidden="true">
+          <img src="../brand/berezki/ink/Berezki_ink_kompaniya_1_lanch_brown.svg" alt="" loading="lazy">
+        </div>
       </div>
 
       <!-- Бар -->
@@ -398,43 +503,46 @@
             <span class="rmenu__price"><span class="rmenu__tag">24/7</span></span>
           </li>
         </ul>
+        <div class="brz-menu__sketch" aria-hidden="true">
+          <img src="../brand/berezki/ink/Berezki_ink_ruki_s_butylkoj_green.svg" alt="" loading="lazy">
+        </div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ============ ЗАВТРАКИ ============ -->
-<section class="sec" id="breakfast">
+<section class="brz-breakfast" id="breakfast">
   <div class="wrap">
-    <div class="rest-split rest-split--rev">
-      <div class="rest-split__body">
-        <span class="eyebrow">Хороший тон вашего утра</span>
+    <div class="brz-breakfast__grid">
+      <div class="brz-breakfast__body">
+        <span class="brz-kicker">Хороший тон вашего утра</span>
         <h2>Завтраки</h2>
         <p>Завтрак, после которого хочется действовать. Каждое утро в «Берёзках» накрывают шведский стол, в меню — классические утренние блюда, для детей — своё меню. Завтрак включён в стоимость проживания. Уезжаете рано — предупредите накануне, соберём завтрак с собой.</p>
-        <div class="rest-bgrid">
-          <div class="rest-bcard">
-            <span class="rest-bcard__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+        <div class="brz-bgrid">
+          <div class="brz-bcard">
+            <span class="brz-bcard__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
             <div>
               <b>Время подачи</b>
               <span>Будни 7:30–11:00,<br>выходные 7:30–12:00</span>
             </div>
           </div>
-          <div class="rest-bcard">
-            <span class="rest-bcard__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16M8 3c-.8 1 .8 2 0 3M12 3c-.8 1 .8 2 0 3"/></svg></span>
+          <div class="brz-bcard">
+            <span class="brz-bcard__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16M8 3c-.8 1 .8 2 0 3M12 3c-.8 1 .8 2 0 3"/></svg></span>
             <div>
               <b>Формат</b>
               <span>Шведский стол и классические блюда по меню</span>
             </div>
           </div>
-          <div class="rest-bcard">
-            <span class="rest-bcard__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4 2 7 6 7 11a7 7 0 0 1-14 0c0-5 3-9 7-11z"/><path d="M12 10v11"/></svg></span>
+          <div class="brz-bcard">
+            <span class="brz-bcard__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4 2 7 6 7 11a7 7 0 0 1-14 0c0-5 3-9 7-11z"/><path d="M12 10v11"/></svg></span>
             <div>
               <b>Особые рационы</b>
               <span>Детское меню, вегетарианские блюда по запросу</span>
             </div>
           </div>
-          <div class="rest-bcard">
-            <span class="rest-bcard__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 19V5h6a4 4 0 0 1 0 8H6M6 16h8"/></svg></span>
+          <div class="brz-bcard">
+            <span class="brz-bcard__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 19V5h6a4 4 0 0 1 0 8H6M6 16h8"/></svg></span>
             <div>
               <b>Без проживания</b>
               <span>1 450 ₽ с человека — открыто для всех гостей</span>
@@ -442,7 +550,7 @@
           </div>
         </div>
       </div>
-      <div class="rest-split__media slider" data-auto="4500" aria-roledescription="слайдер">
+      <div class="brz-breakfast__media slider" data-auto="4500" aria-roledescription="слайдер">
         <img src="../assets/photos/gen/Welton_05_breakfast_buffet_owner.webp" alt="Шведский стол на завтраке в ресторане «Берёзки»" class="slide is-on" loading="lazy">
         <img src="../assets/photos/gen/Welton_07_syrniki_owner.webp" alt="Тёплые сырники с клубникой и сметаной" class="slide" style="object-position:center 55%" loading="lazy">
         <img src="../assets/photos/gen/breakfast.jpg" alt="Завтрак в номер по рум-сервису" class="slide" style="object-position:center 75%" loading="lazy">
@@ -453,12 +561,12 @@
 </section>
 
 <!-- ============ ЧАСЫ РАБОТЫ ============ -->
-<section class="sec sec--soft" id="hours">
+<section class="brz-hours" id="hours">
   <div class="wrap">
-    <div class="sec__head sec__head--stack">
-      <span class="eyebrow">Режим</span>
+    <div class="brz-hours__head">
+      <span class="brz-kicker">Режим</span>
       <h2>Часы работы</h2>
-      <p class="lead">Ресторан «Берёзки» и рум-сервис открыты круглосуточно — мы ждём вас на ранний завтрак, деловой обед и поздний ужин после перелёта.</p>
+      <p class="brz-lead">Ресторан «Берёзки» и рум-сервис открыты круглосуточно — мы ждём вас на ранний завтрак, деловой обед и поздний ужин после перелёта.</p>
     </div>
     <div class="rsched">
       <div class="rsched__box">
@@ -488,31 +596,30 @@
 </section>
 
 <!-- ============ БАНКЕТЫ ============ -->
-<section class="sec sec--cta">
+<section class="brz-banquet">
   <div class="wrap">
-    <div class="cta-help cta-help--wide">
-      <div class="cta-help__main">
-        <span class="cta-help__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h4l-.5 6a1.5 1.5 0 0 1-3 0zM13 3h4l-.5 6a1.5 1.5 0 0 1-3 0zM9 10.5V20M15 10.5V20M6.5 20h5M12.5 20h5"/></svg></span>
-        <div class="cta-help__text">
-          <h3>Банкеты и праздники в&nbsp;«Берёзках»</h3>
-          <p>Юбилей, день рождения, семейный ужин или встреча друзей — банкет от&nbsp;3&nbsp;500&nbsp;₽ на гостя. Меню для банкетов, фуршетов и кофе-брейков — в разделе «Мероприятия», вместе с залами и схемами рассадки.</p>
-        </div>
+    <div class="brz-banquet__box">
+      <div class="brz-banquet__text">
+        <span class="brz-kicker">Праздники за одним столом</span>
+        <h3>Банкеты и праздники в&nbsp;«Берёзках»</h3>
+        <p>Юбилей, день рождения, семейный ужин или встреча друзей — банкет от&nbsp;3&nbsp;500&nbsp;₽ на гостя. Меню для банкетов, фуршетов и кофе-брейков — в разделе «Мероприятия», вместе с залами и схемами рассадки.</p>
+        <a href="events.html" class="brz-btn brz-btn--champagne">Перейти в «Мероприятия»</a>
       </div>
-      <div class="cta-help__act">
-        <a href="events.html" class="btn">Перейти в «Мероприятия»</a>
+      <div class="brz-banquet__art" aria-hidden="true">
+        <img src="../brand/berezki/ink/Berezki_ink_semya_za_stolom_white.svg" alt="" loading="lazy">
       </div>
     </div>
   </div>
 </section>
 
 <!-- ============ БРОНИРОВАНИЕ СТОЛА ============ -->
-<section class="sec sec--rest-book" id="booking">
+<section class="brz-book" id="booking">
   <div class="wrap">
     <div class="rest-book">
-      <div class="rest-book__info">
-        <span class="eyebrow">Бронирование</span>
+      <div class="rest-book__info brz-book__info">
+        <span class="brz-kicker">Бронирование</span>
         <h2>Забронировать стол</h2>
-        <p class="lead">Оставьте заявку — администратор подтвердит время и подготовит стол. Для большой компании или особого повода подберём отдельную зону. Если вы с ребёнком, сначала принесём детское блюдо.</p>
+        <p class="brz-lead">Оставьте заявку — администратор подтвердит время и подготовит стол. Для большой компании или особого повода подберём отдельную зону. Если вы с ребёнком, сначала принесём детское блюдо.</p>
         <div class="rest-book__phones">
           <a href="tel:+78122913014" class="rest-phone">
             <span class="rest-phone__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h3.5l1.5 4-2 1.5a11 11 0 0 0 6.5 6.5l1.5-2 4 1.5V19a1.5 1.5 0 0 1-1.5 1.5A16 16 0 0 1 3.5 5.5 1.5 1.5 0 0 1 5 4z"/></svg></span>
@@ -528,6 +635,10 @@
               <span>Ресторан и круглосуточный рум-сервис</span>
             </div>
           </a>
+        </div>
+        <div class="brz-book__motto">
+          <img src="../brand/berezki/logo/Berezki_znak_B_v_kruge_green.svg" alt="Березки" loading="lazy">
+          <span>Милости просим! Ждём вас на Петроградской.</span>
         </div>
       </div>
 

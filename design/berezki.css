@@ -1,0 +1,1158 @@
+/* =====================================================================
+   РЕСТОРАН «БЕРЁЗКИ» — фирменный стиль по брендбуку «Березки» (2026)
+   Применяется строго внутри <main class="brz">.
+   Шапка (.hdr) и подвал (.ftr) остаются в стиле сайта ВЭЛТОН.
+   ===================================================================== */
+
+.brz {
+  --b-birch: #F3EEE4;
+  --b-birch-deep: #EAE3D5;
+  --b-birch-card: #F8F4EC;
+  --b-soot: #1F1D1A;
+  --b-soot-70: rgba(31, 29, 26, .72);
+  --b-soot-50: rgba(31, 29, 26, .52);
+  --b-pine: #22331B;
+  --b-pine-deep: #192613;
+  --b-foliage: #435632;
+  --b-olive: #6F7040;
+  --b-sage: #B0AE78;
+  --b-champagne: #FFEFCA;
+  --b-brown: #5E4720;
+  --b-sky: #738592;
+  --b-sky-deep: #627481;
+  --b-line: rgba(34, 51, 27, .14);
+  --b-line-strong: rgba(34, 51, 27, .26);
+  --b-line-light: rgba(243, 238, 228, .18);
+  --b-f-caps: 'Forum', Georgia, serif;
+  --b-f-serif: 'Lora', Georgia, serif;
+  --b-f-sans: 'Onest', -apple-system, BlinkMacSystemFont, sans-serif;
+  --b-r: 18px;
+  --b-r-sm: 12px;
+
+  background: var(--b-birch);
+  color: var(--b-soot);
+  font-family: var(--b-f-sans);
+}
+
+/* Базовая типографика внутри «Берёзок» */
+.brz h1,
+.brz h2,
+.brz h3 {
+  font-family: var(--b-f-serif);
+  font-weight: 500;
+  color: var(--b-pine);
+  letter-spacing: -.012em;
+}
+.brz h2 {
+  font-size: clamp(30px, 3.6vw, 46px);
+  line-height: 1.12;
+}
+.brz h3 {
+  font-size: clamp(20px, 2vw, 24px);
+  line-height: 1.24;
+}
+.brz p {
+  color: var(--b-soot-70);
+}
+.brz .brz-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--b-f-caps);
+  font-size: 13px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--b-olive);
+  line-height: 1.2;
+}
+.brz .brz-kicker::before {
+  content: '';
+  width: 22px;
+  height: 1px;
+  background: currentColor;
+  opacity: .55;
+}
+.brz .brz-lead {
+  font-size: clamp(16px, 1.35vw, 18px);
+  line-height: 1.62;
+  color: var(--b-soot-70);
+  max-width: 60ch;
+}
+
+/* Кнопки внутри «Берёзок» */
+.brz-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  height: 48px;
+  padding: 0 26px;
+  border-radius: 999px;
+  font-family: var(--b-f-sans);
+  font-size: 14.5px;
+  font-weight: 500;
+  letter-spacing: .005em;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background .2s ease, color .2s ease, border-color .2s ease, transform .2s ease;
+  white-space: nowrap;
+}
+.brz-btn:active { transform: translateY(1px); }
+
+.brz-btn--pine {
+  background: var(--b-pine);
+  color: var(--b-birch);
+}
+.brz-btn--pine:hover {
+  background: var(--b-foliage);
+}
+
+.brz-btn--champagne {
+  background: var(--b-champagne);
+  color: var(--b-soot);
+}
+.brz-btn--champagne:hover {
+  background: #fff6df;
+}
+
+.brz-btn--ghost-light {
+  background: transparent;
+  color: var(--b-birch);
+  border-color: rgba(243, 238, 228, .38);
+}
+.brz-btn--ghost-light:hover {
+  background: rgba(243, 238, 228, .1);
+  border-color: rgba(243, 238, 228, .68);
+}
+
+.brz-btn--ghost {
+  background: transparent;
+  color: var(--b-pine);
+  border-color: var(--b-line-strong);
+}
+.brz-btn--ghost:hover {
+  background: var(--b-pine);
+  color: var(--b-birch);
+  border-color: var(--b-pine);
+}
+
+/* Декоративный бордюр «Спил» (годовые кольца берёзы — стр. 02 и 16 брендбука) */
+.brz-rings-bar {
+  height: 36px;
+  background-color: var(--b-pine-deep);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='36' viewBox='0 0 48 36'%3E%3Cg fill='none' stroke='%23B0AE78' stroke-opacity='.28' stroke-width='.9'%3E%3Ccircle cx='24' cy='18' r='14'/%3E%3Ccircle cx='24' cy='18' r='10.5'/%3E%3Ccircle cx='24' cy='18' r='7'/%3E%3Ccircle cx='24' cy='18' r='3.5'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: center;
+  border-top: 1px solid rgba(176, 174, 120, .14);
+  border-bottom: 1px solid rgba(176, 174, 120, .14);
+}
+
+/* =====================================================================
+   1. ПЕРВЫЙ ЭКРАН (HERO) — Хвоя #22331B + логотип от руки + картина рощи
+   ===================================================================== */
+.brz-hero {
+  position: relative;
+  background:
+    radial-gradient(ellipse 70% 60% at 85% 20%, rgba(111, 112, 64, .22), transparent 70%),
+    linear-gradient(180deg, var(--b-pine-deep) 0%, var(--b-pine) 100%);
+  color: var(--b-birch);
+  padding: 118px 0 72px;
+  overflow: hidden;
+}
+.brz-hero .crumbs {
+  margin-bottom: 28px;
+  color: rgba(243, 238, 228, .62);
+}
+.brz-hero .crumbs a {
+  color: rgba(243, 238, 228, .78);
+}
+.brz-hero .crumbs a:hover {
+  color: var(--b-champagne);
+}
+.brz-hero .crumbs span[aria-hidden] {
+  opacity: .45;
+}
+
+.brz-hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr);
+  gap: 56px;
+  align-items: center;
+}
+.brz-hero__brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 26px;
+}
+.brz-hero__logo {
+  height: clamp(64px, 7vw, 92px);
+  width: auto;
+  display: block;
+}
+.brz-hero__desc {
+  margin-top: 10px;
+  font-family: var(--b-f-caps);
+  font-size: clamp(13px, 1.2vw, 15px);
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--b-sage);
+}
+.brz .brz-hero__title {
+  font-family: var(--b-f-serif);
+  font-weight: 400;
+  font-size: clamp(28px, 3.3vw, 44px);
+  line-height: 1.18;
+  color: var(--b-birch);
+  margin: 0 0 18px;
+  max-width: 18ch;
+}
+.brz .brz-hero__lead {
+  font-size: 16px;
+  line-height: 1.65;
+  color: rgba(243, 238, 228, .82);
+  max-width: 48ch;
+  margin-bottom: 28px;
+}
+.brz-hero__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  padding: 18px 0;
+  margin: 0 0 30px;
+  border-top: 1px solid var(--b-line-light);
+  border-bottom: 1px solid var(--b-line-light);
+  list-style: none;
+}
+.brz-hero__meta li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: rgba(243, 238, 228, .88);
+}
+.brz-hero__meta svg {
+  color: var(--b-sage);
+  flex-shrink: 0;
+}
+.brz-hero__act {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Правая колонка Hero — обложка «Ужин в роще» */
+.brz-hero__art {
+  position: relative;
+  max-width: 460px;
+  justify-self: end;
+  width: 100%;
+}
+.brz-hero__frame {
+  position: relative;
+  aspect-ratio: 3 / 3.7;
+  border-radius: var(--b-r);
+  overflow: hidden;
+  border: 1px solid rgba(243, 238, 228, .18);
+  box-shadow: 0 28px 60px -24px rgba(0, 0, 0, .55);
+  background: var(--b-pine-deep);
+}
+.brz-hero__frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 62%;
+  display: block;
+}
+.brz-hero__stamp {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 58px;
+  height: 58px;
+  padding: 10px;
+  border-radius: 50%;
+  background: rgba(25, 38, 19, .58);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(243, 238, 228, .22);
+  display: grid;
+  place-items: center;
+}
+.brz-hero__stamp img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.brz-hero__cap {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  padding: 12px 16px;
+  border-radius: var(--b-r-sm);
+  background: rgba(25, 38, 19, .76);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(243, 238, 228, .16);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.brz-hero__cap span {
+  font-family: var(--b-f-serif);
+  font-style: italic;
+  font-size: 14.5px;
+  color: var(--b-champagne);
+  white-space: nowrap;
+}
+.brz-hero__cap small {
+  font-family: var(--b-f-caps);
+  font-size: 11px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: rgba(243, 238, 228, .74);
+  white-space: nowrap;
+}
+
+/* =====================================================================
+   2. ГАЛЕРЕЯ РЕАЛЬНЫХ ФОТО ЗАЛА И БЛЮД (на Бересте #F3EEE4)
+   ===================================================================== */
+.brz-gal {
+  padding: 56px 0 40px;
+  background: var(--b-birch);
+}
+.brz-gal__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+.brz-gal__top p {
+  font-size: 14.5px;
+  color: var(--b-soot-50);
+}
+.brz .rgallery {
+  gap: 12px;
+}
+.brz .rgallery__main,
+.brz .rgallery__tile {
+  border-radius: var(--b-r-sm);
+  border: 1px solid var(--b-line);
+  background: var(--b-birch-deep);
+}
+.brz .rgallery__more-lbl {
+  background: rgba(25, 38, 19, .52);
+  font-family: var(--b-f-serif);
+}
+.brz .rgallery__mob {
+  border-radius: var(--b-r-sm);
+  border: 1px solid var(--b-line);
+}
+.brz .rgallery__mob .rcard__badge {
+  background: rgba(34, 51, 27, .78);
+  color: var(--b-birch);
+}
+
+/* =====================================================================
+   3. О РЕСТОРАНЕ — «КУХНЯ И АТМОСФЕРА» + линия тушью
+   ===================================================================== */
+.brz-about {
+  padding: 64px 0 88px;
+  background: var(--b-birch);
+}
+.brz-about__grid {
+  display: grid;
+  grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
+  gap: 56px;
+  align-items: center;
+}
+.brz-about__media {
+  position: relative;
+  border-radius: var(--b-r);
+  overflow: hidden;
+  aspect-ratio: 4 / 4.5;
+  border: 1px solid var(--b-line);
+  background: var(--b-birch-deep);
+}
+.brz-about__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.brz-about__body .brz-kicker { margin-bottom: 14px; }
+.brz-about__body h2 { margin-bottom: 20px; }
+.brz-quote {
+  margin: 0 0 22px;
+  padding: 4px 0 4px 18px;
+  border-left: 2px solid var(--b-olive);
+  font-family: var(--b-f-serif);
+  font-style: italic;
+  font-size: clamp(18px, 1.75vw, 22px);
+  line-height: 1.42;
+  color: var(--b-pine);
+}
+.brz-about__body p {
+  font-size: 16px;
+  line-height: 1.68;
+  color: var(--b-soot-70);
+}
+.brz-about__body p + p { margin-top: 14px; }
+
+.brz-facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 28px;
+}
+.brz-fact {
+  padding: 16px 18px;
+  border-radius: var(--b-r-sm);
+  background: var(--b-birch-card);
+  border: 1px solid var(--b-line);
+}
+.brz-fact__ico {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: var(--b-birch-deep);
+  color: var(--b-pine);
+  margin-bottom: 10px;
+}
+.brz-fact b {
+  display: block;
+  font-family: var(--b-f-serif);
+  font-weight: 500;
+  font-size: 15.5px;
+  color: var(--b-pine);
+  line-height: 1.25;
+}
+.brz-fact span:not(.brz-fact__ico) {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--b-soot-70);
+}
+
+/* Editorial ink-sketch strip: семья за столом */
+.brz-ink-strip {
+  margin-top: 56px;
+  padding: 32px 36px;
+  border-radius: var(--b-r);
+  background: var(--b-birch-deep);
+  border: 1px solid var(--b-line);
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+  gap: 36px;
+  align-items: center;
+}
+.brz-ink-strip__art img {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-height: 270px;
+  object-fit: contain;
+}
+.brz-ink-strip__text .brz-kicker { margin-bottom: 10px; }
+.brz-ink-strip__text h3 {
+  font-size: clamp(22px, 2.3vw, 28px);
+  margin-bottom: 12px;
+}
+.brz-ink-strip__text p {
+  font-size: 15px;
+  line-height: 1.62;
+  color: var(--b-soot-70);
+}
+.brz-pillars {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+.brz-pillars span {
+  font-family: var(--b-f-caps);
+  font-size: 11.5px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--b-line-strong);
+  color: var(--b-pine);
+  background: var(--b-birch);
+  white-space: nowrap;
+}
+
+/* =====================================================================
+   4. ТРИ ФИРМЕННЫХ НОСИТЕЛЯ БРЕНДБУКА: ЛАНЧ (ШАМПАНЬ) / БАР (ХВОЯ) / СПОРТ (ГОЛУБОЙ)
+   ===================================================================== */
+.brz-formats {
+  padding: 0 0 88px;
+  background: var(--b-birch);
+}
+.brz-formats__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.brz-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 28px 28px 26px;
+  border-radius: var(--b-r);
+  overflow: hidden;
+  min-height: 360px;
+  border: 1px solid var(--b-line);
+}
+.brz-card__top {
+  position: relative;
+  z-index: 2;
+}
+.brz-card__tag {
+  font-family: var(--b-f-caps);
+  font-size: 12px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 10px;
+}
+.brz-card h3 {
+  font-size: 26px;
+  line-height: 1.18;
+  margin-bottom: 10px;
+}
+.brz-card p {
+  font-size: 14.5px;
+  line-height: 1.55;
+  max-width: 30ch;
+}
+.brz-card__prices {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 14px;
+  border-top: 1px solid currentColor;
+  border-top-color: rgba(31, 29, 26, .14);
+}
+.brz-card__prow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 14px;
+}
+.brz-card__prow b {
+  font-family: var(--b-f-serif);
+  font-weight: 600;
+  font-size: 17px;
+  white-space: nowrap;
+}
+.brz-card__foot {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+  margin-top: 22px;
+}
+.brz-card__ink {
+  width: 118px;
+  height: auto;
+  display: block;
+  flex-shrink: 0;
+}
+.brz-card__ink--wide {
+  width: 160px;
+}
+.brz-card__lesenka {
+  width: 48px;
+  height: auto;
+  opacity: .9;
+}
+
+/* Карточка 1: Бизнес-ланч — Шампань #FFEFCA + коричневая тушь #5E4720 (стр. 32) */
+.brz .brz-card--lunch {
+  background: var(--b-champagne);
+  border-color: rgba(94, 71, 32, .18);
+  color: var(--b-soot);
+}
+.brz .brz-card--lunch .brz-card__tag { color: var(--b-brown); }
+.brz .brz-card--lunch h3 { color: var(--b-soot); }
+.brz .brz-card--lunch p { color: rgba(31, 29, 26, .78); }
+.brz .brz-card--lunch .brz-card__prow b { color: var(--b-brown); }
+
+/* Карточка 2: Вечерний бар — чистая Хвоя #22331B + белая тушь (стр. 27–31) */
+.brz .brz-card--bar {
+  background: var(--b-pine);
+  border-color: rgba(243, 238, 228, .14);
+  color: var(--b-birch);
+}
+.brz .brz-card--bar .brz-card__tag { color: var(--b-sage); }
+.brz .brz-card--bar h3 { color: var(--b-birch); }
+.brz .brz-card--bar p { color: rgba(243, 238, 228, .85); }
+.brz .brz-card--bar .brz-card__prices { border-top-color: rgba(243, 238, 228, .22); }
+.brz .brz-card--bar .brz-card__prow b { color: var(--b-champagne); }
+
+/* Карточка 3: Здоровое и спортивное меню — Голубой #738592 + кремовая тушь (стр. 34–37) */
+.brz .brz-card--sport {
+  background: linear-gradient(160deg, var(--b-sky) 0%, var(--b-sky-deep) 100%);
+  border-color: rgba(243, 238, 228, .18);
+  color: var(--b-birch);
+}
+.brz .brz-card--sport .brz-card__tag { color: var(--b-champagne); }
+.brz .brz-card--sport h3 { color: var(--b-birch); }
+.brz .brz-card--sport p { color: rgba(243, 238, 228, .88); }
+.brz .brz-card--sport .brz-card__prices { border-top-color: rgba(243, 238, 228, .24); }
+.brz .brz-card--sport .brz-card__prow b { color: var(--b-champagne); }
+
+/* =====================================================================
+   5. ОСНОВНОЕ МЕНЮ — журнальный разворот на бумаге «Береста» (стр. 21, 24)
+   ===================================================================== */
+.brz-menu {
+  padding: 88px 0;
+  background: var(--b-birch-deep);
+  border-top: 1px solid var(--b-line);
+  border-bottom: 1px solid var(--b-line);
+}
+.brz-menu__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+.brz-menu__head .brz-kicker { margin-bottom: 10px; }
+.brz-menu__head .brz-lead { margin-top: 12px; }
+
+.brz .rest-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 30px;
+}
+.brz .rest-tabs .tagbtn {
+  background: var(--b-birch);
+  color: var(--b-pine);
+  border: 1px solid var(--b-line-strong);
+  font-family: var(--b-f-sans);
+  font-weight: 500;
+  transition: background .2s, color .2s, border-color .2s;
+}
+.brz .rest-tabs .tagbtn:hover {
+  border-color: var(--b-pine);
+  background: var(--b-birch-card);
+}
+.brz .rest-tabs .tagbtn.is-on {
+  background: var(--b-pine);
+  color: var(--b-birch);
+  border-color: var(--b-pine);
+}
+
+.brz .rmenu {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.brz .rmenu__group {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 28px 30px;
+  border-radius: var(--b-r);
+  background: var(--b-birch-card);
+  border: 1px solid var(--b-line);
+  box-shadow: 0 2px 14px rgba(34, 51, 27, .04);
+}
+.brz .rmenu__group--accent {
+  background: linear-gradient(145deg, rgba(255, 239, 202, .45), rgba(243, 238, 228, .92));
+  border-color: rgba(111, 112, 64, .34);
+}
+.brz .rmenu__ghead {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding-bottom: 14px;
+  margin-bottom: 6px;
+  border-bottom: 1px solid var(--b-line-strong);
+}
+.brz .rmenu__ghead h3 {
+  font-family: var(--b-f-caps);
+  font-size: 20px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--b-pine);
+  font-weight: 400;
+}
+.brz .rmenu__ghead span {
+  font-family: var(--b-f-sans);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--b-olive);
+  letter-spacing: .04em;
+  text-transform: none;
+}
+.brz .rmenu__item {
+  border-bottom: 1px dashed rgba(34, 51, 27, .14);
+}
+.brz .rmenu__item:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+.brz .rmenu__name {
+  font-family: var(--b-f-serif);
+  font-weight: 500;
+  font-size: 16.5px;
+  color: var(--b-soot);
+}
+.brz .rmenu__desc {
+  font-family: var(--b-f-sans);
+  font-size: 13.5px;
+  color: var(--b-soot-70);
+}
+.brz .rmenu__price b {
+  font-family: var(--b-f-serif);
+  font-weight: 600;
+  font-size: 17px;
+  color: var(--b-pine);
+}
+.brz .rmenu__price small {
+  color: var(--b-olive);
+}
+.brz .rmenu__tag {
+  background: var(--b-birch-deep);
+  color: var(--b-pine);
+  border: 1px solid var(--b-line);
+  font-size: 11.5px;
+}
+.brz .rmenu__group--accent .rmenu__tag {
+  background: var(--b-champagne);
+  color: var(--b-brown);
+  border-color: rgba(94, 71, 32, .22);
+}
+.brz-menu__sketch {
+  margin-top: auto;
+  padding-top: 18px;
+  display: flex;
+  justify-content: flex-end;
+  opacity: .85;
+}
+.brz-menu__sketch img {
+  height: 76px;
+  width: auto;
+  display: block;
+}
+
+/* =====================================================================
+   6. ЗАВТРАКИ (на Бересте #F3EEE4)
+   ===================================================================== */
+.brz-breakfast {
+  padding: 88px 0;
+  background: var(--b-birch);
+}
+.brz-breakfast__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+  gap: 56px;
+  align-items: center;
+}
+.brz-breakfast__body .brz-kicker { margin-bottom: 12px; }
+.brz-breakfast__body h2 { margin-bottom: 18px; }
+.brz-breakfast__body p {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--b-soot-70);
+}
+.brz-bgrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 26px;
+}
+.brz-bcard {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px 18px;
+  border-radius: var(--b-r-sm);
+  background: var(--b-birch-card);
+  border: 1px solid var(--b-line);
+}
+.brz-bcard__ico {
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--b-champagne);
+  color: var(--b-brown);
+}
+.brz-bcard b {
+  display: block;
+  font-family: var(--b-f-serif);
+  font-weight: 500;
+  font-size: 15px;
+  color: var(--b-pine);
+  line-height: 1.25;
+}
+.brz-bcard > div span {
+  display: block;
+  margin-top: 3px;
+  font-size: 13.5px;
+  color: var(--b-soot-70);
+  line-height: 1.42;
+}
+.brz-breakfast__media {
+  position: relative;
+  aspect-ratio: 4 / 3.2;
+  border-radius: var(--b-r);
+  overflow: hidden;
+  border: 1px solid var(--b-line);
+  background: var(--b-birch-deep);
+}
+.brz-breakfast__media .slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity .6s ease;
+}
+.brz-breakfast__media .slide.is-on { opacity: 1; z-index: 1; }
+.brz-breakfast__media .slider__dots {
+  position: absolute;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(25, 38, 19, .45);
+  backdrop-filter: blur(6px);
+}
+
+/* =====================================================================
+   7. ЧАСЫ РАБОТЫ (на #EAE3D5)
+   ===================================================================== */
+.brz-hours {
+  padding: 84px 0;
+  background: var(--b-birch-deep);
+  border-top: 1px solid var(--b-line);
+  border-bottom: 1px solid var(--b-line);
+}
+.brz-hours__head {
+  margin-bottom: 34px;
+}
+.brz-hours__head .brz-kicker { margin-bottom: 10px; }
+.brz-hours__head .brz-lead { margin-top: 12px; }
+.brz .rsched__box {
+  background: var(--b-birch-card);
+  border: 1px solid var(--b-line);
+  border-radius: var(--b-r);
+}
+.brz .rsched__ico {
+  background: var(--b-birch-deep);
+  color: var(--b-pine);
+}
+.brz .rsched__head h3 {
+  font-family: var(--b-f-caps);
+  font-size: 20px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--b-pine);
+  font-weight: 400;
+}
+.brz .rsched__row {
+  border-bottom-color: var(--b-line);
+}
+.brz .rsched__row span { color: var(--b-soot-70); }
+.brz .rsched__row b {
+  font-family: var(--b-f-serif);
+  font-weight: 600;
+  color: var(--b-pine);
+}
+
+/* =====================================================================
+   8. БАНКЕТЫ И ПРАЗДНИКИ — тёмная карточка «Хвоя» с рисунком тушью
+   ===================================================================== */
+.brz-banquet {
+  padding: 76px 0 36px;
+  background: var(--b-birch);
+}
+.brz-banquet__box {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  gap: 36px;
+  align-items: center;
+  padding: 40px 44px;
+  border-radius: var(--b-r);
+  background:
+    radial-gradient(ellipse 60% 80% at 95% 50%, rgba(176, 174, 120, .14), transparent 70%),
+    var(--b-pine);
+  color: var(--b-birch);
+  overflow: hidden;
+}
+.brz .brz-banquet__text .brz-kicker {
+  color: var(--b-sage);
+  margin-bottom: 12px;
+}
+.brz .brz-banquet__text h3 {
+  font-size: clamp(24px, 2.6vw, 32px);
+  color: var(--b-birch);
+  margin-bottom: 12px;
+}
+.brz .brz-banquet__text p {
+  font-size: 15.5px;
+  line-height: 1.62;
+  color: rgba(243, 238, 228, .82);
+  margin-bottom: 24px;
+  max-width: 54ch;
+}
+.brz-banquet__art {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+.brz-banquet__art img {
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  opacity: .9;
+}
+
+/* =====================================================================
+   9. БРОНИРОВАНИЕ СТОЛА (на Бересте #F3EEE4)
+   ===================================================================== */
+.brz-book {
+  padding: 48px 0 96px;
+  background: var(--b-birch);
+}
+.brz-book__info .brz-kicker { margin-bottom: 12px; }
+.brz-book__info h2 { margin-bottom: 16px; }
+.brz-book__motto {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--b-line);
+}
+.brz-book__motto img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+.brz-book__motto span {
+  font-family: var(--b-f-serif);
+  font-style: italic;
+  font-size: 17px;
+  color: var(--b-pine);
+}
+.brz .rest-phone {
+  background: var(--b-birch-card);
+  border: 1px solid var(--b-line);
+  border-radius: var(--b-r-sm);
+}
+.brz .rest-phone:hover {
+  border-color: var(--b-pine);
+}
+.brz .rest-phone__ico {
+  background: var(--b-birch-deep);
+  color: var(--b-pine);
+}
+.brz .rest-phone b {
+  color: var(--b-pine);
+}
+.brz .rest-phone > div span {
+  color: var(--b-soot-70);
+}
+
+.brz .rbook {
+  background: var(--b-birch-card);
+  border: 1px solid var(--b-line-strong);
+  border-radius: var(--b-r);
+  box-shadow: 0 18px 44px -26px rgba(34, 51, 27, .22);
+}
+.brz .rest-book__title {
+  font-family: var(--b-f-serif);
+  font-weight: 500;
+  color: var(--b-pine);
+}
+.brz .rbook__direct {
+  background: var(--b-champagne);
+  color: var(--b-brown);
+}
+.brz .rbook__fld {
+  background: var(--b-birch);
+  border: 1px solid var(--b-line);
+  border-radius: var(--b-r-sm);
+}
+.brz .rbook__fld:focus-within {
+  border-color: var(--b-pine);
+}
+.brz .rbook__fld > span {
+  color: var(--b-olive);
+}
+.brz .rbook__fld input,
+.brz .rbook__fld textarea {
+  color: var(--b-soot);
+}
+.brz .rbook__check input {
+  accent-color: var(--b-pine);
+}
+.brz .rbook__btn {
+  background: var(--b-pine);
+  color: var(--b-birch);
+  border-color: var(--b-pine);
+}
+.brz .rbook__btn:hover {
+  background: var(--b-foliage);
+  border-color: var(--b-foliage);
+}
+.brz .rbook__ok {
+  background: rgba(34, 51, 27, .09);
+  color: var(--b-pine);
+}
+
+/* =====================================================================
+   АДАПТИВ (Планшеты и мобильные)
+   ===================================================================== */
+@media (max-width: 1080px) {
+  .brz-hero__grid,
+  .brz-about__grid,
+  .brz-breakfast__grid,
+  .brz-banquet__box,
+  .brz-ink-strip {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+  .brz-hero__art {
+    justify-self: start;
+    max-width: 420px;
+  }
+  .brz-hero__frame {
+    aspect-ratio: 4 / 3.4;
+  }
+  .brz-formats__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .brz-card {
+    min-height: 280px;
+  }
+  .brz-breakfast__media {
+    order: -1;
+  }
+  .brz-menu__head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .brz .rmenu {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .brz-banquet__art {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 720px) {
+  .brz-hero {
+    padding: 96px 0 48px;
+  }
+  .brz-hero__art {
+    max-width: 100%;
+  }
+  .brz-hero__cap {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    padding: 10px 12px;
+    gap: 8px;
+  }
+  .brz-hero__cap span {
+    font-size: 13px;
+  }
+  .brz-hero__cap small {
+    font-size: 9.5px;
+    letter-spacing: .1em;
+  }
+  .brz-hero__act {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .brz-hero__act .brz-btn {
+    width: 100%;
+  }
+  .brz-gal {
+    padding: 36px 0 24px;
+  }
+  .brz-gal__top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .brz-about {
+    padding: 40px 0 56px;
+  }
+  .brz-about__media {
+    aspect-ratio: 4 / 3;
+    order: 2;
+  }
+  .brz-facts {
+    grid-template-columns: 1fr;
+  }
+  .brz-ink-strip {
+    padding: 24px 20px;
+    margin-top: 36px;
+  }
+  .brz-formats {
+    padding: 0 0 56px;
+  }
+  .brz-menu,
+  .brz-breakfast,
+  .brz-hours {
+    padding: 56px 0;
+  }
+  .brz-bgrid {
+    grid-template-columns: 1fr;
+  }
+  .brz-banquet {
+    padding: 48px 0 24px;
+  }
+  .brz-banquet__box {
+    padding: 28px 22px;
+  }
+  .brz-book {
+    padding: 32px 0 64px;
+  }
+  .brz-menu__head .brz-btn {
+    width: 100%;
+  }
+  .brz-menu {
+    overflow-x: clip;
+  }
+  .brz .rest-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 0 calc(var(--gutter) * -1) 22px;
+    padding: 2px var(--gutter) 6px;
+    scrollbar-width: none;
+  }
+  .brz .rest-tabs::-webkit-scrollbar {
+    display: none;
+  }
+  .brz .rest-tabs .tagbtn {
+    flex-shrink: 0;
+  }
+}
