@@ -7326,21 +7326,54 @@ body.lb-open { overflow: hidden; }
 .prt-logo {
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: space-between;
   align-items: flex-start;
   padding: 22px 22px;
   border-radius: 18px;
   background: var(--porcelain-pale);
   border: 1px solid rgba(39, 96, 101, .09);
-  min-height: 104px;
+  min-height: 144px;
+}
+.prt-logo__mark {
+  display: flex;
+  align-items: center;
+  height: 36px;
+  margin-bottom: 16px;
+}
+.prt-logo__img {
+  max-height: 32px;
+  max-width: 140px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+.prt-logo__img--sq {
+  height: 34px;
+  width: 34px;
+  border-radius: 9px;
+}
+.prt-logo__mono {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--porcelain);
+  font-family: var(--font-accent);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--teal-dark);
+  letter-spacing: .02em;
 }
 .prt-logo b {
+  display: block;
   font-size: 16.5px;
   font-weight: 700;
   color: var(--teal-dark);
   line-height: 1.3;
 }
 .prt-logo span {
+  display: block;
   margin-top: 4px;
   font-size: 12.5px;
   color: var(--muted);
