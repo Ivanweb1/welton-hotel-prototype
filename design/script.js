@@ -646,3 +646,16 @@ document.querySelectorAll('.gr__more').forEach(function (btn) {
     sync();
   });
 })();
+
+/* активный раздел в навигации FAQ */
+(function () {
+  var nav = document.querySelector('.faq-nav');
+  if (!nav) return;
+  var links = nav.querySelectorAll('a[href^="#"]');
+  links.forEach(function (a) {
+    a.addEventListener('click', function () {
+      links.forEach(function (el) { el.classList.remove('is-active'); });
+      a.classList.add('is-active');
+    });
+  });
+})();
