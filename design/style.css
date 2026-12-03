@@ -6860,6 +6860,10 @@ body.lb-open { overflow: hidden; }
   padding-top: 16px;
   border-top: 1px solid var(--line);
 }
+.kids-room__foot .link {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
 .kids-room__meta {
   font-size: 13.5px;
   font-weight: 500;
@@ -6915,6 +6919,17 @@ body.lb-open { overflow: hidden; }
   }
   .kids-room__body {
     padding: 20px 20px 22px;
+  }
+  .kids-room__foot {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding-top: 14px;
+  }
+  .kids-room__meta {
+    font-size: 13px;
+    line-height: 1.45;
+    color: var(--muted);
   }
 }
 
