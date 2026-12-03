@@ -7327,6 +7327,8 @@ body.lb-open { overflow: hidden; }
 /* Партнёры */
 .prt-marquee {
   position: relative;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
   overflow: hidden;
 }
 .prt-marquee__track {
