@@ -7256,7 +7256,7 @@ body.lb-open { overflow: hidden; }
   border: 1px solid rgba(39, 96, 101, .1);
 }
 .loy-tier--gold {
-  background: linear-gradient(150deg, var(--teal) 0%, var(--teal-dark) 100%);
+  background: var(--teal-dark);
   color: var(--porcelain-pale);
   border-color: transparent;
 }
@@ -7328,8 +7328,6 @@ body.lb-open { overflow: hidden; }
 .prt-marquee {
   position: relative;
   overflow: hidden;
-  -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
-  mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
 }
 .prt-marquee__track {
   display: flex;
