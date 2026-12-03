@@ -7611,6 +7611,7 @@ body.lb-open { overflow: hidden; }
   .life-gal { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 720px) {
+  .doc-nav { display: none; }
   .doc-sec { padding: 22px 20px; }
   .loy-tier { padding: 22px 20px; }
   .prt-logos,
