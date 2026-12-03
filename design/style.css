@@ -7325,27 +7325,52 @@ body.lb-open { overflow: hidden; }
 .loy-tier--gold li::before { color: var(--champagne); }
 
 /* Партнёры */
+.prt-marquee {
+  position: relative;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+}
+.prt-marquee__track {
+  display: flex;
+  width: max-content;
+  animation: prt-scroll 34s linear infinite;
+}
+.prt-marquee:hover .prt-marquee__track {
+  animation-play-state: paused;
+}
+@keyframes prt-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .prt-marquee__track { animation: none; }
+}
 .prt-logos {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 14px;
+  display: flex;
+  gap: 16px;
+  padding-right: 16px;
 }
 .prt-logo {
+  flex: 0 0 232px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  align-items: flex-start;
-  padding: 22px 22px;
-  border-radius: 18px;
+  align-items: center;
+  text-align: center;
+  padding: 22px 20px;
+  border-radius: 20px;
   background: var(--porcelain-pale);
   border: 1px solid rgba(39, 96, 101, .09);
-  min-height: 144px;
+  min-height: 136px;
 }
 .prt-logo__mark {
   display: flex;
   align-items: center;
+  justify-content: center;
   height: 40px;
-  margin-bottom: 16px;
+  width: 100%;
+  margin-bottom: 14px;
 }
 .prt-logo__img {
   max-height: 36px;
@@ -7353,6 +7378,10 @@ body.lb-open { overflow: hidden; }
   width: auto;
   height: auto;
   object-fit: contain;
+}
+.prt-logo__img--wide {
+  max-height: 22px;
+  max-width: 156px;
 }
 .prt-logo__img--tall {
   max-height: 40px;
@@ -7608,7 +7637,6 @@ body.lb-open { overflow: hidden; }
   .prt-cards,
   .steps-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   .step-card:not(:last-child)::after { display: none; }
-  .prt-logos,
   .life-reels,
   .ev-checks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .life-gal { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -7617,7 +7645,7 @@ body.lb-open { overflow: hidden; }
   .doc-nav { display: none; }
   .doc-sec { padding: 22px 20px; }
   .loy-tier { padding: 22px 20px; }
-  .prt-logos,
+  .prt-logo { flex: 0 0 204px; min-height: 124px; padding: 18px 16px; }
   .life-gal,
   .ev-checks { grid-template-columns: 1fr; }
   .life-reels {
