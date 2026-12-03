@@ -5315,6 +5315,7 @@ body.lb-open { overflow: hidden; }
   line-height: 1.12;
   letter-spacing: -.02em;
   color: var(--teal-dark);
+  text-wrap: balance;
 }
 .abt-head__lead {
   font-size: 16.5px;
@@ -5322,6 +5323,7 @@ body.lb-open { overflow: hidden; }
   color: var(--muted);
   max-width: 48ch;
   justify-self: end;
+  text-wrap: balance;
 }
 
 .abt-leaves {
@@ -7386,13 +7388,73 @@ body.lb-open { overflow: hidden; }
 .steps-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
+  gap: 24px;
 }
 .step-card {
-  padding: 28px 26px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 26px 26px 24px;
   border-radius: var(--r);
   background: var(--porcelain-pale);
-  border: 1px solid rgba(39, 96, 101, .09);
+  border: 1px solid rgba(39, 96, 101, .1);
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.step-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+  border-color: rgba(39, 96, 101, .22);
+}
+.step-card:not(:last-child)::after {
+  content: '→';
+  position: absolute;
+  top: 46px;
+  right: -24px;
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--apricot);
+  pointer-events: none;
+}
+.step-card--final {
+  background: linear-gradient(155deg, rgba(39, 96, 101, .06) 0%, var(--porcelain-pale) 55%);
+  border-color: rgba(39, 96, 101, .2);
+}
+.step-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.step-card__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--porcelain);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--teal);
+}
+.step-card--final .step-card__badge {
+  background: var(--teal);
+  color: var(--porcelain-pale);
+}
+.step-card__art {
+  display: inline-grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 18px;
+  background: var(--porcelain);
+  border: 1px solid rgba(39, 96, 101, .08);
+  flex-shrink: 0;
 }
 .step-card__num {
   display: inline-grid;
@@ -7407,7 +7469,7 @@ body.lb-open { overflow: hidden; }
   margin-bottom: 14px;
 }
 .step-card h3 {
-  font-size: 19px;
+  font-size: 20px;
   color: var(--teal-dark);
   margin-bottom: 8px;
 }
@@ -7415,6 +7477,23 @@ body.lb-open { overflow: hidden; }
   font-size: 14.5px;
   line-height: 1.6;
   color: var(--muted);
+}
+.step-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 18px;
+}
+.step-card__tags span {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: var(--porcelain);
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--teal-dark);
 }
 
 /* Чеклист «Что берём на себя» (events-private) */
@@ -7473,7 +7552,8 @@ body.lb-open { overflow: hidden; }
   }
   .loy-tiers,
   .prt-cards,
-  .steps-grid { grid-template-columns: minmax(0, 1fr); }
+  .steps-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .step-card:not(:last-child)::after { display: none; }
   .prt-logos,
   .life-reels,
   .ev-checks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
