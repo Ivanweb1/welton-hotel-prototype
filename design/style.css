@@ -7565,7 +7565,24 @@ body.lb-open { overflow: hidden; }
   .prt-logos,
   .life-gal,
   .ev-checks { grid-template-columns: 1fr; }
-  .life-reels { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .life-reels {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-left: var(--gutter);
+    gap: 12px;
+    margin: 0 calc(var(--gutter) * -1);
+    padding: 0 var(--gutter) 4px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .life-reels::-webkit-scrollbar { display: none; }
+  .life-reel {
+    flex: 0 0 78%;
+    max-width: 300px;
+    aspect-ratio: 9 / 13;
+    scroll-snap-align: start;
+  }
   .faq-nav {
     flex-wrap: nowrap;
     overflow-x: auto;
