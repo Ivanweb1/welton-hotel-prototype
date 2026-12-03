@@ -6662,13 +6662,13 @@ body.lb-open { overflow: hidden; }
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) 168px;
   gap: 16px 28px;
   padding: 15px 28px;
-  background: var(--porcelain);
-  border-bottom: 1px solid rgba(39, 96, 101, .1);
+  background: var(--teal);
+  border-bottom: 0;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: .09em;
   text-transform: uppercase;
-  color: var(--teal);
+  color: rgba(249, 246, 240, .92);
 }
 .kids-rates__head > div:last-child {
   text-align: right;
