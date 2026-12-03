@@ -7427,8 +7427,32 @@ body.lb-open { overflow: hidden; }
 
 @media (max-width: 1080px) {
   .doc-layout { grid-template-columns: 1fr; gap: 24px; }
-  .doc-nav { position: static; flex-direction: row; flex-wrap: wrap; padding: 14px; }
-  .doc-nav__label { width: 100%; margin-bottom: 4px; }
+  .doc-nav {
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 16px;
+  }
+  .doc-nav__label { width: 100%; margin-bottom: 4px; padding: 0 2px; }
+  .doc-nav a {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: var(--porcelain);
+    border: 1px solid rgba(39, 96, 101, .12);
+    font-size: 13.5px;
+    line-height: 1.25;
+    color: var(--teal-dark);
+    transition: background .2s, color .2s, border-color .2s;
+  }
+  .doc-nav a:hover,
+  .doc-nav a:active {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: var(--porcelain-pale);
+  }
   .loy-tiers,
   .prt-cards,
   .steps-grid { grid-template-columns: 1fr; }
