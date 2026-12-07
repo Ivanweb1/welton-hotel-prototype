@@ -1408,11 +1408,12 @@ html, body { overflow-x: clip; }
 .panes { gap: 12px; }
 @media (max-width: 720px) { .pane { flex-basis: 74vw; height: 116px; } }
 
-/* первый экран: заголовок в одну строку, описание в одну строку */
+/* первый экран: заголовок в одну строку, описание с запасом от индикатора слайдов */
 .hero__text { max-width: none !important; }
 .hero__text .slogan { white-space: nowrap; font-size: clamp(44px, 5.6vw, 88px); }
-.hero__text .lead { max-width: none; white-space: nowrap; }
-@media (max-width: 900px) { .hero__text .slogan, .hero__text .lead { white-space: normal; } }
+.hero__text .lead { max-width: min(760px, calc(100% - 120px)); white-space: normal; text-wrap: pretty; }
+@media (max-width: 900px) { .hero__text .slogan { white-space: normal; } }
+@media (max-width: 720px) { .hero__text .lead { max-width: 100%; } }
 
 /* быстрые ссылки — маленькие текстовые плашки без фото */
 .pane { height: auto; background: var(--porcelain); transition: background .25s; }
