@@ -1506,8 +1506,8 @@ html, body { overflow-x: clip; }
 .room { overflow: visible; }
 .room__img { border-radius: var(--r-card); }
 
-/* детское фото — ниже, чтобы плашка не закрывала голову */
-#kids .family__img img { object-position: center 30%; }
+/* детское фото — кадрирование, чтобы лица и подбородок малыша не обрезались снизу */
+#kids .family__img img { object-position: center 41%; }
 
 /* условия тарифов — значок «i» с подсказкой при наведении */
 .offers__info {
@@ -2110,15 +2110,12 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
 .qa__check input:checked::after { width: 8px; height: 4px; border-width: 1.5px; }
 .qa__check a { color: inherit; text-decoration: underline; text-decoration-color: rgba(39, 96, 101, .35); text-underline-offset: 3px; transition: color .2s, text-decoration-color .2s; }
 .qa__check a:hover { color: var(--teal); text-decoration-color: currentColor; }
-/* форма: кнопка слева, согласие справа от неё */
-@media (min-width: 721px) {
-  .qa__foot { justify-content: flex-start; gap: 24px; }
-  .qa__foot .btn { order: -1; }
-}
-@media (min-width: 1200px) { .qa__check { white-space: nowrap; max-width: none; } }
-.qa__checks { display: flex; flex-direction: column; gap: 8px; }
-.qa__checks .qa__check { white-space: normal; align-items: flex-start; max-width: 480px; }
-.qa__checks .qa__check input { margin-top: 2px; }
+/* форма: аккуратные чекбоксы согласия над кнопкой */
+.qa__foot { flex-direction: column; align-items: flex-start; gap: 16px; margin-top: 6px; }
+.qa__foot .btn { order: 0; }
+.qa__checks { display: flex; flex-direction: column; gap: 8px; width: 100%; }
+.qa__checks .qa__check { white-space: normal; align-items: flex-start; max-width: none; gap: 10px; font-size: 12.5px; line-height: 1.45; }
+.qa__checks .qa__check input { width: 16px; height: 16px; border-radius: 4px; margin-top: 2px; }
 .gr__trans { display: inline-block; margin-left: 8px; font-size: 11.5px; color: var(--muted); }
 #reviews .sec__head { margin-bottom: 28px; }
 /* горизонтальные ленты — без вертикальной прокрутки */
@@ -2242,7 +2239,9 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
 }
 #contacts { padding-bottom: 96px; }
 @media (max-width: 720px) { #contacts { padding-bottom: 56px; } }
-.qa__contacts small { white-space: nowrap; }
+.qa__contacts a { align-items: flex-start; }
+.qa__contacts a > span:last-child { min-width: 0; }
+.qa__contacts small { white-space: normal; line-height: 1.4; }
 
 /* ===== Апартаменты надолго — как блок бассейна: фото на всю ширину, светлая плашка слева ===== */
 .stay {
