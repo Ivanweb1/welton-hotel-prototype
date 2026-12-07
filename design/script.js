@@ -659,3 +659,43 @@ document.querySelectorAll('.gr__more').forEach(function (btn) {
     });
   });
 })();
+
+/* баннер согласия на cookies (RU/EN) */
+(function () {
+  var KEY = 'welton_cookie_consent';
+  try {
+    if (localStorage.getItem(KEY)) return;
+  } catch (e) {}
+
+  var isEn = (document.documentElement.lang || '').toLowerCase().indexOf('en') === 0;
+  var bar = document.createElement('aside');
+  bar.className = 'cookie-bar';
+  bar.setAttribute('role', 'dialog');
+  bar.setAttribute('aria-live', 'polite');
+  bar.setAttribute('aria-label', isEn ? 'Cookie notice' : 'Уведомление о файлах cookie');
+
+  bar.innerHTML = isEn
+    ? '<p class="cookie-bar__text">We use cookies and Yandex Metrica to keep the site working smoothly and improve our service. Details in our <a href="privacy-en.html">Privacy Policy</a>.</p>' +
+      '<div class="cookie-bar__acts">' +
+        '<button type="button" class="cookie-bar__btn" data-cookie="all">Accept</button>' +
+        '<button type="button" class="cookie-bar__btn cookie-bar__btn--ghost" data-cookie="essential">Essential only</button>' +
+      '</div>'
+    : '<p class="cookie-bar__text">Мы используем файлы cookie и Яндекс Метрику для корректной работы сайта и улучшения сервиса. Подробнее — в <a href="privacy.html">Политике конфиденциальности</a>.</p>' +
+      '<div class="cookie-bar__acts">' +
+        '<button type="button" class="cookie-bar__btn" data-cookie="all">Принять</button>' +
+        '<button type="button" class="cookie-bar__btn cookie-bar__btn--ghost" data-cookie="essential">Только необходимые</button>' +
+      '</div>';
+
+  document.body.appendChild(bar);
+  requestAnimationFrame(function () {
+    requestAnimationFrame(function () { bar.classList.add('is-on'); });
+  });
+
+  bar.addEventListener('click', function (e) {
+    var btn = e.target.closest('[data-cookie]');
+    if (!btn) return;
+    try { localStorage.setItem(KEY, btn.getAttribute('data-cookie')); } catch (err) {}
+    bar.classList.remove('is-on');
+    setTimeout(function () { bar.remove(); }, 300);
+  });
+})();
