@@ -791,7 +791,6 @@
           '<h3>' + od.name + '</h3>' +
           '<p>' + od.short + '</p>' +
           '<div class="rocard__foot">' +
-            '<span class="rocard__price">' + (isEn ? 'from <b>00 000 ₽</b> / night' : 'от <b>00 000 ₽</b> / ночь') + '</span>' +
             '<a href="' + pageFile + '?cat=' + oslug + '" class="link">' + (isEn ? 'Details' : 'Подробнее') + '</a>' +
           '</div>' +
         '</div>' +
