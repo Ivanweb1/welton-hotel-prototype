@@ -777,3 +777,111 @@ document.querySelectorAll('.gr__more').forEach(function (btn) {
     });
   });
 })();
+
+/* ================================================================
+   ПОДКЛЮЧЕНИЕ НАШЕЙ ПОЛОСЫ ПОИСКА К ЖИВОМУ TRAVELLINE (booking.html)
+   ================================================================ */
+(function () {
+  var isEn = document.documentElement.lang === 'en';
+  var bookingPage = isEn ? 'booking-en.html' : 'booking.html';
+
+  function fmtDate(d) {
+    var y = d.getFullYear();
+    var m = String(d.getMonth() + 1).padStart(2, '0');
+    var day = String(d.getDate()).padStart(2, '0');
+    return y + '-' + m + '-' + day;
+  }
+
+  var today = new Date();
+  var todayStr = fmtDate(today);
+
+  var forms = document.querySelectorAll('form.book, form.rbook__form');
+  forms.forEach(function (form) {
+    var inputs = form.querySelectorAll('input');
+    if (inputs.length < 4) return;
+    var inDate = inputs[0];
+    var outDate = inputs[1];
+    var guestsEl = inputs[2];
+    var promoEl = inputs[3];
+
+    // Превращаем поля «Заезд» и «Выезд» в удобный выбор даты при фокусе
+    [inDate, outDate].forEach(function (inp) {
+      inp.addEventListener('focus', function () {
+        inp.type = 'date';
+        inp.min = todayStr;
+        if (inp === outDate && inDate.value) {
+          var next = new Date(inDate.value);
+          if (!isNaN(next.getTime())) {
+            next.setDate(next.getDate() + 1);
+            inp.min = fmtDate(next);
+          }
+        }
+        if (inp.showPicker) {
+          try { inp.showPicker(); } catch (err) {}
+        }
+      });
+      inp.addEventListener('blur', function () {
+        if (!inp.value) inp.type = 'text';
+      });
+    });
+
+    inDate.addEventListener('change', function () {
+      if (!inDate.value) return;
+      var d1 = new Date(inDate.value);
+      if (isNaN(d1.getTime())) return;
+      var minOut = new Date(d1);
+      minOut.setDate(minOut.getDate() + 1);
+      outDate.min = fmtDate(minOut);
+      if (!outDate.value || new Date(outDate.value) <= d1) {
+        outDate.type = 'date';
+        outDate.value = fmtDate(minOut);
+      }
+    });
+
+    form.removeAttribute('onsubmit');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var params = new URLSearchParams();
+      if (inDate.value) {
+        params.set('date', inDate.value);
+        if (outDate.value) {
+          var d1 = new Date(inDate.value);
+          var d2 = new Date(outDate.value);
+          var nights = Math.round((d2 - d1) / 86400000);
+          if (nights > 0 && nights < 365) params.set('nights', String(nights));
+        }
+      }
+      var gVal = (guestsEl.value || '').trim();
+      var m = gVal.match(/\d+/);
+      if (m) params.set('adults', m[0]);
+      var promo = (promoEl.value || '').trim();
+      if (promo) params.set('promo-code-plain', promo);
+
+      var qs = params.toString();
+      window.location.href = bookingPage + (qs ? '?' + qs : '');
+    });
+  });
+
+  // Скрываем заглушку загрузки на странице booking.html, когда TravelLine вставит виджет
+  var tlContainer = document.getElementById('tl-booking-form');
+  var tlLoader = document.getElementById('tl-loader');
+  if (tlContainer && tlLoader) {
+    var fallbackLink = tlLoader.querySelector('a[href*="weltonhotel.ru/booking"]');
+    if (fallbackLink && window.location.search) {
+      fallbackLink.href = 'https://weltonhotel.ru/booking' + window.location.search;
+    }
+    var hideIfMounted = function () {
+      if (tlContainer.children.length > 0 || tlContainer.querySelector('iframe, x-tl-booking-form, .tl-iframe')) {
+        tlLoader.classList.add('is-hidden');
+        return true;
+      }
+      return false;
+    };
+    if (!hideIfMounted() && 'MutationObserver' in window) {
+      var obs = new MutationObserver(function () {
+        if (hideIfMounted()) obs.disconnect();
+      });
+      obs.observe(tlContainer, { childList: true, subtree: true });
+    }
+  }
+})();

@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Philosopher:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261209-6">
+<link rel="stylesheet" href="style.css?v=20261209-11">
 </head>
 <body>
 
@@ -296,7 +296,9 @@
         <button type="button" class="tagbtn is-on" data-mcat="all">Все услуги</button>
         <button type="button" class="tagbtn" data-mcat="visit">Бассейн и зал</button>
         <button type="button" class="tagbtn" data-mcat="private">Персональная аренда</button>
-        <button type="button" class="tagbtn" data-mcat="treatments">Массаж и уходы</button>
+        <button type="button" class="tagbtn" data-mcat="treatments">СПА-уходы</button>
+        <button type="button" class="tagbtn" data-mcat="beauty">Стилист и визаж</button>
+        <button type="button" class="tagbtn" data-mcat="fitness">Фитнес</button>
       </div>
       <a href="#signup" class="btn btn--ghost">Записаться</a>
     </div>
@@ -362,48 +364,133 @@
         </ul>
       </div>
 
-      <!-- Массаж -->
+      <!-- СПА-уходы для тела в спа-зоне -->
       <div class="rmenu__group" data-mcat="treatments">
         <div class="rmenu__ghead">
-          <h3>Массаж</h3>
+          <h3>СПА-уходы для&nbsp;тела в&nbsp;спа-зоне</h3>
           <span>По предварительной записи</span>
         </div>
         <ul class="rmenu__list">
           <li class="rmenu__item">
-            <span class="rmenu__name">Классический массаж спины</span>
-            <span class="rmenu__desc">Снимает напряжение после дороги, перелёта и рабочего дня</span>
-            <span class="rmenu__price"><span class="rmenu__tag">30 мин · по запросу</span></span>
+            <span class="rmenu__name">Обёртывание питательное для&nbsp;тела</span>
+            <span class="rmenu__desc">Мягкое восстановление и питание кожи в спа-зоне</span>
+            <span class="rmenu__price"><b>9&nbsp;500&nbsp;₽</b><small>1 час</small></span>
           </li>
           <li class="rmenu__item">
-            <span class="rmenu__name">Общий массаж тела</span>
-            <span class="rmenu__desc">Глубокое расслабление и восстановление сил</span>
-            <span class="rmenu__price"><span class="rmenu__tag">60 мин · по запросу</span></span>
+            <span class="rmenu__name">Скраб для&nbsp;тела</span>
+            <span class="rmenu__desc">Деликатное обновление кожи перед отдыхом или уходом</span>
+            <span class="rmenu__price"><b>6&nbsp;500&nbsp;₽</b><small>30 минут</small></span>
           </li>
         </ul>
       </div>
 
-      <!-- Уходы за телом и лицом -->
+      <!-- СПА-уходы для тела и лица -->
       <div class="rmenu__group" data-mcat="treatments">
         <div class="rmenu__ghead">
-          <h3>Уходы за&nbsp;телом и&nbsp;лицом</h3>
+          <h3>СПА-уходы для&nbsp;тела и&nbsp;лица</h3>
           <span>По предварительной записи</span>
         </div>
         <ul class="rmenu__list">
           <li class="rmenu__item">
-            <span class="rmenu__name">Уход за&nbsp;лицом</span>
-            <span class="rmenu__desc">Увлажнение и свежесть перед важной встречей или вечером в городе</span>
-            <span class="rmenu__price"><span class="rmenu__tag">45 мин · по запросу</span></span>
+            <span class="rmenu__name">Массажный уход для&nbsp;тела</span>
+            <span class="rmenu__desc">Глубокое расслабление и полное восстановление</span>
+            <span class="rmenu__price"><b>10&nbsp;900&nbsp;₽</b><small>2 часа</small></span>
           </li>
           <li class="rmenu__item">
-            <span class="rmenu__name">Обёртывание</span>
-            <span class="rmenu__desc">Мягкий уход после сауны, время и стоимость подтверждаем при записи</span>
-            <span class="rmenu__price"><span class="rmenu__tag">60 мин · по запросу</span></span>
+            <span class="rmenu__name">Массажный уход для&nbsp;тела</span>
+            <span class="rmenu__desc">Расширенный сеанс для снятия усталости и напряжения</span>
+            <span class="rmenu__price"><b>9&nbsp;100&nbsp;₽</b><small>1 час 30 минут</small></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Массажный уход для&nbsp;тела</span>
+            <span class="rmenu__desc">Классический сеанс восстановления после дороги или рабочего дня</span>
+            <span class="rmenu__price"><b>6&nbsp;500&nbsp;₽</b><small>1 час</small></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Интенсивный уход «Питание» с&nbsp;маской для&nbsp;лица</span>
+            <span class="rmenu__desc">Увлажнение, тонус и свежесть кожи лица</span>
+            <span class="rmenu__price"><b>6&nbsp;500&nbsp;₽</b><small>1 час</small></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Массажный уход локально для&nbsp;тела или&nbsp;лица</span>
+            <span class="rmenu__desc">Дополнение к основной процедуре (не предоставляется отдельно)</span>
+            <span class="rmenu__price"><b>5&nbsp;900&nbsp;₽</b><small>30 минут</small></span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Услуги парикмахера-стилиста и визажиста -->
+      <div class="rmenu__group" data-mcat="beauty">
+        <div class="rmenu__ghead">
+          <h3>Парикмахер-стилист и&nbsp;визажист</h3>
+          <span>По предварительной записи</span>
+        </div>
+        <ul class="rmenu__list">
+          <li class="rmenu__item">
+            <span class="rmenu__name">Образ праздничный «Визаж &amp;&nbsp;Причёска»</span>
+            <span class="rmenu__desc">Полная подготовка к торжеству, свадьбе или важному вечеру</span>
+            <span class="rmenu__price"><b>14&nbsp;300&nbsp;₽</b></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Укладка волос до&nbsp;плеч</span>
+            <span class="rmenu__desc">По форме стрижки, включая лёгкие локоны</span>
+            <span class="rmenu__price"><b>5&nbsp;900&nbsp;₽</b></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Укладка волос от&nbsp;плеч</span>
+            <span class="rmenu__desc">По форме стрижки, включая лёгкие локоны</span>
+            <span class="rmenu__price"><b>6&nbsp;300&nbsp;₽</b></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Укладка волос ниже талии</span>
+            <span class="rmenu__desc">По форме стрижки</span>
+            <span class="rmenu__price"><b>6&nbsp;500&nbsp;₽</b></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Причёска на&nbsp;волосы до&nbsp;плеч</span>
+            <span class="rmenu__desc">Включая локоны по всей голове</span>
+            <span class="rmenu__price"><b>6&nbsp;300&nbsp;₽</b></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Причёска на&nbsp;волосы от&nbsp;плеч</span>
+            <span class="rmenu__desc">Включая локоны по всей голове</span>
+            <span class="rmenu__price"><b>7&nbsp;100&nbsp;₽</b></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Причёска на&nbsp;волосы ниже талии</span>
+            <span class="rmenu__desc">Включая локоны по всей голове</span>
+            <span class="rmenu__price"><b>7&nbsp;100&nbsp;₽</b></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Визаж дневной</span>
+            <span class="rmenu__desc">Естественный макияж для деловой встречи или съёмки</span>
+            <span class="rmenu__price"><b>6&nbsp;300&nbsp;₽</b></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Визаж праздничный</span>
+            <span class="rmenu__desc">Стойкий вечерний или торжественный макияж</span>
+            <span class="rmenu__price"><b>7&nbsp;100&nbsp;₽</b></span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Тренировка в фитнес-зале -->
+      <div class="rmenu__group" data-mcat="fitness">
+        <div class="rmenu__ghead">
+          <h3>Тренировка в&nbsp;фитнес-зале</h3>
+          <span>По предварительной записи</span>
+        </div>
+        <ul class="rmenu__list">
+          <li class="rmenu__item">
+            <span class="rmenu__name">Персональная тренировка в&nbsp;фитнес-зале</span>
+            <span class="rmenu__desc">Индивидуальное занятие с тренером с учётом ваших целей и нагрузки</span>
+            <span class="rmenu__price"><b>7&nbsp;100&nbsp;₽</b><small>1 час</small></span>
           </li>
         </ul>
       </div>
     </div>
 
-    <p class="spa-note">Процедуры проводятся по предварительной записи — время и стоимость администратор подтвердит при обращении.</p>
+    <p class="spa-note">* В&nbsp;стоимость указанных СПА-услуг, услуг стилиста и&nbsp;персональной тренировки не&nbsp;входит посещение бассейна и&nbsp;сауны. Все процедуры проводятся по&nbsp;предварительной записи — для уточнения информации, пожалуйста, обратитесь на&nbsp;стойку приёма и&nbsp;размещения.</p>
   </div>
 </section>
 
