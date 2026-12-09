@@ -7,23 +7,28 @@
   // тень у шапки и плавающая кнопка брони после первого экрана
   function onScroll() {
     var y = window.scrollY;
-    hdr.classList.toggle('is-scrolled', y > 8);
+    if (hdr) hdr.classList.toggle('is-scrolled', y > 8);
     if (fab) fab.classList.toggle('is-on', y > window.innerHeight * 0.85);
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
   // мобильное меню
-  function setMenu(open) {
-    hdr.classList.toggle('is-open', open);
-    document.body.classList.toggle('menu-open', open);
-    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
-    hdr.querySelector('.menu').setAttribute('aria-hidden', open ? 'false' : 'true');
+  if (hdr && burger) {
+    var menuEl = hdr.querySelector('.menu');
+    function setMenu(open) {
+      hdr.classList.toggle('is-open', open);
+      document.body.classList.toggle('menu-open', open);
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (menuEl) menuEl.setAttribute('aria-hidden', open ? 'false' : 'true');
+    }
+    burger.addEventListener('click', function () { setMenu(!hdr.classList.contains('is-open')); });
+    if (menuEl) {
+      menuEl.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+      menuEl.addEventListener('click', function (e) { if (!e.target.closest('.menu__panel')) setMenu(false); });
+    }
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
   }
-  burger.addEventListener('click', function () { setMenu(!hdr.classList.contains('is-open')); });
-  hdr.querySelectorAll('.menu a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
-  hdr.querySelector('.menu').addEventListener('click', function (e) { if (!e.target.closest('.menu__panel')) setMenu(false); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
 
   // фильтр спецпредложений
   var offerBtns = document.querySelectorAll('.offers__bar .tagbtn');
@@ -101,6 +106,7 @@
   document.querySelectorAll('[data-scroll]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var track = document.getElementById(btn.dataset.scroll);
+      if (!track) return;
       var card = track.firstElementChild;
       var step = card ? card.getBoundingClientRect().width + 20 : 380;
       track.scrollBy({ left: step * Number(btn.dataset.dir), behavior: 'smooth' });
@@ -340,6 +346,12 @@ document.querySelectorAll('.gr__more').forEach(function (btn) {
   document.querySelectorAll('[data-lb-open]').forEach(function (el) {
     el.addEventListener('click', function () {
       open(Number(el.dataset.lbOpen) || 0);
+    });
+    el.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        open(Number(el.dataset.lbOpen) || 0);
+      }
     });
   });
   lb.querySelector('.rlb__close').addEventListener('click', close);
