@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Philosopher:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261207-6">
+<link rel="stylesheet" href="style.css?v=20261209-1">
 </head>
 <body>
 
@@ -40,8 +40,8 @@
                   </div>
                   <div class="drop__group"><span class="drop__label">С террасой</span>
                     <a href="room.html?cat=comfort-terrace" data-img="../assets/photos/rooms/comfort-terrace/01.jpg" data-cap="Утренний кофе на свежем воздухе">Комфорт с террасой</a>
-                    <a href="room.html?cat=premium-terrace" data-img="../assets/photos/rooms/premium-terrace/01.jpg" data-cap="Терраса и вид на город">Премиум с террасой</a>
-                    <a href="room.html?cat=suite-terrace" data-img="../assets/photos/rooms/suite-terrace/01.jpg" data-cap="Собственная терраса с видом на закат">Люкс с террасой</a>
+                    <a href="room.html?cat=premium-terrace" data-img="../assets/photos/rooms/premium-terrace/01.jpg?v=2" data-cap="Терраса и вид на город">Премиум с террасой</a>
+                    <a href="room.html?cat=suite-terrace" data-img="../assets/photos/rooms/suite-terrace/01.jpg?v=2" data-cap="Собственная терраса с видом на закат">Люкс с террасой</a>
                     <a href="room.html?cat=panoramic-terrace" data-img="../assets/photos/rooms/panoramic-terrace/01.jpg" data-cap="Панорамные окна и большая терраса">Панорамный люкс с террасой</a>
                   </div>
                 </div>
@@ -118,8 +118,14 @@
           <a href="#pet-rules" class="btn btn--ghost">Правила размещения</a>
         </div>
       </div>
-      <div class="phero__media">
-        <img src="../assets/photos/pets/01.jpg" alt="Собака отдыхает на диване в номере отеля ВЭЛТОН">
+      <div class="phero__media slider" data-auto="5000" aria-roledescription="слайдер">
+        <img src="../assets/photos/pets/01.jpg" alt="Собака отдыхает на диване в номере отеля ВЭЛТОН" class="slide is-on">
+        <img src="../assets/photos/pets/06_cat_white.jpg" alt="Белый пушистый кот отдыхает у окна в номере ВЭЛТОН" class="slide" loading="lazy">
+        <img src="../assets/photos/pets/05_dog_bed.jpg" alt="Собака на мягкой лежанке в номере отеля ВЭЛТОН" class="slide" loading="lazy">
+        <img src="../assets/photos/pets/08_three_cats.jpg" alt="Три кота отдыхают в просторном номере ВЭЛТОН" class="slide" loading="lazy">
+        <button type="button" class="rcard__nav rcard__nav--prev" aria-label="Предыдущее фото">←</button>
+        <button type="button" class="rcard__nav rcard__nav--next" aria-label="Следующее фото">→</button>
+        <div class="slider__dots"></div>
         <span class="phero__badge phero__badge--tr">2 300 ₽ / сутки · любые породы</span>
       </div>
     </div>
@@ -179,6 +185,49 @@
         </div>
       </article>
     </div>
+  </div>
+</section>
+
+<section class="sec gal-sec" id="pets-gallery">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <span class="eyebrow">Хвостатые гости</span>
+        <h2>Собаки и&nbsp;коты в&nbsp;ВЭЛТОН</h2>
+      </div>
+      <div class="sec__ctl">
+        <button type="button" class="arrow" data-scroll="pets-track" data-dir="-1" aria-label="Назад">←</button>
+        <button type="button" class="arrow" data-scroll="pets-track" data-dir="1" aria-label="Вперёд">→</button>
+      </div>
+    </div>
+  </div>
+  <div class="gal-track" id="pets-track">
+    <div class="gal-card gal-card--pet" data-lb-open="0" role="button" tabindex="0" aria-label="Открыть фото 1"><img src="../assets/photos/pets/05_dog_bed.jpg" alt="Собака на фирменной изумрудной лежанке в отеле ВЭЛТОН" loading="lazy"></div>
+    <div class="gal-card gal-card--pet" data-lb-open="1" role="button" tabindex="0" aria-label="Открыть фото 2"><img src="../assets/photos/pets/06_cat_white.jpg" alt="Белый пушистый кот отдыхает на кровати в номере ВЭЛТОН" loading="lazy"></div>
+    <div class="gal-card gal-card--pet" data-lb-open="2" role="button" tabindex="0" aria-label="Открыть фото 3"><img src="../assets/photos/pets/07_dog_sofa.jpg" alt="Собака на диване в светлом номере ВЭЛТОН" loading="lazy"></div>
+    <div class="gal-card gal-card--pet" data-lb-open="3" role="button" tabindex="0" aria-label="Открыть фото 4"><img src="../assets/photos/pets/08_three_cats.jpg" alt="Три кошки отдыхают вместе в номере отеля ВЭЛТОН" loading="lazy"></div>
+    <div class="gal-card gal-card--pet" data-lb-open="4" role="button" tabindex="0" aria-label="Открыть фото 5"><img src="../assets/photos/pets/09_dog_owner.jpg" alt="Гостья с собакой на кухне апартаментов ВЭЛТОН" style="object-position:center 28%" loading="lazy"></div>
+    <div class="gal-card gal-card--pet" data-lb-open="5" role="button" tabindex="0" aria-label="Открыть фото 6"><img src="../assets/photos/pets/11_cat_black.jpg" alt="Чёрный кот греется у окна в номере ВЭЛТОН" loading="lazy"></div>
+    <div class="gal-card gal-card--pet" data-lb-open="6" role="button" tabindex="0" aria-label="Открыть фото 7"><img src="../assets/photos/pets/10_dog_ball.jpg" alt="Собака играет с мячиком в номере отеля ВЭЛТОН" loading="lazy"></div>
+    <div class="gal-card gal-card--pet" data-lb-open="7" role="button" tabindex="0" aria-label="Открыть фото 8"><img src="../assets/photos/pets/12_cats_duo.jpg" alt="Белый и рыжий коты в номере ВЭЛТОН" style="object-position:center 55%" loading="lazy"></div>
+    <div class="gal-card gal-card--pet" data-lb-open="8" role="button" tabindex="0" aria-label="Открыть фото 9"><img src="../assets/photos/pets/13_dog_jump.jpg" alt="Собака радуется прогулке в апартаментах ВЭЛТОН" loading="lazy"></div>
+    <div class="gal-card gal-card--pet" data-lb-open="9" role="button" tabindex="0" aria-label="Открыть фото 10"><img src="../assets/photos/pets/14_cat_yawn.jpg" alt="Пушистый кот сладко зевает в номере отеля ВЭЛТОН" style="object-position:center 55%" loading="lazy"></div>
+    <div class="gal-card gal-card--pet" data-lb-open="10" role="button" tabindex="0" aria-label="Открыть фото 11"><img src="../assets/photos/pets/15_dog_chair.jpg" alt="Пудель позирует рядом с креслом в номере ВЭЛТОН" style="object-position:center 45%" loading="lazy"></div>
+    <div class="gal-card gal-card--pet" data-lb-open="11" role="button" tabindex="0" aria-label="Открыть фото 12"><img src="../assets/photos/pets/16_cat_window.jpg" alt="Рыжий мейн-кун смотрит в окно на Петроградку" style="object-position:center 35%" loading="lazy"></div>
+  </div>
+  <div hidden>
+    <span data-lb-src="../assets/photos/pets/05_dog_bed.jpg" data-lb-cap="Уютная лежанка по размеру уже ждёт в номере к заезду"></span>
+    <span data-lb-src="../assets/photos/pets/06_cat_white.jpg" data-lb-cap="Спокойная атмосфера для кошек — тихие окна и много света"></span>
+    <span data-lb-src="../assets/photos/pets/07_dog_sofa.jpg" data-lb-cap="Просторные номера и апартаменты для поездок с собакой"></span>
+    <span data-lb-src="../assets/photos/pets/08_three_cats.jpg" data-lb-cap="Хватает места всей хвостатой компании"></span>
+    <span data-lb-src="../assets/photos/pets/09_dog_owner.jpg" data-lb-cap="В апартаментах удобно кормить питомца в привычном режиме"></span>
+    <span data-lb-src="../assets/photos/pets/11_cat_black.jpg" data-lb-cap="Отдых у окна после дороги в Петербург"></span>
+    <span data-lb-src="../assets/photos/pets/10_dog_ball.jpg" data-lb-cap="Игривое настроение в светлом номере ВЭЛТОН"></span>
+    <span data-lb-src="../assets/photos/pets/12_cats_duo.jpg" data-lb-cap="Кошкам подготовим миски, лоток и когтеточку по запросу"></span>
+    <span data-lb-src="../assets/photos/pets/13_dog_jump.jpg" data-lb-cap="Рады собакам любых пород — даже самым энергичным"></span>
+    <span data-lb-src="../assets/photos/pets/14_cat_yawn.jpg" data-lb-cap="Когда в отеле чувствуешь себя как дома"></span>
+    <span data-lb-src="../assets/photos/pets/15_dog_chair.jpg" data-lb-cap="Хороший гость в интерьерах ВЭЛТОН"></span>
+    <span data-lb-src="../assets/photos/pets/16_cat_window.jpg" data-lb-cap="Рыжий мейн-кун изучает Петроградскую сторону из окна номера"></span>
   </div>
 </section>
 
@@ -261,6 +310,19 @@
 </section>
 </main>
 
+<div class="rlb" id="room-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Фотографии гостей с питомцами в ВЭЛТОН">
+  <div class="rlb__top">
+    <span class="rlb__count">1 / 12</span>
+    <button type="button" class="rlb__close" aria-label="Закрыть">×</button>
+  </div>
+  <button type="button" class="rlb__nav rlb__nav--prev" aria-label="Предыдущее фото">←</button>
+  <div class="rlb__stage">
+    <img src="" alt="" class="rlb__img">
+  </div>
+  <p class="rlb__cap"></p>
+  <button type="button" class="rlb__nav rlb__nav--next" aria-label="Следующее фото">→</button>
+</div>
+
 <!-- ============ ФУТЕР ============ -->
 <footer class="ftr">
   <div class="wrap">
@@ -324,6 +386,6 @@
   <span>Забронировать</span>
 </a>
 
-<script src="script.js?v=20261207-1" defer></script>
+<script src="script.js?v=20261209-1" defer></script>
 </body>
 </html>

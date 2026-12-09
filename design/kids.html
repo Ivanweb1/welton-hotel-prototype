@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Philosopher:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261207-6">
+<link rel="stylesheet" href="style.css?v=20261209-1">
 </head>
 <body>
 
@@ -40,8 +40,8 @@
                   </div>
                   <div class="drop__group"><span class="drop__label">С террасой</span>
                     <a href="room.html?cat=comfort-terrace" data-img="../assets/photos/rooms/comfort-terrace/01.jpg" data-cap="Утренний кофе на свежем воздухе">Комфорт с террасой</a>
-                    <a href="room.html?cat=premium-terrace" data-img="../assets/photos/rooms/premium-terrace/01.jpg" data-cap="Терраса и вид на город">Премиум с террасой</a>
-                    <a href="room.html?cat=suite-terrace" data-img="../assets/photos/rooms/suite-terrace/01.jpg" data-cap="Собственная терраса с видом на закат">Люкс с террасой</a>
+                    <a href="room.html?cat=premium-terrace" data-img="../assets/photos/rooms/premium-terrace/01.jpg?v=2" data-cap="Терраса и вид на город">Премиум с террасой</a>
+                    <a href="room.html?cat=suite-terrace" data-img="../assets/photos/rooms/suite-terrace/01.jpg?v=2" data-cap="Собственная терраса с видом на закат">Люкс с террасой</a>
                     <a href="room.html?cat=panoramic-terrace" data-img="../assets/photos/rooms/panoramic-terrace/01.jpg" data-cap="Панорамные окна и большая терраса">Панорамный люкс с террасой</a>
                   </div>
                 </div>
@@ -121,8 +121,14 @@
           <a href="#rules" class="btn btn--ghost">Условия размещения</a>
         </div>
       </div>
-      <div class="phero__media">
-        <img src="../assets/photos/kids/01_tent.jpg" alt="Семья с детьми играет под одеялом в номере отеля ВЭЛТОН" style="object-position:center 42%">
+      <div class="phero__media slider" data-auto="5000" aria-roledescription="слайдер">
+        <img src="../assets/photos/kids/01_tent.jpg" alt="Семья с детьми играет под одеялом в номере отеля ВЭЛТОН" class="slide is-on" style="object-position:center 42%">
+        <img src="../assets/photos/kids/08_plush.jpg" alt="Дети с плюшевой игрушкой и книжками в номере ВЭЛТОН" class="slide" style="object-position:center 55%" loading="lazy">
+        <img src="../assets/photos/kids/10_family_bed.jpg" alt="Семья с малышом отдыхает на большой кровати в ВЭЛТОН" class="slide" style="object-position:center 42%" loading="lazy">
+        <img src="../assets/photos/kids/12_mirror.jpg" alt="Маленькие гости в белых халатиках в отеле ВЭЛТОН" class="slide" style="object-position:center 30%" loading="lazy">
+        <button type="button" class="rcard__nav rcard__nav--prev" aria-label="Предыдущее фото">←</button>
+        <button type="button" class="rcard__nav rcard__nav--next" aria-label="Следующее фото">→</button>
+        <div class="slider__dots"></div>
         <span class="phero__badge phero__badge--tr">Дети до 3 лет — бесплатно</span>
       </div>
     </div>
@@ -242,6 +248,48 @@
         </div>
       </article>
     </div>
+  </div>
+</section>
+
+<!-- ============ ГАЛЕРЕЯ МАЛЕНЬКИХ ГОСТЕЙ ============ -->
+<section class="sec gal-sec" id="kids-gallery">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <span class="eyebrow">Моменты в ВЭЛТОН</span>
+        <h2>Маленькие гости в&nbsp;наших номерах</h2>
+      </div>
+      <div class="sec__ctl">
+        <button type="button" class="arrow" data-scroll="kids-track" data-dir="-1" aria-label="Назад">←</button>
+        <button type="button" class="arrow" data-scroll="kids-track" data-dir="1" aria-label="Вперёд">→</button>
+      </div>
+    </div>
+  </div>
+  <div class="gal-track" id="kids-track">
+    <div class="gal-card" data-lb-open="0" role="button" tabindex="0" aria-label="Открыть фото 1"><img src="../assets/photos/kids/01_tent.jpg" alt="Семья с детьми играет под одеялом в номере ВЭЛТОН" style="object-position:center 40%" loading="lazy"></div>
+    <div class="gal-card" data-lb-open="1" role="button" tabindex="0" aria-label="Открыть фото 2"><img src="../assets/photos/kids/07_bed_read.jpg" alt="Вечернее чтение с детьми в уютном номере ВЭЛТОН" style="object-position:center 55%" loading="lazy"></div>
+    <div class="gal-card" data-lb-open="2" role="button" tabindex="0" aria-label="Открыть фото 3"><img src="../assets/photos/kids/08_plush.jpg" alt="Дети с мягкой игрушкой и сказками в номере ВЭЛТОН" style="object-position:center 55%" loading="lazy"></div>
+    <div class="gal-card" data-lb-open="3" role="button" tabindex="0" aria-label="Открыть фото 4"><img src="../assets/photos/kids/09_play.jpg" alt="Малыш играет с сестрой на кровати в отеле ВЭЛТОН" style="object-position:center 48%" loading="lazy"></div>
+    <div class="gal-card" data-lb-open="4" role="button" tabindex="0" aria-label="Открыть фото 5"><img src="../assets/photos/kids/10_family_bed.jpg" alt="Утро всей семьи с малышом в номере ВЭЛТОН" style="object-position:center 38%" loading="lazy"></div>
+    <div class="gal-card" data-lb-open="5" role="button" tabindex="0" aria-label="Открыть фото 6"><img src="../assets/photos/kids/11_story.jpg" alt="Мама читает детям сказку перед сном" style="object-position:center 52%" loading="lazy"></div>
+    <div class="gal-card" data-lb-open="6" role="button" tabindex="0" aria-label="Открыть фото 7"><img src="../assets/photos/kids/12_mirror.jpg" alt="Маленькие гости в детских халатиках в ванной комнате" style="object-position:center 28%" loading="lazy"></div>
+    <div class="gal-card" data-lb-open="7" role="button" tabindex="0" aria-label="Открыть фото 8"><img src="../assets/photos/kids/03_toys.jpg" alt="Игры, раскраски и подарки детям при заселении" style="object-position:center 45%" loading="lazy"></div>
+    <div class="gal-card" data-lb-open="8" role="button" tabindex="0" aria-label="Открыть фото 9"><img src="../assets/photos/kids/13_pancakes.jpg" alt="Семейный завтрак с блинчиками и круассанами в ВЭЛТОН" style="object-position:center 50%" loading="lazy"></div>
+    <div class="gal-card" data-lb-open="9" role="button" tabindex="0" aria-label="Открыть фото 10"><img src="../assets/photos/kids/14_skylight.jpg" alt="Семейный завтрак в номере с мансардными окнами" style="object-position:center 60%" loading="lazy"></div>
+    <div class="gal-card" data-lb-open="10" role="button" tabindex="0" aria-label="Открыть фото 11"><img src="../assets/photos/kids/15_treat.jpg" alt="Мама и дочка с десертом в номере ВЭЛТОН" style="object-position:center 45%" loading="lazy"></div>
+  </div>
+  <div hidden>
+    <span data-lb-src="../assets/photos/kids/01_tent.jpg" data-lb-cap="Домик под одеялом — любимая игра маленьких гостей в номерах ВЭЛТОН"></span>
+    <span data-lb-src="../assets/photos/kids/07_bed_read.jpg" data-lb-cap="Тёплый вечер с книжками и играми всей семьёй"></span>
+    <span data-lb-src="../assets/photos/kids/08_plush.jpg" data-lb-cap="Уютная постель и плюшевые друзья для самых маленьких"></span>
+    <span data-lb-src="../assets/photos/kids/09_play.jpg" data-lb-cap="Просторные номера, где детям есть где играть"></span>
+    <span data-lb-src="../assets/photos/kids/10_family_bed.jpg" data-lb-cap="Спокойное семейное утро в отеле ВЭЛТОН"></span>
+    <span data-lb-src="../assets/photos/kids/11_story.jpg" data-lb-cap="Сказка перед сном в семейном номере"></span>
+    <span data-lb-src="../assets/photos/kids/12_mirror.jpg" data-lb-cap="Детские халатики и ступенька в ванной — всё как у взрослых"></span>
+    <span data-lb-src="../assets/photos/kids/03_toys.jpg" data-lb-cap="Игрушка и развивающие игры в подарок каждому ребёнку"></span>
+    <span data-lb-src="../assets/photos/kids/13_pancakes.jpg" data-lb-cap="Завтрак с блинчиками, круассанами и чаем прямо в апартаментах"></span>
+    <span data-lb-src="../assets/photos/kids/14_skylight.jpg" data-lb-cap="Семейный завтрак в светлом номере с мансардным окном"></span>
+    <span data-lb-src="../assets/photos/kids/15_treat.jpg" data-lb-cap="Тёплые моменты вдвоём в номере ВЭЛТОН"></span>
   </div>
 </section>
 
@@ -381,6 +429,19 @@
 
 </main>
 
+<div class="rlb" id="room-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Фотографии семейного отдыха в ВЭЛТОН">
+  <div class="rlb__top">
+    <span class="rlb__count">1 / 11</span>
+    <button type="button" class="rlb__close" aria-label="Закрыть">×</button>
+  </div>
+  <button type="button" class="rlb__nav rlb__nav--prev" aria-label="Предыдущее фото">←</button>
+  <div class="rlb__stage">
+    <img src="" alt="" class="rlb__img">
+  </div>
+  <p class="rlb__cap"></p>
+  <button type="button" class="rlb__nav rlb__nav--next" aria-label="Следующее фото">→</button>
+</div>
+
 <!-- ============ ФУТЕР ============ -->
 <footer class="ftr">
   <div class="wrap">
@@ -444,6 +505,6 @@
   <span>Забронировать</span>
 </a>
 
-<script src="script.js?v=20261207-1" defer></script>
+<script src="script.js?v=20261209-1" defer></script>
 </body>
 </html>

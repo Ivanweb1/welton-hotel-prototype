@@ -699,3 +699,69 @@ document.querySelectorAll('.gr__more').forEach(function (btn) {
     setTimeout(function () { bar.remove(); }, 300);
   });
 })();
+
+/* видео-ролики в блоке «Мы в соцсетях» (.reel[data-video]) */
+(function () {
+  var reels = document.querySelectorAll('.reel[data-video]');
+  if (!reels.length) return;
+  var isEn = (document.documentElement.lang || '').toLowerCase().indexOf('en') === 0;
+  var active = null;
+
+  function stop(card) {
+    if (!card) return;
+    var v = card.querySelector('.reel__video');
+    var x = card.querySelector('.reel__close');
+    if (v) { v.pause(); v.removeAttribute('src'); v.load(); v.remove(); }
+    if (x) x.remove();
+    card.classList.remove('is-playing');
+    if (active === card) active = null;
+  }
+
+  function play(card) {
+    if (card.classList.contains('is-playing')) return;
+    if (active && active !== card) stop(active);
+    var src = card.getAttribute('data-video');
+    if (!src) return;
+    var v = document.createElement('video');
+    v.className = 'reel__video';
+    v.src = src;
+    v.controls = true;
+    v.playsInline = true;
+    v.setAttribute('playsinline', '');
+    v.autoplay = true;
+    v.addEventListener('ended', function () { stop(card); });
+
+    var close = document.createElement('button');
+    close.type = 'button';
+    close.className = 'reel__close';
+    close.setAttribute('aria-label', isEn ? 'Close video' : 'Закрыть видео');
+    close.textContent = '×';
+    close.addEventListener('click', function (e) {
+      e.stopPropagation();
+      stop(card);
+    });
+
+    card.appendChild(v);
+    card.appendChild(close);
+    card.classList.add('is-playing');
+    active = card;
+    var p = v.play();
+    if (p && p.catch) p.catch(function () {});
+  }
+
+  reels.forEach(function (card) {
+    card.addEventListener('click', function (e) {
+      if (card.classList.contains('is-playing')) return;
+      e.preventDefault();
+      play(card);
+    });
+    card.addEventListener('keydown', function (e) {
+      if ((e.key === 'Enter' || e.key === ' ') && !card.classList.contains('is-playing')) {
+        e.preventDefault();
+        play(card);
+      } else if (e.key === 'Escape' && card.classList.contains('is-playing')) {
+        stop(card);
+      }
+    });
+  });
+})();

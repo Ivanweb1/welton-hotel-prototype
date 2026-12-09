@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Philosopher:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261207-6">
+<link rel="stylesheet" href="style.css?v=20261209-1">
 </head>
 <body>
 
@@ -40,8 +40,8 @@
                   </div>
                   <div class="drop__group"><span class="drop__label">With terrace</span>
                     <a href="room-en.html?cat=comfort-terrace" data-img="../assets/photos/rooms/comfort-terrace/01.jpg" data-cap="Morning coffee in the fresh air">Comfort with Terrace</a>
-                    <a href="room-en.html?cat=premium-terrace" data-img="../assets/photos/rooms/premium-terrace/01.jpg" data-cap="Private terrace and city views">Premium with Terrace</a>
-                    <a href="room-en.html?cat=suite-terrace" data-img="../assets/photos/rooms/suite-terrace/01.jpg" data-cap="Private terrace with sunset views">Suite with Terrace</a>
+                    <a href="room-en.html?cat=premium-terrace" data-img="../assets/photos/rooms/premium-terrace/01.jpg?v=2" data-cap="Private terrace and city views">Premium with Terrace</a>
+                    <a href="room-en.html?cat=suite-terrace" data-img="../assets/photos/rooms/suite-terrace/01.jpg?v=2" data-cap="Private terrace with sunset views">Suite with Terrace</a>
                     <a href="room-en.html?cat=panoramic-terrace" data-img="../assets/photos/rooms/panoramic-terrace/01.jpg" data-cap="Panoramic windows and spacious terrace">Panoramic Suite with Terrace</a>
                   </div>
                 </div>
@@ -118,8 +118,14 @@
           <a href="#pet-rules" class="btn btn--ghost">Pet policy</a>
         </div>
       </div>
-      <div class="phero__media">
-        <img src="../assets/photos/pets/01.jpg" alt="Dog relaxing on a sofa in a WELTON Hotel room">
+      <div class="phero__media slider" data-auto="5000" aria-roledescription="slider">
+        <img src="../assets/photos/pets/01.jpg" alt="Dog relaxing on a sofa in a WELTON Hotel room" class="slide is-on">
+        <img src="../assets/photos/pets/06_cat_white.jpg" alt="Fluffy white cat relaxing by the window at WELTON Hotel" class="slide" loading="lazy">
+        <img src="../assets/photos/pets/05_dog_bed.jpg" alt="Dog sitting happily in a cozy pet bed at WELTON Hotel" class="slide" loading="lazy">
+        <img src="../assets/photos/pets/08_three_cats.jpg" alt="Three cats relaxing in a spacious WELTON Hotel room" class="slide" loading="lazy">
+        <button type="button" class="rcard__nav rcard__nav--prev" aria-label="Previous photo">←</button>
+        <button type="button" class="rcard__nav rcard__nav--next" aria-label="Next photo">→</button>
+        <div class="slider__dots"></div>
         <span class="phero__badge phero__badge--tr">2 300 ₽ / night · all breeds</span>
       </div>
     </div>
@@ -146,6 +152,49 @@
         <div><b>2 300 ₽ / night</b><span>Extra deep cleaning included</span></div>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="sec gal-sec" id="pets-gallery">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <span class="eyebrow">Furry guests</span>
+        <h2>Dogs &amp;&nbsp;cats at WELTON</h2>
+      </div>
+      <div class="sec__ctl">
+        <button type="button" class="arrow" data-scroll="pets-track" data-dir="-1" aria-label="Previous">←</button>
+        <button type="button" class="arrow" data-scroll="pets-track" data-dir="1" aria-label="Next">→</button>
+      </div>
+    </div>
+  </div>
+  <div class="gal-track" id="pets-track">
+    <div class="gal-card gal-card--pet" data-lb-open="0" role="button" tabindex="0" aria-label="Open photo 1"><img src="../assets/photos/pets/05_dog_bed.jpg" alt="Dog sitting in a teal pet bed at WELTON Hotel" loading="lazy"></div>
+    <div class="gal-card gal-card--pet" data-lb-open="1" role="button" tabindex="0" aria-label="Open photo 2"><img src="../assets/photos/pets/06_cat_white.jpg" alt="White fluffy cat resting by the window at WELTON Hotel" loading="lazy"></div>
+    <div class="gal-card gal-card--pet" data-lb-open="2" role="button" tabindex="0" aria-label="Open photo 3"><img src="../assets/photos/pets/07_dog_sofa.jpg" alt="Dog relaxing on a sofa in a bright WELTON room" loading="lazy"></div>
+    <div class="gal-card gal-card--pet" data-lb-open="3" role="button" tabindex="0" aria-label="Open photo 4"><img src="../assets/photos/pets/08_three_cats.jpg" alt="Three cats relaxing together in a WELTON Hotel room" loading="lazy"></div>
+    <div class="gal-card gal-card--pet" data-lb-open="4" role="button" tabindex="0" aria-label="Open photo 5"><img src="../assets/photos/pets/09_dog_owner.jpg" alt="Guest with her dog in a WELTON apartment kitchen" style="object-position:center 28%" loading="lazy"></div>
+    <div class="gal-card gal-card--pet" data-lb-open="5" role="button" tabindex="0" aria-label="Open photo 6"><img src="../assets/photos/pets/11_cat_black.jpg" alt="Black cat relaxing near the window at WELTON Hotel" loading="lazy"></div>
+    <div class="gal-card gal-card--pet" data-lb-open="6" role="button" tabindex="0" aria-label="Open photo 7"><img src="../assets/photos/pets/10_dog_ball.jpg" alt="Dog playing with a ball in a WELTON Hotel room" loading="lazy"></div>
+    <div class="gal-card gal-card--pet" data-lb-open="7" role="button" tabindex="0" aria-label="Open photo 8"><img src="../assets/photos/pets/12_cats_duo.jpg" alt="White and ginger cats in a WELTON room" style="object-position:center 55%" loading="lazy"></div>
+    <div class="gal-card gal-card--pet" data-lb-open="8" role="button" tabindex="0" aria-label="Open photo 9"><img src="../assets/photos/pets/13_dog_jump.jpg" alt="Playful dog in a WELTON apartment" loading="lazy"></div>
+    <div class="gal-card gal-card--pet" data-lb-open="9" role="button" tabindex="0" aria-label="Open photo 10"><img src="../assets/photos/pets/14_cat_yawn.jpg" alt="Fluffy cat yawning comfortably at WELTON Hotel" style="object-position:center 55%" loading="lazy"></div>
+    <div class="gal-card gal-card--pet" data-lb-open="10" role="button" tabindex="0" aria-label="Open photo 11"><img src="../assets/photos/pets/15_dog_chair.jpg" alt="Poodle posing next to a chair at WELTON Hotel" style="object-position:center 45%" loading="lazy"></div>
+    <div class="gal-card gal-card--pet" data-lb-open="11" role="button" tabindex="0" aria-label="Open photo 12"><img src="../assets/photos/pets/16_cat_window.jpg" alt="Ginger Maine Coon looking out over Petrogradsky District" style="object-position:center 35%" loading="lazy"></div>
+  </div>
+  <div hidden>
+    <span data-lb-src="../assets/photos/pets/05_dog_bed.jpg" data-lb-cap="A sized pet bed is waiting in your room before check-in"></span>
+    <span data-lb-src="../assets/photos/pets/06_cat_white.jpg" data-lb-cap="Calm, bright rooms where cats settle in right away"></span>
+    <span data-lb-src="../assets/photos/pets/07_dog_sofa.jpg" data-lb-cap="Spacious rooms and apartments for travelling with a dog"></span>
+    <span data-lb-src="../assets/photos/pets/08_three_cats.jpg" data-lb-cap="Plenty of room for the whole furry family"></span>
+    <span data-lb-src="../assets/photos/pets/09_dog_owner.jpg" data-lb-cap="Apartments make keeping your pet’s feeding routine effortless"></span>
+    <span data-lb-src="../assets/photos/pets/11_cat_black.jpg" data-lb-cap="Resting by the window after arriving in Saint Petersburg"></span>
+    <span data-lb-src="../assets/photos/pets/10_dog_ball.jpg" data-lb-cap="Playful mood in a bright WELTON room"></span>
+    <span data-lb-src="../assets/photos/pets/12_cats_duo.jpg" data-lb-cap="Bowls, litter box, and scratching post prepared for cats on request"></span>
+    <span data-lb-src="../assets/photos/pets/13_dog_jump.jpg" data-lb-cap="Dogs of every breed and energy level are welcome"></span>
+    <span data-lb-src="../assets/photos/pets/14_cat_yawn.jpg" data-lb-cap="Feeling right at home at WELTON Hotel"></span>
+    <span data-lb-src="../assets/photos/pets/15_dog_chair.jpg" data-lb-cap="A happy guest inside WELTON Hotel"></span>
+    <span data-lb-src="../assets/photos/pets/16_cat_window.jpg" data-lb-cap="Ginger Maine Coon watching the Petrogradsky District from the windowsill"></span>
   </div>
 </section>
 
@@ -210,6 +259,19 @@
 </section>
 </main>
 
+<div class="rlb" id="room-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Pet-friendly stay photos at WELTON Hotel">
+  <div class="rlb__top">
+    <span class="rlb__count">1 / 12</span>
+    <button type="button" class="rlb__close" aria-label="Close">×</button>
+  </div>
+  <button type="button" class="rlb__nav rlb__nav--prev" aria-label="Previous photo">←</button>
+  <div class="rlb__stage">
+    <img src="" alt="" class="rlb__img">
+  </div>
+  <p class="rlb__cap"></p>
+  <button type="button" class="rlb__nav rlb__nav--next" aria-label="Next photo">→</button>
+</div>
+
 <!-- ============ FOOTER ============ -->
 <footer class="ftr">
   <div class="wrap">
@@ -273,6 +335,6 @@
   <span>Book now</span>
 </a>
 
-<script src="script.js?v=20261207-1" defer></script>
+<script src="script.js?v=20261209-1" defer></script>
 </body>
 </html>

@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Philosopher:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261207-6">
+<link rel="stylesheet" href="style.css?v=20261209-1">
 </head>
 <body>
 
@@ -40,8 +40,8 @@
                   </div>
                   <div class="drop__group"><span class="drop__label">With terrace</span>
                     <a href="room-en.html?cat=comfort-terrace" data-img="../assets/photos/rooms/comfort-terrace/01.jpg" data-cap="Morning coffee in the fresh air">Comfort with Terrace</a>
-                    <a href="room-en.html?cat=premium-terrace" data-img="../assets/photos/rooms/premium-terrace/01.jpg" data-cap="Private terrace and city views">Premium with Terrace</a>
-                    <a href="room-en.html?cat=suite-terrace" data-img="../assets/photos/rooms/suite-terrace/01.jpg" data-cap="Private terrace with sunset views">Suite with Terrace</a>
+                    <a href="room-en.html?cat=premium-terrace" data-img="../assets/photos/rooms/premium-terrace/01.jpg?v=2" data-cap="Private terrace and city views">Premium with Terrace</a>
+                    <a href="room-en.html?cat=suite-terrace" data-img="../assets/photos/rooms/suite-terrace/01.jpg?v=2" data-cap="Private terrace with sunset views">Suite with Terrace</a>
                     <a href="room-en.html?cat=panoramic-terrace" data-img="../assets/photos/rooms/panoramic-terrace/01.jpg" data-cap="Panoramic windows and spacious terrace">Panoramic Suite with Terrace</a>
                   </div>
                 </div>
@@ -121,8 +121,14 @@
           <a href="#rules" class="btn btn--ghost">Children’s policy</a>
         </div>
       </div>
-      <div class="phero__media">
-        <img src="../assets/photos/kids/01_tent.jpg" alt="Family with kids playing under a blanket tent at WELTON Hotel" style="object-position:center 42%">
+      <div class="phero__media slider" data-auto="5000" aria-roledescription="slider">
+        <img src="../assets/photos/kids/01_tent.jpg" alt="Family with kids playing under a blanket tent at WELTON Hotel" class="slide is-on" style="object-position:center 42%">
+        <img src="../assets/photos/kids/08_plush.jpg" alt="Children with plush toys and books at WELTON Hotel" class="slide" style="object-position:center 55%" loading="lazy">
+        <img src="../assets/photos/kids/10_family_bed.jpg" alt="Family relaxing with a toddler in a WELTON room" class="slide" style="object-position:center 42%" loading="lazy">
+        <img src="../assets/photos/kids/12_mirror.jpg" alt="Young guests wearing mini white bathrobes at WELTON Hotel" class="slide" style="object-position:center 30%" loading="lazy">
+        <button type="button" class="rcard__nav rcard__nav--prev" aria-label="Previous photo">←</button>
+        <button type="button" class="rcard__nav rcard__nav--next" aria-label="Next photo">→</button>
+        <div class="slider__dots"></div>
         <span class="phero__badge phero__badge--tr">Kids under 3 stay free</span>
       </div>
     </div>
@@ -242,6 +248,48 @@
         </div>
       </article>
     </div>
+  </div>
+</section>
+
+<!-- ============ LITTLE GUESTS GALLERY ============ -->
+<section class="sec gal-sec" id="kids-gallery">
+  <div class="wrap">
+    <div class="sec__head">
+      <div>
+        <span class="eyebrow">Moments at WELTON</span>
+        <h2>Little guests in&nbsp;our rooms</h2>
+      </div>
+      <div class="sec__ctl">
+        <button type="button" class="arrow" data-scroll="kids-track" data-dir="-1" aria-label="Previous">←</button>
+        <button type="button" class="arrow" data-scroll="kids-track" data-dir="1" aria-label="Next">→</button>
+      </div>
+    </div>
+  </div>
+  <div class="gal-track" id="kids-track">
+    <div class="gal-card" data-lb-open="0" role="button" tabindex="0" aria-label="Open photo 1"><img src="../assets/photos/kids/01_tent.jpg" alt="Family with kids playing under a blanket tent at WELTON Hotel" style="object-position:center 40%" loading="lazy"></div>
+    <div class="gal-card" data-lb-open="1" role="button" tabindex="0" aria-label="Open photo 2"><img src="../assets/photos/kids/07_bed_read.jpg" alt="Evening reading with children in a cozy WELTON room" style="object-position:center 55%" loading="lazy"></div>
+    <div class="gal-card" data-lb-open="2" role="button" tabindex="0" aria-label="Open photo 3"><img src="../assets/photos/kids/08_plush.jpg" alt="Children with plush toys and storybooks at WELTON" style="object-position:center 55%" loading="lazy"></div>
+    <div class="gal-card" data-lb-open="3" role="button" tabindex="0" aria-label="Open photo 4"><img src="../assets/photos/kids/09_play.jpg" alt="Toddler playing with sister on a bed at WELTON Hotel" style="object-position:center 48%" loading="lazy"></div>
+    <div class="gal-card" data-lb-open="4" role="button" tabindex="0" aria-label="Open photo 5"><img src="../assets/photos/kids/10_family_bed.jpg" alt="Family morning together in a WELTON Hotel room" style="object-position:center 38%" loading="lazy"></div>
+    <div class="gal-card" data-lb-open="5" role="button" tabindex="0" aria-label="Open photo 6"><img src="../assets/photos/kids/11_story.jpg" alt="Bedtime stories in a family suite" style="object-position:center 52%" loading="lazy"></div>
+    <div class="gal-card" data-lb-open="6" role="button" tabindex="0" aria-label="Open photo 7"><img src="../assets/photos/kids/12_mirror.jpg" alt="Kids in mini bathrobes getting ready in the bathroom" style="object-position:center 28%" loading="lazy"></div>
+    <div class="gal-card" data-lb-open="7" role="button" tabindex="0" aria-label="Open photo 8"><img src="../assets/photos/kids/03_toys.jpg" alt="Welcome toys and activity books for young guests" style="object-position:center 45%" loading="lazy"></div>
+    <div class="gal-card" data-lb-open="8" role="button" tabindex="0" aria-label="Open photo 9"><img src="../assets/photos/kids/13_pancakes.jpg" alt="Family breakfast with pancakes and croissants" style="object-position:center 50%" loading="lazy"></div>
+    <div class="gal-card" data-lb-open="9" role="button" tabindex="0" aria-label="Open photo 10"><img src="../assets/photos/kids/14_skylight.jpg" alt="Family breakfast in a bright room with skylights" style="object-position:center 60%" loading="lazy"></div>
+    <div class="gal-card" data-lb-open="10" role="button" tabindex="0" aria-label="Open photo 11"><img src="../assets/photos/kids/15_treat.jpg" alt="Mother and daughter sharing a treat in their room" style="object-position:center 45%" loading="lazy"></div>
+  </div>
+  <div hidden>
+    <span data-lb-src="../assets/photos/kids/01_tent.jpg" data-lb-cap="Blanket tent fun — a favourite game for little guests at WELTON"></span>
+    <span data-lb-src="../assets/photos/kids/07_bed_read.jpg" data-lb-cap="Cozy evening with books and family time"></span>
+    <span data-lb-src="../assets/photos/kids/08_plush.jpg" data-lb-cap="Soft bedding and plush companions for our youngest travellers"></span>
+    <span data-lb-src="../assets/photos/kids/09_play.jpg" data-lb-cap="Spacious rooms with plenty of space for kids to play"></span>
+    <span data-lb-src="../assets/photos/kids/10_family_bed.jpg" data-lb-cap="Unhurried family mornings at WELTON Hotel"></span>
+    <span data-lb-src="../assets/photos/kids/11_story.jpg" data-lb-cap="Bedtime stories in a family suite"></span>
+    <span data-lb-src="../assets/photos/kids/12_mirror.jpg" data-lb-cap="Mini bathrobes and a bathroom step stool — just like grown-ups"></span>
+    <span data-lb-src="../assets/photos/kids/03_toys.jpg" data-lb-cap="Welcome toy and activity books for every young guest"></span>
+    <span data-lb-src="../assets/photos/kids/13_pancakes.jpg" data-lb-cap="Family breakfast with pancakes, croissants, and tea right in your apartment"></span>
+    <span data-lb-src="../assets/photos/kids/14_skylight.jpg" data-lb-cap="Bright family breakfast beneath the attic skylights"></span>
+    <span data-lb-src="../assets/photos/kids/15_treat.jpg" data-lb-cap="Warm family moments at WELTON Hotel"></span>
   </div>
 </section>
 
@@ -381,6 +429,19 @@
 
 </main>
 
+<div class="rlb" id="room-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Family stay photos at WELTON Hotel">
+  <div class="rlb__top">
+    <span class="rlb__count">1 / 11</span>
+    <button type="button" class="rlb__close" aria-label="Close">×</button>
+  </div>
+  <button type="button" class="rlb__nav rlb__nav--prev" aria-label="Previous photo">←</button>
+  <div class="rlb__stage">
+    <img src="" alt="" class="rlb__img">
+  </div>
+  <p class="rlb__cap"></p>
+  <button type="button" class="rlb__nav rlb__nav--next" aria-label="Next photo">→</button>
+</div>
+
 <!-- ============ FOOTER ============ -->
 <footer class="ftr">
   <div class="wrap">
@@ -444,6 +505,6 @@
   <span>Book now</span>
 </a>
 
-<script src="script.js?v=20261207-1" defer></script>
+<script src="script.js?v=20261209-1" defer></script>
 </body>
 </html>
