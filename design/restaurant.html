@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Forum&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Onest:wght@400;500;700&family=Philosopher:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261209-6">
+<link rel="stylesheet" href="style.css?v=20261209-12">
 <link rel="stylesheet" href="berezki.css?v=20261203-2">
 </head>
 <body>
@@ -333,7 +333,10 @@
         <h2>Основное меню</h2>
         <p class="brz-lead">Обновляется вместе с сезоном. Полная карта блюд, винная и барная карты, детское меню и фирменное «Клеверное меню» — в ресторане и в PDF.</p>
       </div>
-      <a href="#booking" class="brz-btn brz-btn--ghost"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Скачать меню PDF</a>
+      <div class="brz-menu__acts">
+        <a href="../assets/docs/berezki-main-menu.pdf" target="_blank" rel="noopener" class="brz-btn brz-btn--ghost"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Основное меню PDF</a>
+        <a href="../assets/docs/welton-banquet-menu.pdf" target="_blank" rel="noopener" class="brz-btn brz-btn--ghost"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Банкетное меню PDF</a>
+      </div>
     </div>
 
     <div class="rest-tabs" role="tablist" aria-label="Разделы меню">
@@ -405,24 +408,39 @@
       <!-- Закуски и салаты -->
       <div class="rmenu__group" data-mcat="starters">
         <div class="rmenu__ghead">
-          <h3>Закуски и&nbsp;салаты</h3>
+          <h3>Салаты и&nbsp;закуски</h3>
           <span>Основная карта</span>
         </div>
         <ul class="rmenu__list">
           <li class="rmenu__item">
-            <span class="rmenu__name">Брускетта с малосольным лососем</span>
-            <span class="rmenu__desc">Творожный сыр, свежий огурец, редис, оливки и зелень на хрустящем хлебе</span>
-            <span class="rmenu__price"><span class="rmenu__tag">закуска</span></span>
+            <span class="rmenu__name">Гравлакс из&nbsp;лосося</span>
+            <span class="rmenu__desc">На бородинском хлебе, с нежным муссом из авокадо и фисташками</span>
+            <span class="rmenu__price"><b>950 ₽</b><small>185 г</small></span>
           </li>
           <li class="rmenu__item">
-            <span class="rmenu__name">Брускетта с подкопчённой индейкой</span>
-            <span class="rmenu__desc">Сливочный крем, вяленые томаты, корнишоны и микрозелень</span>
-            <span class="rmenu__price"><span class="rmenu__tag">закуска</span></span>
+            <span class="rmenu__name">Цезарь с&nbsp;креветками / с&nbsp;курицей</span>
+            <span class="rmenu__desc">Микс-салат, пармезан и хрустящая чиабатта</span>
+            <span class="rmenu__price"><b>730 / 630 ₽</b><small>210 / 250 г</small></span>
           </li>
           <li class="rmenu__item">
-            <span class="rmenu__name">Сезонные салаты и лёгкие закуски к вину</span>
-            <span class="rmenu__desc">Свежие овощи, сыры, мясные и рыбные сеты для компании</span>
-            <span class="rmenu__price"><span class="rmenu__tag">сезонное</span></span>
+            <span class="rmenu__name">Тёплый салат с&nbsp;баклажанами</span>
+            <span class="rmenu__desc">Томаты со сливочной страчателлой и соусом сладкий чили</span>
+            <span class="rmenu__price"><b>690 ₽</b><small>200 г</small></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Паштет из&nbsp;куриной печени</span>
+            <span class="rmenu__desc">С вишнёвым вареньем и чёрным хлебом</span>
+            <span class="rmenu__price"><b>650 ₽</b><small>262 г</small></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Оливье с&nbsp;говядиной</span>
+            <span class="rmenu__desc">По классическому рецепту с перепелиным яйцом — блюдо с историей</span>
+            <span class="rmenu__price"><b>630 ₽</b><small>220 г</small></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Грузинский салат с&nbsp;ореховой заправкой</span>
+            <span class="rmenu__desc">Огурцы и томаты с кинзой и грецким орехом</span>
+            <span class="rmenu__price"><b>550 ₽</b><small>240 г</small></span>
           </li>
         </ul>
       </div>
@@ -430,24 +448,44 @@
       <!-- Супы и горячее -->
       <div class="rmenu__group" data-mcat="mains">
         <div class="rmenu__ghead">
-          <h3>Супы и&nbsp;горячее</h3>
+          <h3>Супы, горячее и&nbsp;паста</h3>
           <span>Русская и европейская кухня</span>
         </div>
         <ul class="rmenu__list">
           <li class="rmenu__item">
-            <span class="rmenu__name">Домашние супы по рецептам шефа</span>
-            <span class="rmenu__desc">Классический борщ с пампушками, уха по-петербургски и крем-супы</span>
-            <span class="rmenu__price"><span class="rmenu__tag">супы</span></span>
+            <span class="rmenu__name">Борщ с&nbsp;салом и&nbsp;сметаной / Уха по-фински</span>
+            <span class="rmenu__desc">Классический борщ (390 г) или сливочная уха с лососем (300 г)</span>
+            <span class="rmenu__price"><b>690 / 750 ₽</b></span>
           </li>
           <li class="rmenu__item">
-            <span class="rmenu__name">Рыба и морепродукты</span>
-            <span class="rmenu__desc">Филе северной рыбы, нежные соусы и гарниры из сезонных овощей</span>
-            <span class="rmenu__price"><span class="rmenu__tag">горячее</span></span>
+            <span class="rmenu__name">Стейк из&nbsp;говядины</span>
+            <span class="rmenu__desc">Вырезка с соусом демиглас и рукколой</span>
+            <span class="rmenu__price"><b>1 590 ₽</b><small>250 г</small></span>
           </li>
           <li class="rmenu__item">
-            <span class="rmenu__name">Мясные блюда и паста</span>
-            <span class="rmenu__desc">Бефстроганов из говяжьей вырезки, птица с травами и домашняя паста</span>
-            <span class="rmenu__price"><span class="rmenu__tag">горячее</span></span>
+            <span class="rmenu__name">Лосось в&nbsp;сливках с&nbsp;грибами и&nbsp;булгуром</span>
+            <span class="rmenu__desc">Нежное филе лосося в сливочно-грибном соусе</span>
+            <span class="rmenu__price"><b>1 250 ₽</b><small>300 г</small></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Бефстроганов из&nbsp;говяжьей вырезки</span>
+            <span class="rmenu__desc">С грибами в сливочном соусе и картофельным пюре — блюдо с историей</span>
+            <span class="rmenu__price"><b>890 ₽</b><small>300 г</small></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Говяжьи щёчки / Судак по-польски</span>
+            <span class="rmenu__desc">Щёчки с пюре (240 г) или судак на пару со сливочно-лимонным соусом (200 г)</span>
+            <span class="rmenu__price"><b>850 / 790 ₽</b></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Паста Карбонара / с&nbsp;креветками и&nbsp;цукини</span>
+            <span class="rmenu__desc">Спагетти, пенне, казаречче или фетучини на выбор</span>
+            <span class="rmenu__price"><b>720 / 890 ₽</b></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Бургер из&nbsp;говядины / Пельмени сибирские</span>
+            <span class="rmenu__desc">Бургер 500 г с картофелем фри или домашние пельмени со сметаной</span>
+            <span class="rmenu__price"><b>1 100 / 590 ₽</b></span>
           </li>
         </ul>
       </div>
@@ -455,24 +493,29 @@
       <!-- Десерты и детское меню -->
       <div class="rmenu__group" data-mcat="desserts">
         <div class="rmenu__ghead">
-          <h3>Десерты и&nbsp;детское меню</h3>
+          <h3>Десерты и&nbsp;детям</h3>
           <span>Для всей семьи</span>
         </div>
         <ul class="rmenu__list">
           <li class="rmenu__item">
-            <span class="rmenu__name">Тёплые сырники со свежей клубникой</span>
-            <span class="rmenu__desc">Подаём со сметаной, ягодным вареньем и мятой</span>
-            <span class="rmenu__price"><span class="rmenu__tag">хит «Берёзок»</span></span>
+            <span class="rmenu__name">Профитроли с&nbsp;мороженым и&nbsp;горячим шоколадом</span>
+            <span class="rmenu__desc">Тёплый шоколадный соус и нежное сливочное мороженое</span>
+            <span class="rmenu__price"><b>650 ₽</b></span>
           </li>
           <li class="rmenu__item">
-            <span class="rmenu__name">Сезонные десерты и выпечка</span>
-            <span class="rmenu__desc">Домашние торты, штрудель, круассаны и мороженое</span>
-            <span class="rmenu__price"><span class="rmenu__tag">десерты</span></span>
+            <span class="rmenu__name">Наполеон / Тирамису</span>
+            <span class="rmenu__desc">Классические домашние десерты «Берёзок»</span>
+            <span class="rmenu__price"><b>550 ₽</b><small>150–160 г</small></span>
           </li>
           <li class="rmenu__item">
-            <span class="rmenu__name">Детское меню</span>
-            <span class="rmenu__desc">Если вы с ребёнком — сначала принесём детское блюдо, без ожидания</span>
-            <span class="rmenu__price"><span class="rmenu__tag">детям</span></span>
+            <span class="rmenu__name">Вафельные трубочки с&nbsp;варёной сгущёнкой</span>
+            <span class="rmenu__desc">Хрустящая классика из детства</span>
+            <span class="rmenu__price"><b>380 ₽</b><small>120 г</small></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Мороженое / сорбет и&nbsp;детское меню</span>
+            <span class="rmenu__desc">В ассортименте (50 г); детские блюда приносим в первую очередь</span>
+            <span class="rmenu__price"><b>290 ₽</b><small>50 г</small></span>
           </li>
         </ul>
         <div class="brz-menu__sketch" aria-hidden="true">
@@ -507,6 +550,46 @@
           <img src="../brand/berezki/ink/Berezki_ink_ruki_s_butylkoj_green.svg" alt="" loading="lazy">
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ НОВОГОДНЕЕ МЕНЮ ============ -->
+<section class="brz-ny" id="newyear-menu">
+  <div class="wrap">
+    <div class="brz-menu__head">
+      <div>
+        <span class="brz-kicker">Праздничное предложение</span>
+        <h2>Новогоднее меню</h2>
+        <p class="brz-lead">Два готовых праздничных сета для новогоднего вечера, корпоратива или встречи с&nbsp;близкими — с&nbsp;закусками, салатами, горячим на&nbsp;выбор, тортом от&nbsp;шеф-повара и&nbsp;напитками.</p>
+      </div>
+      <a href="#booking" class="btn">Забронировать стол</a>
+    </div>
+    <div class="brz-ny__grid">
+      <article class="brz-ny__card">
+        <a href="../assets/photos/restaurant/newyear-menu-1.jpg" target="_blank" rel="noopener" class="brz-ny__poster" aria-label="Открыть Первое Новогоднее меню в полном размере">
+          <img src="../assets/photos/restaurant/newyear-menu-1.jpg" alt="Первое Новогоднее меню ресторана «Берёзки» — 7 500 ₽ на одного гостя" loading="lazy">
+        </a>
+        <div class="brz-ny__foot">
+          <div>
+            <h3>Первое Новогоднее меню</h3>
+            <span>1 230 г / 400 мл · на одного гостя</span>
+          </div>
+          <b class="brz-ny__price">7 500 ₽</b>
+        </div>
+      </article>
+      <article class="brz-ny__card">
+        <a href="../assets/photos/restaurant/newyear-menu-2.jpg" target="_blank" rel="noopener" class="brz-ny__poster" aria-label="Открыть Второе Новогоднее меню в полном размере">
+          <img src="../assets/photos/restaurant/newyear-menu-2.jpg" alt="Второе Новогоднее меню ресторана «Берёзки» — 9 500 ₽ на одного гостя" loading="lazy">
+        </a>
+        <div class="brz-ny__foot">
+          <div>
+            <h3>Второе Новогоднее меню</h3>
+            <span>1 730 г / 400 мл · на одного гостя</span>
+          </div>
+          <b class="brz-ny__price">9 500 ₽</b>
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -737,7 +820,7 @@
         <a href="events-business.html">Деловые</a>
         <a href="events-wedding.html">Свадебные</a>
         <a href="events-private.html">Частные</a>
-        <a href="events.html">Банкетное меню</a>
+        <a href="../assets/docs/welton-banquet-menu.pdf" target="_blank" rel="noopener">Банкетное меню</a>
         <a href="visa.html">Визовая поддержка</a>
       </div>
       <div class="ftr__col">

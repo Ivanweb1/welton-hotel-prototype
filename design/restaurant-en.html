@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Forum&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Onest:wght@400;500;700&family=Philosopher:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261209-6">
+<link rel="stylesheet" href="style.css?v=20261209-12">
 <link rel="stylesheet" href="berezki.css?v=20261203-2">
 </head>
 <body>
@@ -329,7 +329,10 @@
         <h2>Main menu</h2>
         <p class="brz-lead">Updated with the seasons. Full food and wine lists, kids menu, and our signature “Clover Menu” are available in the restaurant and as a PDF.</p>
       </div>
-      <a href="#booking" class="brz-btn brz-btn--ghost"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Download PDF menu</a>
+      <div class="brz-menu__acts">
+        <a href="../assets/docs/berezki-main-menu.pdf" target="_blank" rel="noopener" class="brz-btn brz-btn--ghost"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Main menu PDF</a>
+        <a href="../assets/docs/welton-banquet-menu.pdf" target="_blank" rel="noopener" class="brz-btn brz-btn--ghost"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Banquet menu PDF</a>
+      </div>
     </div>
 
     <div class="rest-tabs" role="tablist" aria-label="Menu sections">
@@ -398,72 +401,112 @@
 
       <div class="rmenu__group" data-mcat="starters">
         <div class="rmenu__ghead">
-          <h3>Starters &amp;&nbsp;salads</h3>
+          <h3>Salads &amp;&nbsp;starters</h3>
           <span>À la carte</span>
         </div>
         <ul class="rmenu__list">
           <li class="rmenu__item">
-            <span class="rmenu__name">Cured salmon bruschetta</span>
-            <span class="rmenu__desc">Cream cheese, crisp cucumber, radish, olives, and herbs on artisan toast</span>
-            <span class="rmenu__price"><span class="rmenu__tag">starter</span></span>
+            <span class="rmenu__name">Salmon gravlax</span>
+            <span class="rmenu__desc">On Borodinsky rye bread with avocado mousse and pistachios</span>
+            <span class="rmenu__price"><b>950 ₽</b><small>185 g</small></span>
           </li>
           <li class="rmenu__item">
-            <span class="rmenu__name">Smoked turkey bruschetta</span>
-            <span class="rmenu__desc">Whipped cheese, sun-dried tomatoes, cornichons, and microgreens</span>
-            <span class="rmenu__price"><span class="rmenu__tag">starter</span></span>
+            <span class="rmenu__name">Caesar salad with&nbsp;prawns / chicken</span>
+            <span class="rmenu__desc">Mixed greens, parmesan, and crispy ciabatta</span>
+            <span class="rmenu__price"><b>730 / 630 ₽</b><small>210 / 250 g</small></span>
           </li>
           <li class="rmenu__item">
-            <span class="rmenu__name">Seasonal salads &amp; wine pairings</span>
-            <span class="rmenu__desc">Garden vegetables, artisan cheeses, and sharing platters</span>
-            <span class="rmenu__price"><span class="rmenu__tag">seasonal</span></span>
+            <span class="rmenu__name">Warm eggplant salad</span>
+            <span class="rmenu__desc">Tomatoes with creamy stracciatella and sweet chili glaze</span>
+            <span class="rmenu__price"><b>690 ₽</b><small>200 g</small></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Chicken liver pâté</span>
+            <span class="rmenu__desc">With cherry jam and dark rye bread</span>
+            <span class="rmenu__price"><b>650 ₽</b><small>262 g</small></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Classic beef Olivier salad</span>
+            <span class="rmenu__desc">Traditional recipe garnished with quail egg — dish with a story</span>
+            <span class="rmenu__price"><b>630 ₽</b><small>220 g</small></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Georgian walnut salad</span>
+            <span class="rmenu__desc">Fresh cucumbers and tomatoes with cilantro and walnuts</span>
+            <span class="rmenu__price"><b>550 ₽</b><small>240 g</small></span>
           </li>
         </ul>
       </div>
 
       <div class="rmenu__group" data-mcat="mains">
         <div class="rmenu__ghead">
-          <h3>Soups &amp;&nbsp;mains</h3>
+          <h3>Soups, mains &amp;&nbsp;pasta</h3>
           <span>Russian &amp; European</span>
         </div>
         <ul class="rmenu__list">
           <li class="rmenu__item">
-            <span class="rmenu__name">Homemade soups</span>
-            <span class="rmenu__desc">Classic borscht, St. Petersburg fish soup, and seasonal veloutés</span>
-            <span class="rmenu__price"><span class="rmenu__tag">soups</span></span>
+            <span class="rmenu__name">Borscht / Creamy Finnish salmon soup</span>
+            <span class="rmenu__desc">Classic borscht with sour cream (390 g) or salmon ukha (300 g)</span>
+            <span class="rmenu__price"><b>690 / 750 ₽</b></span>
           </li>
           <li class="rmenu__item">
-            <span class="rmenu__name">Fish &amp; seafood</span>
-            <span class="rmenu__desc">Northern fish fillets, delicate sauces, and roasted seasonal vegetables</span>
-            <span class="rmenu__price"><span class="rmenu__tag">main</span></span>
+            <span class="rmenu__name">Beef tenderloin steak</span>
+            <span class="rmenu__desc">Served with demi-glace sauce and fresh arugula</span>
+            <span class="rmenu__price"><b>1,590 ₽</b><small>250 g</small></span>
           </li>
           <li class="rmenu__item">
-            <span class="rmenu__name">Meat dishes &amp; pasta</span>
-            <span class="rmenu__desc">Beef Stroganoff from tenderloin, herb-roasted poultry, and house-made pasta</span>
-            <span class="rmenu__price"><span class="rmenu__tag">main</span></span>
+            <span class="rmenu__name">Creamy salmon with&nbsp;mushrooms &amp;&nbsp;bulgur</span>
+            <span class="rmenu__desc">Tender salmon fillet in a mushroom cream sauce</span>
+            <span class="rmenu__price"><b>1,250 ₽</b><small>300 g</small></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Beef Stroganoff</span>
+            <span class="rmenu__desc">Beef tenderloin with mushrooms in cream sauce &amp; mashed potatoes</span>
+            <span class="rmenu__price"><b>890 ₽</b><small>300 g</small></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Braised beef cheeks / Polish-style pike-perch</span>
+            <span class="rmenu__desc">With mashed potatoes (240 g) or steamed fish with lemon butter (200 g)</span>
+            <span class="rmenu__price"><b>850 / 790 ₽</b></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Pasta Carbonara / Prawn &amp;&nbsp;zucchini pasta</span>
+            <span class="rmenu__desc">Choice of spaghetti, penne, casarecce, or fettuccine</span>
+            <span class="rmenu__price"><b>720 / 890 ₽</b></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Beef burger / Siberian pelmeni</span>
+            <span class="rmenu__desc">500 g burger with fries or homemade dumplings with sour cream</span>
+            <span class="rmenu__price"><b>1,100 / 590 ₽</b></span>
           </li>
         </ul>
       </div>
 
       <div class="rmenu__group" data-mcat="desserts">
         <div class="rmenu__ghead">
-          <h3>Desserts &amp;&nbsp;kids menu</h3>
+          <h3>Desserts &amp;&nbsp;kids</h3>
           <span>For the whole family</span>
         </div>
         <ul class="rmenu__list">
           <li class="rmenu__item">
-            <span class="rmenu__name">Warm syrniki with fresh strawberries</span>
-            <span class="rmenu__desc">Served with sour cream, berry preserve, and fresh mint</span>
-            <span class="rmenu__price"><span class="rmenu__tag">Beryozki hit</span></span>
+            <span class="rmenu__name">Profiteroles with&nbsp;ice cream &amp;&nbsp;hot chocolate</span>
+            <span class="rmenu__desc">Warm chocolate glaze over creamy vanilla ice cream</span>
+            <span class="rmenu__price"><b>650 ₽</b></span>
           </li>
           <li class="rmenu__item">
-            <span class="rmenu__name">Seasonal pastries &amp; cakes</span>
-            <span class="rmenu__desc">Homemade cakes, strudel, croissants, and ice cream</span>
-            <span class="rmenu__price"><span class="rmenu__tag">dessert</span></span>
+            <span class="rmenu__name">Napoleon cake / Tiramisu</span>
+            <span class="rmenu__desc">Signature house-made Beryozki classics</span>
+            <span class="rmenu__price"><b>550 ₽</b><small>150–160 g</small></span>
           </li>
           <li class="rmenu__item">
-            <span class="rmenu__name">Kids menu</span>
-            <span class="rmenu__desc">Dining with children? We always serve kids’ dishes first</span>
-            <span class="rmenu__price"><span class="rmenu__tag">for kids</span></span>
+            <span class="rmenu__name">Crispy waffle rolls with&nbsp;dulce de&nbsp;leche</span>
+            <span class="rmenu__desc">Beloved childhood classic</span>
+            <span class="rmenu__price"><b>380 ₽</b><small>120 g</small></span>
+          </li>
+          <li class="rmenu__item">
+            <span class="rmenu__name">Ice cream / sorbet &amp;&nbsp;kids menu</span>
+            <span class="rmenu__desc">Assorted flavours (50 g); kids’ dishes are always served first</span>
+            <span class="rmenu__price"><b>290 ₽</b><small>50 g</small></span>
           </li>
         </ul>
         <div class="brz-menu__sketch" aria-hidden="true">
@@ -497,6 +540,46 @@
           <img src="../brand/berezki/ink/Berezki_ink_ruki_s_butylkoj_green.svg" alt="" loading="lazy">
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEW YEAR MENU ============ -->
+<section class="brz-ny" id="newyear-menu">
+  <div class="wrap">
+    <div class="brz-menu__head">
+      <div>
+        <span class="brz-kicker">Festive dining</span>
+        <h2>New Year Menu</h2>
+        <p class="brz-lead">Two curated festive banquet sets for New Year’s Eve, corporate celebrations, or family gatherings — including cold &amp;&nbsp;hot starters, salads, choice of main course, chef’s cake, tangerines, and drinks.</p>
+      </div>
+      <a href="#booking" class="btn">Reserve a table</a>
+    </div>
+    <div class="brz-ny__grid">
+      <article class="brz-ny__card">
+        <a href="../assets/photos/restaurant/newyear-menu-1.jpg" target="_blank" rel="noopener" class="brz-ny__poster" aria-label="Open First New Year Menu in full size">
+          <img src="../assets/photos/restaurant/newyear-menu-1.jpg" alt="Beryozki Restaurant First New Year Menu — 7,500 ₽ per guest" loading="lazy">
+        </a>
+        <div class="brz-ny__foot">
+          <div>
+            <h3>First New Year Menu</h3>
+            <span>1,230 g / 400 ml · per guest</span>
+          </div>
+          <b class="brz-ny__price">7,500 ₽</b>
+        </div>
+      </article>
+      <article class="brz-ny__card">
+        <a href="../assets/photos/restaurant/newyear-menu-2.jpg" target="_blank" rel="noopener" class="brz-ny__poster" aria-label="Open Second New Year Menu in full size">
+          <img src="../assets/photos/restaurant/newyear-menu-2.jpg" alt="Beryozki Restaurant Second New Year Menu — 9,500 ₽ per guest" loading="lazy">
+        </a>
+        <div class="brz-ny__foot">
+          <div>
+            <h3>Second New Year Menu</h3>
+            <span>1,730 g / 400 ml · per guest</span>
+          </div>
+          <b class="brz-ny__price">9,500 ₽</b>
+        </div>
+      </article>
     </div>
   </div>
 </section>

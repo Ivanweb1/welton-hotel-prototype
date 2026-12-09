@@ -8407,3 +8407,86 @@ img[src*="offers/02_family.jpg"] { object-position: center 68%; }
     padding: 12px;
   }
 }
+
+/* ================================================================
+   МЕНЮ PDF-КНОПКИ И НОВОГОДНЕЕ МЕНЮ В «БЕРЁЗКАХ»
+   ================================================================ */
+.brz-menu__acts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.brz-ny {
+  padding: 64px 0;
+  background: var(--porcelain-pale);
+  border-top: 1px solid rgba(39, 96, 101, .08);
+  border-bottom: 1px solid rgba(39, 96, 101, .08);
+}
+.brz-ny__grid {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+.brz-ny__card {
+  border-radius: var(--r-card);
+  background: #fff;
+  border: 1px solid rgba(39, 96, 101, .12);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow);
+  transition: transform .25s, border-color .25s;
+}
+.brz-ny__card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(39, 96, 101, .28);
+}
+.brz-ny__poster {
+  display: block;
+  background: #EFECE5;
+  overflow: hidden;
+}
+.brz-ny__poster img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform .35s;
+}
+.brz-ny__card:hover .brz-ny__poster img {
+  transform: scale(1.015);
+}
+.brz-ny__foot {
+  padding: 18px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  border-top: 1px solid rgba(39, 96, 101, .08);
+}
+.brz-ny__foot h3 {
+  margin: 0;
+  font-size: 18px;
+  color: var(--teal-dark);
+}
+.brz-ny__foot span {
+  display: block;
+  margin-top: 3px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.brz-ny__price {
+  font-size: 20px;
+  font-weight: 700;
+  color: #7D1C22;
+  white-space: nowrap;
+}
+@media (max-width: 780px) {
+  .brz-ny {
+    padding: 44px 0;
+  }
+  .brz-ny__grid {
+    grid-template-columns: 1fr;
+  }
+}
