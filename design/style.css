@@ -8062,3 +8062,89 @@ img[src*="offers/02_family.jpg"] { object-position: center 68%; }
     aspect-ratio: 4 / 3.2;
   }
 }
+
+/* ================================================================
+   СРАВНИТЕЛЬНАЯ ТАБЛИЦА КАТЕГОРИЙ НА СТРАНИЦЕ «НОМЕРА» (.cmp-table)
+   ================================================================ */
+.cmp-sec {
+  padding-top: 24px;
+}
+.cmp-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--porcelain-pale);
+  border-radius: var(--r-card);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  font-size: 14px;
+}
+.cmp-table th,
+.cmp-table td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+  vertical-align: middle;
+}
+.cmp-table thead th {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: var(--porcelain);
+  white-space: nowrap;
+}
+.cmp-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+.cmp-table tbody tr:hover td {
+  background: rgba(39, 96, 101, .035);
+}
+.cmp-table__name {
+  font-weight: 600;
+  color: var(--teal-dark);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.cmp-table__name:hover {
+  color: var(--teal);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.cmp-table__yes {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--teal-dark);
+  font-weight: 500;
+}
+.cmp-table__yes::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--teal);
+  flex-shrink: 0;
+}
+.cmp-table__no {
+  color: rgba(27, 28, 27, .32);
+}
+.cmp-table__act {
+  text-align: right;
+  white-space: nowrap;
+}
+@media (max-width: 900px) {
+  .cmp-table {
+    min-width: 760px;
+  }
+  .cmp-table th:first-child,
+  .cmp-table td:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 2;
+    background: var(--porcelain-pale);
+  }
+  .cmp-table thead th:first-child {
+    background: var(--porcelain);
+  }
+}
