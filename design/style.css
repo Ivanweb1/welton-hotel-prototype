@@ -7887,8 +7887,25 @@ img[src*="offers/02_family.jpg"] { object-position: center 68%; }
   padding-top: 72px;
   padding-bottom: 72px;
 }
-.gal-sec .sec__head {
+.gal-sec .sec__head,
+.gal-sec .sec__head:not(.sec__head--center) {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
   margin-bottom: 32px;
+}
+.gal-sec .sec__head:not(.sec__head--center) > div:first-child {
+  display: block;
+}
+.gal-sec .sec__head .eyebrow {
+  display: block;
+  margin-bottom: 8px;
+}
+.gal-sec .sec__head .sec__ctl {
+  grid-column: auto;
+  justify-self: auto;
+  flex-shrink: 0;
 }
 .gal-track {
   display: flex;
@@ -7938,6 +7955,9 @@ img[src*="offers/02_family.jpg"] { object-position: center 68%; }
     padding-bottom: 48px;
   }
   .gal-sec .sec__head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
     margin-bottom: 22px;
   }
   .gal-card {
