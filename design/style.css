@@ -8418,75 +8418,175 @@ img[src*="offers/02_family.jpg"] { object-position: center 68%; }
   align-items: center;
 }
 .brz-ny {
-  padding: 64px 0;
+  padding: 52px 0;
   background: var(--porcelain-pale);
   border-top: 1px solid rgba(39, 96, 101, .08);
   border-bottom: 1px solid rgba(39, 96, 101, .08);
 }
 .brz-ny__grid {
-  margin-top: 28px;
+  margin-top: 24px;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
+  gap: 20px;
 }
 .brz-ny__card {
   border-radius: var(--r-card);
   background: #fff;
   border: 1px solid rgba(39, 96, 101, .12);
-  overflow: hidden;
   display: flex;
   flex-direction: column;
   box-shadow: var(--shadow);
-  transition: transform .25s, border-color .25s;
-}
-.brz-ny__card:hover {
-  transform: translateY(-2px);
-  border-color: rgba(39, 96, 101, .28);
-}
-.brz-ny__poster {
-  display: block;
-  background: #EFECE5;
   overflow: hidden;
 }
-.brz-ny__poster img {
-  display: block;
-  width: 100%;
-  height: auto;
-  transition: transform .35s;
+.brz-ny__card--accent {
+  border-color: rgba(125, 28, 34, .26);
+  background: linear-gradient(180deg, #FDFBF8 0%, #FFFFFF 45%);
 }
-.brz-ny__card:hover .brz-ny__poster img {
-  transform: scale(1.015);
+.brz-ny__top {
+  padding: 20px 22px 16px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid rgba(39, 96, 101, .08);
+}
+.brz-ny__badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(125, 28, 34, .09);
+  color: #7D1C22;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: .02em;
+}
+.brz-ny__title h3 {
+  margin: 8px 0 4px;
+  font-size: 20px;
+  line-height: 1.2;
+  color: var(--teal-dark);
+}
+.brz-ny__price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.brz-ny__price {
+  font-size: 22px;
+  font-weight: 700;
+  color: #7D1C22;
+  white-space: nowrap;
+}
+.brz-ny__price-row span {
+  font-size: 13px;
+  color: var(--muted);
+}
+.brz-ny__thumb {
+  position: relative;
+  flex-shrink: 0;
+  width: 66px;
+  height: 92px;
+  padding: 0;
+  border-radius: 10px;
+  border: 1px solid rgba(125, 28, 34, .22);
+  background: #EFECE5;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform .2s, border-color .2s;
+}
+.brz-ny__thumb:hover {
+  transform: translateY(-2px) scale(1.03);
+  border-color: #7D1C22;
+}
+.brz-ny__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.brz-ny__zoom {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 3px 2px;
+  background: rgba(27, 28, 27, .74);
+  color: #fff;
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: .03em;
+  text-align: center;
+}
+.brz-ny__courses {
+  margin: 0;
+  padding: 14px 22px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  flex: 1;
+}
+.brz-ny__courses > div {
+  display: grid;
+  grid-template-columns: 136px 1fr;
+  gap: 6px 14px;
+  align-items: baseline;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed rgba(39, 96, 101, .10);
+}
+.brz-ny__courses > div:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+.brz-ny__courses dt {
+  font-size: 11.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--muted);
+}
+.brz-ny__courses dd {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: var(--text);
 }
 .brz-ny__foot {
-  padding: 18px 22px;
+  padding: 14px 22px 16px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 14px;
   border-top: 1px solid rgba(39, 96, 101, .08);
+  background: rgba(241, 235, 221, .26);
 }
-.brz-ny__foot h3 {
-  margin: 0;
-  font-size: 18px;
-  color: var(--teal-dark);
+.brz-ny__foot button.link {
+  background: none;
+  border: 0;
+  padding: 0;
+  font-family: inherit;
+  cursor: pointer;
 }
-.brz-ny__foot span {
-  display: block;
-  margin-top: 3px;
-  font-size: 13px;
-  color: var(--muted);
-}
-.brz-ny__price {
-  font-size: 20px;
-  font-weight: 700;
-  color: #7D1C22;
-  white-space: nowrap;
-}
-@media (max-width: 780px) {
+@media (max-width: 900px) {
   .brz-ny {
-    padding: 44px 0;
+    padding: 40px 0;
   }
   .brz-ny__grid {
     grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 520px) {
+  .brz-ny__top {
+    padding: 16px 16px 14px;
+  }
+  .brz-ny__courses {
+    padding: 12px 16px;
+  }
+  .brz-ny__courses > div {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+  .brz-ny__foot {
+    padding: 12px 16px;
+    flex-wrap: wrap;
   }
 }
