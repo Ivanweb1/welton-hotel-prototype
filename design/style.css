@@ -2732,7 +2732,7 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
 }
 .rcard__price { text-align: left; flex-shrink: 0; }
 .rcard__price-val { font-size: 14px; color: var(--muted); white-space: nowrap; }
-.rcard__price-val b { font-size: 22px; font-weight: 700; color: var(--teal-dark); margin: 0 3px; }
+.rcard__price-val b { font-size: 22px; font-weight: 700; color: var(--teal-dark); margin: 0 3px 0 0; }
 .rcard__price-note {
   display: block; margin-top: 2px;
   font-size: 12px; color: var(--apricot); font-weight: 500;
@@ -3103,7 +3103,7 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
 }
 .rhero__price-val b {
   font-size: 26px; font-weight: 700; color: var(--teal-dark);
-  letter-spacing: -.02em; margin: 0 3px;
+  letter-spacing: -.02em; margin: 0 3px 0 0;
 }
 .rhero__price-note {
   display: block; margin-top: 2px;
@@ -3277,7 +3277,7 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
 }
 .rbook__price b {
   font-size: 28px; font-weight: 700; color: var(--teal-dark);
-  letter-spacing: -.02em; margin: 0 3px;
+  letter-spacing: -.02em; margin: 0 3px 0 0;
 }
 .rbook__direct {
   font-size: 12px; font-weight: 600; color: var(--apricot);
@@ -3477,7 +3477,7 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   display: flex; justify-content: space-between; align-items: center; gap: 12px;
 }
 .rocard__price { font-size: 13.5px; color: var(--muted); }
-.rocard__price b { font-size: 19px; color: var(--teal-dark); margin: 0 2px; }
+.rocard__price b { font-size: 19px; color: var(--teal-dark); margin: 0 2px 0 0; }
 
 /* лайтбокс галереи */
 .rlb {
