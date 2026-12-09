@@ -411,7 +411,7 @@
         ],
         layouts: [
           { img: '02.jpg', title: 'Вариант 1', specs: ['от 36 м²', 'двуспальная кровать', 'диван в гостиной'], desc: 'Спальная зона отделена от гостиной, кухня расположена вдоль стены гостиной. Просторная ванная комната с полноценной ванной.' },
-          { img: '07.jpg', title: 'Вариант 2', specs: ['от 36 м²', 'две односпальные', 'диван в гостиной'], desc: 'Раздельные кровати в спальне и увеличенная ванная комната — удобный вариант для семьи с подростками или длительной поездки.' }
+          { img: '04.jpg', title: 'Вариант 2', specs: ['от 36 м²', 'две односпальные', 'диван в гостиной'], desc: 'Раздельные кровати в спальне и отдельная гостиная с диваном — удобный вариант для семьи с подростками или длительной поездки.' }
         ]
       },
       en: {
@@ -443,7 +443,7 @@
         ],
         layouts: [
           { img: '02.jpg', title: 'Option 1', specs: ['from 36 m²', 'double bed', 'living room sofa'], desc: 'The sleeping area is separated from the living room, with the kitchen along the living room wall and a spacious bathroom with a bathtub.' },
-          { img: '07.jpg', title: 'Option 2', specs: ['from 36 m²', 'twin beds', 'living room sofa'], desc: 'Twin beds in the bedroom and an enlarged bathroom — a convenient option for families with teenagers or an extended stay.' }
+          { img: '04.jpg', title: 'Option 2', specs: ['from 36 m²', 'twin beds', 'living room sofa'], desc: 'Twin beds in the bedroom and a separate living room with a sofa bed — a convenient option for families with teenagers or an extended stay.' }
         ]
       }
     },
@@ -737,11 +737,35 @@
     textBox.innerHTML = d.text.map(function (p) { return '<p>' + p + '</p>'; }).join('');
   }
 
-  // Amenities list
+  // Amenities grouped by category: Сон, Кухня, Ванная, Техника
   var amensBox = document.querySelector('.ramens');
   if (amensBox && d.amenities) {
-    amensBox.innerHTML = d.amenities.map(function (item) {
-      return '<li class="ramens__item"><span class="ramens__ico" aria-hidden="true">' + (ICO[item[0]] || ICO.sparkle) + '</span><span>' + item[1] + '</span></li>';
+    var GROUPS = [
+      { id: 'sleep', ru: 'Сон и пространство', en: 'Sleep & Space', keys: ['bed', 'terrace', 'desk', 'iron'] },
+      { id: 'kitchen', ru: 'Кухня', en: 'Kitchen', keys: ['kitchen', 'fridge', 'kettle'] },
+      { id: 'bath', ru: 'Ванная', en: 'Bathroom', keys: ['bath', 'sparkle'] },
+      { id: 'tech', ru: 'Техника', en: 'Tech', keys: ['wifi', 'ac', 'panel', 'tv', 'safe'] }
+    ];
+    var buckets = {};
+    GROUPS.forEach(function (g) { buckets[g.id] = []; });
+    d.amenities.forEach(function (item) {
+      var placed = false;
+      for (var gi = 0; gi < GROUPS.length; gi++) {
+        if (GROUPS[gi].keys.indexOf(item[0]) !== -1) {
+          buckets[GROUPS[gi].id].push(item);
+          placed = true;
+          break;
+        }
+      }
+      if (!placed) buckets.tech.push(item);
+    });
+    amensBox.classList.add('ramens--grouped');
+    amensBox.innerHTML = GROUPS.filter(function (g) { return buckets[g.id].length > 0; }).map(function (g) {
+      var title = isEn ? g.en : g.ru;
+      var itemsHtml = buckets[g.id].map(function (item) {
+        return '<li><span class="ramens__ico" aria-hidden="true">' + (ICO[item[0]] || ICO.sparkle) + '</span><span>' + item[1] + '</span></li>';
+      }).join('');
+      return '<li class="ramens-group"><h3 class="ramens-group__title">' + title + '</h3><ul class="ramens-group__list">' + itemsHtml + '</ul></li>';
     }).join('');
   }
 
