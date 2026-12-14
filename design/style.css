@@ -8609,10 +8609,11 @@ img[src*="offers/02_family.jpg"] { object-position: center 68%; }
   line-height: 1.3;
 }
 .spa-quiet__text {
-  margin: 3px 0 0;
-  font-size: 13px;
+  margin: 4px 0 0;
+  font-size: 12.5px;
   line-height: 1.45;
   color: var(--muted);
+  text-wrap: balance;
 }
 .rmenu__group .spa-quiet {
   margin: 14px 0 0;
