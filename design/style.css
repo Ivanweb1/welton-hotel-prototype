@@ -8590,3 +8590,30 @@ img[src*="offers/02_family.jpg"] { object-position: center 68%; }
     flex-wrap: wrap;
   }
 }
+
+/* ===== Часы тишины в СПА (17:00–19:00, 18+) ===== */
+.spa-quiet {
+  margin: 18px 0 24px;
+  padding: 14px 18px;
+  border-radius: 16px;
+  background: rgba(39, 96, 101, .07);
+  border: 1px solid rgba(39, 96, 101, .16);
+}
+.spa-quiet__title {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--teal-dark);
+  line-height: 1.35;
+}
+.spa-quiet__text {
+  margin: 5px 0 0;
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: var(--text);
+}
+.rmenu__group .spa-quiet {
+  margin: 18px 0 0;
+}
