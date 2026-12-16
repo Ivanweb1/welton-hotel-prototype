@@ -358,7 +358,7 @@
         zone: 'terrace + kitchen',
         badges: ['Terrace', 'Kitchen', '2 layouts'],
         text: [
-          'A higher-category room with a spacious terrace and a larger area. Bright living space with a kitchen area and a double bed or two separate beds, fully ready for comfortable living — for a couple of days or a long stay.',
+          'A higher-category room with a spacious terrace and a larger area. Bright living space with a kitchen area and a double bed or two separate beds, ready for comfortable living — for a couple of days or a long stay.',
           'There are only two rooms in this category, and each has its own layout: the decor and the arrangement of the zones differ.'
         ],
         amenities: [
@@ -544,7 +544,7 @@
         zone: 'panoramic terrace',
         badges: ['Terrace', 'Sunset view', 'Suite'],
         text: [
-          'The highlight of this suite is its private terrace with a panoramic view over the rooftops of the Petrogradsky District. In the evenings guests watch the sunset from here — worth coming back to the room early for.',
+          'The highlight of this suite is its private terrace with a panoramic view over the rooftops of the Petrogradsky District. In the evenings guests watch the sunset from here. It is worth returning to the room earlier.',
           'Inside you will find a spacious bright interior, a relaxing lounge corner and everything needed for a weekend getaway or wedding morning.'
         ],
         amenities: [

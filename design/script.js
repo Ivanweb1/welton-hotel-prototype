@@ -249,7 +249,7 @@ document.querySelectorAll('.gr__more').forEach(function (btn) {
   btn.addEventListener('click', function () {
     var t = btn.previousElementSibling;
     var open = t.classList.toggle('is-open');
-    btn.textContent = isEn ? (open ? 'Collapse' : 'Read more') : (open ? 'Свернуть' : 'Читать полностью');
+    btn.textContent = isEn ? (open ? 'Close' : 'Read more') : (open ? 'Свернуть' : 'Читать полностью');
   });
 });
 
