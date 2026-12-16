@@ -45,7 +45,7 @@ body {
   background: var(--porcelain-light);
   -webkit-font-smoothing: antialiased;
 }
-img { display: block; max-width: 100%; }
+img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; text-decoration: none; }
 h1, h2, h3, h4, p { margin: 0; }
 ul { list-style: none; margin: 0; padding: 0; }
@@ -7722,7 +7722,7 @@ body.lb-open { overflow: hidden; }
 .biz-sol__foot .link { flex-shrink: 0; }
 .biz-sol__prices { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
 .biz-sol__pkg { font-size: 12.5px; color: var(--muted); line-height: 1.35; }
-img[src*="offers/02_family.jpg"] { object-position: center 68%; }
+img[src*="offers/02_family."] { object-position: center 68%; }
 .cookie-bar {
   position: fixed;
   left: 24px;
