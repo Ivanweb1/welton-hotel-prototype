@@ -23,7 +23,7 @@
 
   var ROOMS = {
     'smart': {
-      photos: ['01.jpg?v=3', '02.jpg?v=3', '03.jpg', '04.jpg', '05.jpg'],
+      photos: ['01.webp', '02.webp', '03.webp', '04.webp', '05.webp'],
       ru: {
         name: 'Смарт',
         short: 'Компактный номер с продуманной эргономикой: всё необходимое под рукой, ничего лишнего.',
@@ -78,7 +78,7 @@
       }
     },
     'standard': {
-      photos: ['01.jpg?v=3', '02.jpg?v=3', '03.jpg', '04.jpg', '05.jpg'],
+      photos: ['01.webp', '02.webp', '03.webp', '04.webp', '05.webp'],
       ru: {
         name: 'Стандарт',
         short: 'Классика в современном прочтении: двуспальная или две раздельные кровати.',
@@ -104,8 +104,8 @@
           ['bed', 'Кровати: 160 × 200 или две 90 × 200']
         ],
         layouts: [
-          { img: '01.jpg', title: 'С двуспальной кроватью', specs: ['от 00 м²', 'двуспальная 160 × 200', 'до 2 гостей'], desc: 'Удобный вариант для одного гостя или пары с рабочей зоной у окна.' },
-          { img: '03.jpg', title: 'С двумя раздельными кроватями', specs: ['от 00 м²', 'две кровати 90 × 200', 'до 2 гостей'], desc: 'Две отдельные кровати — удобно для коллег в командировке или друзей в поездке.' }
+          { img: '01.webp', title: 'С двуспальной кроватью', specs: ['от 00 м²', 'двуспальная 160 × 200', 'до 2 гостей'], desc: 'Удобный вариант для одного гостя или пары с рабочей зоной у окна.' },
+          { img: '03.webp', title: 'С двумя раздельными кроватями', specs: ['от 00 м²', 'две кровати 90 × 200', 'до 2 гостей'], desc: 'Две отдельные кровати — удобно для коллег в командировке или друзей в поездке.' }
         ]
       },
       en: {
@@ -133,13 +133,13 @@
           ['bed', 'Beds: 160 × 200 or twin 90 × 200']
         ],
         layouts: [
-          { img: '01.jpg', title: 'Double bed', specs: ['from 00 m²', 'double 160 × 200', 'up to 2 guests'], desc: 'A comfortable option for a solo traveller or couple with a workspace by the window.' },
-          { img: '03.jpg', title: 'Twin beds', specs: ['from 00 m²', 'two 90 × 200 beds', 'up to 2 guests'], desc: 'Two separate single beds — convenient for colleagues on a business trip or friends.' }
+          { img: '01.webp', title: 'Double bed', specs: ['from 00 m²', 'double 160 × 200', 'up to 2 guests'], desc: 'A comfortable option for a solo traveller or couple with a workspace by the window.' },
+          { img: '03.webp', title: 'Twin beds', specs: ['from 00 m²', 'two 90 × 200 beds', 'up to 2 guests'], desc: 'Two separate single beds — convenient for colleagues on a business trip or friends.' }
         ]
       }
     },
     'apartments': {
-      photos: ['01.jpg', '02.jpg', '03.jpg', '04.jpg'],
+      photos: ['01.webp', '02.webp', '03.webp', '04.webp'],
       ru: {
         name: 'Апартаменты',
         short: 'Апартаменты 25 м² с кухонной зоной — домашний комфорт и свой ритм в поездке.',
@@ -167,8 +167,8 @@
           ['bed', 'Кровати: 160 × 200 или две 90 × 200']
         ],
         layouts: [
-          { img: '01.jpg', title: 'С двуспальной кроватью', specs: ['25 м²', 'двуспальная кровать', 'кухонная зона'], desc: 'Светлая студия с оборудованной кухней и обеденным столиком.' },
-          { img: '03.jpg', title: 'С двумя раздельными кроватями', specs: ['25 м²', 'две односпальные', 'кухонная зона'], desc: 'Две отдельные кровати и полноценная кухонная зона для комфортной поездки.' }
+          { img: '01.webp', title: 'С двуспальной кроватью', specs: ['25 м²', 'двуспальная кровать', 'кухонная зона'], desc: 'Светлая студия с оборудованной кухней и обеденным столиком.' },
+          { img: '03.webp', title: 'С двумя раздельными кроватями', specs: ['25 м²', 'две односпальные', 'кухонная зона'], desc: 'Две отдельные кровати и полноценная кухонная зона для комфортной поездки.' }
         ]
       },
       en: {
@@ -198,13 +198,13 @@
           ['bed', 'Beds: 160 × 200 or twin 90 × 200']
         ],
         layouts: [
-          { img: '01.jpg', title: 'Double bed', specs: ['25 m²', 'double bed', 'kitchen area'], desc: 'Bright studio with an equipped kitchen and dining table.' },
-          { img: '03.jpg', title: 'Twin beds', specs: ['25 m²', 'twin beds', 'kitchen area'], desc: 'Two separate beds and a full kitchen area for an easy stay.' }
+          { img: '01.webp', title: 'Double bed', specs: ['25 m²', 'double bed', 'kitchen area'], desc: 'Bright studio with an equipped kitchen and dining table.' },
+          { img: '03.webp', title: 'Twin beds', specs: ['25 m²', 'twin beds', 'kitchen area'], desc: 'Two separate beds and a full kitchen area for an easy stay.' }
         ]
       }
     },
     'superior-apartments': {
-      photos: ['01.jpg?v=3', '02.jpg?v=3', '03.jpg', '04.jpg', '05.jpg'],
+      photos: ['01.webp', '02.webp', '03.webp', '04.webp', '05.webp'],
       ru: {
         name: 'Улучшенные апартаменты',
         short: 'Просторные апартаменты 29 м² с кухней и местом для дополнительной раскладной кровати.',
@@ -263,7 +263,7 @@
       }
     },
     'comfort-terrace': {
-      photos: ['01.jpg?v=3', '02.jpg?v=3', '03.jpg', '04.jpg', '05.jpg'],
+      photos: ['01.webp', '02.webp', '03.webp', '04.webp', '05.webp'],
       ru: {
         name: 'Комфорт с террасой',
         short: 'Собственная терраса с мебелью из ротанга и спокойный интерьер в натуральных тонах.',
@@ -318,7 +318,7 @@
       }
     },
     'premium-terrace': {
-      photos: ['01.jpg', '02.jpg', '03.jpg', '04.jpg'],
+      photos: ['01.webp', '02.webp', '03.webp', '04.webp'],
       ru: {
         name: 'Премиум с террасой',
         short: 'Светлое пространство повышенной категории с просторной террасой и кухонной зоной.',
@@ -345,8 +345,8 @@
           ['bed', 'Двуспальная или две раздельные кровати']
         ],
         layouts: [
-          { img: '02.jpg', title: 'Планировка 1', specs: ['от 00 м²', 'терраса', 'кухонная зона'], desc: 'Светлое пространство с выходом на просторную террасу и оборудованной кухонной зоной.' },
-          { img: '03.jpg', title: 'Планировка 2', specs: ['от 00 м²', 'терраса', 'индивидуальный декор'], desc: 'Второй из двух уникальных номеров категории — с собственным расположением зон отдыха и сна.' }
+          { img: '02.webp', title: 'Планировка 1', specs: ['от 00 м²', 'терраса', 'кухонная зона'], desc: 'Светлое пространство с выходом на просторную террасу и оборудованной кухонной зоной.' },
+          { img: '03.webp', title: 'Планировка 2', specs: ['от 00 м²', 'терраса', 'индивидуальный декор'], desc: 'Второй из двух уникальных номеров категории — с собственным расположением зон отдыха и сна.' }
         ]
       },
       en: {
@@ -375,13 +375,13 @@
           ['bed', 'Double bed or two separate beds']
         ],
         layouts: [
-          { img: '02.jpg', title: 'Layout 1', specs: ['from 00 m²', 'terrace', 'kitchen area'], desc: 'Bright space opening onto a generous terrace with an equipped kitchen area.' },
-          { img: '03.jpg', title: 'Layout 2', specs: ['from 00 m²', 'terrace', 'unique decor'], desc: 'The second of only two rooms in this category, with its own zoning and interior styling.' }
+          { img: '02.webp', title: 'Layout 1', specs: ['from 00 m²', 'terrace', 'kitchen area'], desc: 'Bright space opening onto a generous terrace with an equipped kitchen area.' },
+          { img: '03.webp', title: 'Layout 2', specs: ['from 00 m²', 'terrace', 'unique decor'], desc: 'The second of only two rooms in this category, with its own zoning and interior styling.' }
         ]
       }
     },
     'family-suite': {
-      photos: ['01.jpg', '03.jpg', '04.jpg', '02.jpg', '06.jpg', '05.jpg', '07.jpg'],
+      photos: ['01.webp', '03.webp', '04.webp', '02.webp', '06.webp', '05.webp', '07.webp'],
       ru: {
         name: 'Семейный полулюкс',
         short: 'Двухкомнатный номер с гостиной, кухней, отдельной спальней и диваном для двоих детей.',
@@ -410,8 +410,8 @@
           ['bed', 'Кровати: 160 × 200 или две 90 × 200']
         ],
         layouts: [
-          { img: '02.jpg', title: 'Вариант 1', specs: ['от 36 м²', 'двуспальная кровать', 'диван в гостиной'], desc: 'Спальная зона отделена от гостиной, кухня расположена вдоль стены гостиной. Просторная ванная комната с полноценной ванной.' },
-          { img: '04.jpg', title: 'Вариант 2', specs: ['от 36 м²', 'две односпальные', 'диван в гостиной'], desc: 'Раздельные кровати в спальне и отдельная гостиная с диваном — удобный вариант для семьи с подростками или длительной поездки.' }
+          { img: '02.webp', title: 'Вариант 1', specs: ['от 36 м²', 'двуспальная кровать', 'диван в гостиной'], desc: 'Спальная зона отделена от гостиной, кухня расположена вдоль стены гостиной. Просторная ванная комната с полноценной ванной.' },
+          { img: '04.webp', title: 'Вариант 2', specs: ['от 36 м²', 'две односпальные', 'диван в гостиной'], desc: 'Раздельные кровати в спальне и отдельная гостиная с диваном — удобный вариант для семьи с подростками или длительной поездки.' }
         ]
       },
       en: {
@@ -442,13 +442,13 @@
           ['bed', 'Beds: 160 × 200 or twin 90 × 200']
         ],
         layouts: [
-          { img: '02.jpg', title: 'Option 1', specs: ['from 36 m²', 'double bed', 'living room sofa'], desc: 'The sleeping area is separated from the living room, with the kitchen along the living room wall and a spacious bathroom with a bathtub.' },
-          { img: '04.jpg', title: 'Option 2', specs: ['from 36 m²', 'twin beds', 'living room sofa'], desc: 'Twin beds in the bedroom and a separate living room with a sofa bed — a convenient option for families with teenagers or an extended stay.' }
+          { img: '02.webp', title: 'Option 1', specs: ['from 36 m²', 'double bed', 'living room sofa'], desc: 'The sleeping area is separated from the living room, with the kitchen along the living room wall and a spacious bathroom with a bathtub.' },
+          { img: '04.webp', title: 'Option 2', specs: ['from 36 m²', 'twin beds', 'living room sofa'], desc: 'Twin beds in the bedroom and a separate living room with a sofa bed — a convenient option for families with teenagers or an extended stay.' }
         ]
       }
     },
     'suite': {
-      photos: ['01.jpg?v=3', '02.jpg?v=3', '03.jpg', '04.jpg', '05.jpg'],
+      photos: ['01.webp', '02.webp', '03.webp', '04.webp', '05.webp'],
       ru: {
         name: 'Люкс',
         short: 'Просторный люкс 40 м²: спальня, гостиная с диваном и кухня для работы и отдыха.',
@@ -507,7 +507,7 @@
       }
     },
     'suite-terrace': {
-      photos: ['01.jpg?v=3', '02.jpg?v=3', '04.jpg', '05.jpg'],
+      photos: ['01.webp', '02.webp', '04.webp', '05.webp'],
       ru: {
         name: 'Люкс с террасой',
         short: 'Собственная панорамная терраса с видом на крыши и закаты Петроградской стороны.',
@@ -564,7 +564,7 @@
       }
     },
     'panoramic-terrace': {
-      photos: ['01.jpg?v=3', '02.jpg?v=3', '03.jpg', '04.jpg', '05.jpg'],
+      photos: ['01.webp', '02.webp', '03.webp', '04.webp', '05.webp'],
       ru: {
         name: 'Панорамный люкс с террасой',
         short: 'Флагманский люкс с большой террасой, мансардными окнами, кухней и джакузи.',

@@ -2195,7 +2195,7 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
 .qa__side {
   background:
     linear-gradient(160deg, rgba(15, 80, 85, .94) 0%, rgba(15, 80, 85, .86) 45%, rgba(15, 80, 85, .72) 100%),
-    url("../assets/photos/home/06.jpg") center / cover no-repeat;
+    url("../assets/photos/home/06.webp") center / cover no-repeat;
 }
 
 /* форма: фото на весь фон блока, плашка поверх */
@@ -2204,7 +2204,7 @@ a:hover > .soc-ic .soc-ic__line, a:focus-visible > .soc-ic .soc-ic__line { strok
   position: relative; padding: 96px 0;
   background:
     linear-gradient(180deg, rgba(12, 32, 34, .35), rgba(12, 32, 34, .5)),
-    url("../assets/photos/home/06.jpg") center / cover no-repeat;
+    url("../assets/photos/home/06.webp") center / cover no-repeat;
 }
 .qa__box { box-shadow: 0 40px 80px -40px rgba(0, 0, 0, .55); }
 @media (max-width: 720px) { .qa { padding: 48px 0; } }
@@ -8617,4 +8617,50 @@ img[src*="offers/02_family.jpg"] { object-position: center 68%; }
 .rmenu__group .spa-quiet {
   margin: 14px 0 0;
   background: rgba(39, 96, 101, .04);
+}
+
+/* === SEO / A11y / Picture Hero Helpers === */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 12px;
+  z-index: 10000;
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: var(--teal, #276065);
+  color: var(--porcelain-pale, #F9F6F0);
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .25);
+}
+.skip-link:focus {
+  left: 16px;
+  outline: 2px solid var(--champagne, #FFEFCA);
+  outline-offset: 2px;
+}
+.slider picture.slide {
+  display: block;
+}
+.slider picture.slide > img,
+.phero__media picture > img,
+.brz-hero__frame picture > img,
+.rgallery__main picture > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.brz-hero__frame picture > img {
+  position: static;
+  object-position: center 62%;
+}
+.phero__media picture {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
 }
